@@ -48,6 +48,10 @@
   font-size: 1rem;
 }
 
+.qixia-discussions .wl-reaction-item:not(.active) .wl-reaction-img img {
+  filter: url('../images/leaf-outline.svg#outline');
+}
+
 /* Waline uses the empty-email hash for a guest without an avatar. */
 .qixia-discussions .wl-user-avatar[src*="/avatar/d41d8cd98f00b204e9800998ecf8427e"] {
   display: none;
@@ -87,10 +91,15 @@
   block-size: 1.15rem;
   margin-inline-end: 0.2em;
   background: url('../images/leaf-acer-palmatum.webp') center / contain no-repeat;
+  filter: url('../images/leaf-outline.svg#outline');
 }
 
 .qixia-discussions .wl-like[aria-label='取消点赞'] {
   color: var(--waline-active-color);
+}
+
+.qixia-discussions .wl-like[aria-label='取消点赞']::before {
+  filter: none;
 }
 
 .qixia-guestbook-visibility {

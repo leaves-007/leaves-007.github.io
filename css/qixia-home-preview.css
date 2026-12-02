@@ -156,33 +156,11 @@ body.home-page .home-nav a:focus-visible {
 
 .qixia-leaf-toggle:not([hidden]):hover {
   color: var(--qixia-maple);
-  background: var(--qixia-maple-wash);
 }
 
 .qixia-leaf-toggle:not([hidden]):focus-visible {
   color: var(--qixia-maple);
-  background: var(--qixia-maple-wash);
-  border-color: var(--qixia-maple);
-  outline: 2px solid var(--qixia-maple);
-  outline-offset: 2px;
-}
-
-.qixia-leaf-toggle svg {
-  width: 20px;
-  height: 20px;
-}
-
-/* 默认（running 或脚本尚未写状态）显示枫叶；paused 时显示带播放角的枫叶。 */
-.qixia-leaf-toggle .qixia-leaf-toggle-icon-play {
-  display: none;
-}
-
-.qixia-leaf-toggle[data-qixia-leaf-state="paused"] .qixia-leaf-toggle-icon-pause {
-  display: none;
-}
-
-.qixia-leaf-toggle[data-qixia-leaf-state="paused"] .qixia-leaf-toggle-icon-play {
-  display: block;
+  outline: none;
 }
 
 /* ---------- 首页：顶栏与承托连成一块，上部紧凑，下面让出画面 ---------- */

@@ -39,6 +39,40 @@ function loadWalineStylesheet() {
   });
 }
 
+function guardRapidLikes(section) {
+  const pending = new WeakSet();
+  function guard(event) {
+    const target = event.target.closest('.wl-like, .wl-reaction-item');
+    if (!target || !section.contains(target)) return;
+    if (event.type === 'keydown' &&
+        (!target.classList.contains('wl-reaction-item') || !['Enter', ' '].includes(event.key))) return;
+    if (pending.has(target)) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      return;
+    }
+
+    pending.add(target);
+    target.setAttribute('aria-busy', 'true');
+    const started = performance.now();
+    let timer;
+    const observer = new MutationObserver(() => {
+      observer.disconnect();
+      clearTimeout(timer);
+      timer = setTimeout(release, Math.max(0, 500 - (performance.now() - started)));
+    });
+    function release() {
+      observer.disconnect();
+      pending.delete(target);
+      target.removeAttribute('aria-busy');
+    }
+    observer.observe(target, { attributes: true, attributeFilter: ['aria-label', 'aria-pressed'] });
+    timer = setTimeout(release, 10000);
+  }
+  section.addEventListener('click', guard, true);
+  section.addEventListener('keydown', guard, true);
+}
+
 async function loadDiscussions(section) {
   const status = section.querySelector('[data-discussions-status]');
   const likes = section.hasAttribute('data-article-likes');
@@ -175,6 +209,7 @@ const pageCounter = document.querySelector('[data-qixia-pageviews]');
 void recordView(siteCounterPath, document.querySelector('[data-qixia-siteviews]'));
 if (pageCounter || script.hasAttribute('data-count-page')) void recordView(path, pageCounter);
 if (discussions) {
+  guardRapidLikes(discussions);
   setupGuestbookVisibility(discussions);
   deferDiscussions(discussions);
 }

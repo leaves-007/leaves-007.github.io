@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="outline" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceAlpha" operator="erode" radius="1.2" result="inner"/>
+    <feComposite in="SourceAlpha" in2="inner" operator="out" result="edge"/>
+    <feFlood flood-color="#9b4939" result="color"/>
+    <feComposite in="color" in2="edge" operator="in"/>
+  </filter>
+</svg>

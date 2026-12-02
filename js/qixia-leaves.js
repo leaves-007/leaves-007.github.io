@@ -180,7 +180,7 @@
     const fade = clamp(age / 0.8) * clamp((duration - age) / 1.6);
     const distanceFromEdge = Math.min(x, leaf.width - x) / leaf.width;
     const paper = clamp((distanceFromEdge - 0.045) / 0.095);
-    const shade = leaf.near ? 1 - paper * (home ? 0.35 : 0.52) : 1;
+    const shade = leaf.near ? 1 - paper * (compact.matches ? 0.2 : home ? 0.35 : 0.52) : 1;
     return {
       opacity: leaf.opacity * fade * shade,
       transform: `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) translate(-50%,-50%) rotateZ(${turn.toFixed(1)}deg) rotateY(${roll.toFixed(1)}deg)`,
@@ -295,9 +295,8 @@
   }
 
   let previousPointer;
-  window.addEventListener('pointermove', (event) => {
-    if (!active || event.pointerType !== 'mouse') return;
-    const point = { x: event.clientX, y: event.clientY, time: event.timeStamp };
+  function swipe(point) {
+    if (!active) return;
     const previous = previousPointer;
     if (!previous || point.time - previous.time > 250) {
       previousPointer = point;
@@ -306,10 +305,32 @@
     if (Math.hypot(point.x - previous.x, point.y - previous.y) < 2) return;
     previousPointer = point;
     for (const leaf of leaves) cutLeaf(leaf, previous, point);
+  }
+  window.addEventListener('pointermove', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    swipe({ x: event.clientX, y: event.clientY, time: event.timeStamp });
   }, { passive: true });
   window.addEventListener('pointerout', (event) => {
     if (!event.relatedTarget) previousPointer = null;
   });
+  window.addEventListener('touchstart', (event) => {
+    if (event.touches.length !== 1) {
+      previousPointer = null;
+      return;
+    }
+    const touch = event.touches[0];
+    previousPointer = { x: touch.clientX, y: touch.clientY, time: event.timeStamp };
+  }, { passive: true });
+  window.addEventListener('touchmove', (event) => {
+    if (event.touches.length !== 1) {
+      previousPointer = null;
+      return;
+    }
+    const touch = event.touches[0];
+    swipe({ x: touch.clientX, y: touch.clientY, time: event.timeStamp });
+  }, { passive: true });
+  window.addEventListener('touchend', () => { previousPointer = null; }, { passive: true });
+  window.addEventListener('touchcancel', () => { previousPointer = null; }, { passive: true });
 
   function clearFragments() {
     for (const fragment of fragments) {

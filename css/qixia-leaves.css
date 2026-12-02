@@ -39,9 +39,32 @@
   cursor: pointer;
 }
 
-.inner-page .qixia-leaf-toggle:hover { background: var(--qixia-maple-wash); color: var(--qixia-maple); }
-.inner-page .qixia-leaf-toggle svg { width: 19px; height: 19px; }
-.inner-page .qixia-leaf-toggle .qixia-leaf-toggle-icon-play,
-.inner-page .qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-icon-pause { display: none; }
-.inner-page .qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-icon-play { display: block; }
+.qixia-leaf-toggle-art {
+  position: relative;
+  display: block;
+  width: 24px;
+  height: 24px;
+  background: url('../images/leaf-toggle-generated.png') center / contain no-repeat;
+}
+
+.qixia-leaf-toggle:focus-visible .qixia-leaf-toggle-art {
+  outline: 2px solid var(--qixia-maple);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-art {
+  filter: grayscale(0.85);
+  opacity: 0.55;
+}
+
+.qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-art::after {
+  content: '';
+  position: absolute;
+  inset: 11px 1px auto;
+  height: 2px;
+  background: #71382d;
+  transform: rotate(-45deg);
+  box-shadow: 0 0 0 1px #fff8ed;
+}
 
