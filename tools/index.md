@@ -1,6 +1,5 @@
 ---
 title: 工具
-description: 站主自己写的一些小工具入口。
 layout: page
 ---
 

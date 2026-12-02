@@ -1,6 +1,5 @@
 ---
 title: 粒子物理
-description: 粒子物理学习经验、知识积累和常用网站导航。
 layout: page
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: 学习区
-description: 站内题库与交互式刷题入口。
 layout: page
 ---
 
