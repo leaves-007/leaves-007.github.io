@@ -1,0 +1,131 @@
+/* 栏目标题装饰图标：共用内联 SVG 的尺寸、位置与动效。
+   入场动效只在内页标题区运行一次；首页只保留 hover / focus 的短反馈。 */
+
+.section-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  color: var(--qixia-maple, #953e32);
+}
+
+.section-icon > .section-icon__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.home-section-icon .section-icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* 内页标题行：图标固定在标题对边，不挤占标题宽度。 */
+body.inner-page .content-header-top--section-icon {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+
+body.inner-page .content-header-top--section-icon .section-icon {
+  width: 48px;
+  height: 48px;
+  margin-right: 30px;
+}
+
+@media (max-width: 699px) {
+  body.inner-page .content-header-top--section-icon .section-icon {
+    width: 36px;
+    height: 36px;
+    margin-right: 26px;
+  }
+}
+
+/* 三代夸克依次微微错开，再回到标准模型表格的排列。 */
+.section-icon__quark-label {
+  font: 700 11px/1 system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+.section-icon__quark-generation:nth-of-type(2) { --quark-delay: 85ms; --quark-step: -3px; }
+.section-icon__quark-generation:nth-of-type(3) { --quark-delay: 170ms; }
+
+.content-header-top--section-icon .section-icon__quark-generation,
+.home-section-title a:is(:hover, :focus-visible) .section-icon__quark-generation {
+  animation: section-icon-quark-step 430ms cubic-bezier(0.22, 1, 0.36, 1) var(--quark-delay, 0ms) both;
+}
+
+@keyframes section-icon-quark-step {
+  0%, 100% { transform: translateY(0); }
+  35% { transform: translateY(var(--quark-step, 3px)); }
+}
+
+/* ---------- 书籍：中缝与书体不动，只有最上面一张书页翻过并回稳 ---------- */
+
+.section-icon--book .section-icon__page {
+  transform-box: view-box;
+  transform-origin: 24px 24px;
+}
+
+.content-header-top--section-icon .section-icon--book .section-icon__page {
+  animation: section-icon-book-turn 980ms 200ms both;
+}
+
+@keyframes section-icon-book-turn {
+  0% {
+    transform: scaleX(1) translateY(0);
+    animation-timing-function: cubic-bezier(0.45, 0, 0.85, 0.4);
+  }
+
+  40% {
+    transform: scaleX(0.05) translateY(-1.3px);
+    animation-timing-function: linear;
+  }
+
+  50% {
+    transform: scaleX(0.05) translateY(-1.3px);
+    animation-timing-function: cubic-bezier(0.12, 0.55, 0.22, 1);
+  }
+
+  86% {
+    transform: scaleX(-1) translateY(-0.35px);
+    animation-timing-function: cubic-bezier(0.3, 0, 0.6, 1);
+  }
+
+  100% {
+    transform: scaleX(-1) translateY(0);
+  }
+}
+
+/* ---------- 首页：hover / focus 的同主题短反馈，结束后回到静态 ---------- */
+
+.home-section-title a:hover .section-icon--book .section-icon__page,
+.home-section-title a:focus-visible .section-icon--book .section-icon__page {
+  animation: section-icon-book-hover 380ms ease-out;
+}
+
+@keyframes section-icon-book-hover {
+  0% {
+    transform: scaleX(1);
+  }
+
+  45% {
+    transform: scaleX(0.9) translateY(-0.5px);
+  }
+
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-icon,
+  .section-icon *,
+  .section-icon *::before,
+  .section-icon *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

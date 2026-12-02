@@ -50,16 +50,128 @@
 
         footer { text-align: center; margin-top: 50px; padding: 20px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid #e2e8f0; }
     </style>
+    <style>
+        /* UCASAI 导航搜索结果样稿：所有规则限定在 body.un-body 内 */
+        .un-body {
+            --un-ink: #252A30;
+            --un-muted: #505D68;
+            --un-accent: #953E32;
+            --un-bg: #FAF8F4;
+            --un-surface: #FFFFFF;
+            --un-line: rgba(37, 42, 48, 0.14);
+            --un-line-strong: rgba(37, 42, 48, 0.28);
+            --un-wash: rgba(80, 93, 104, 0.08);
+            --un-radius: 14px;
+            margin: 0;
+            padding: clamp(16px, 4vw, 40px);
+            background: var(--un-bg);
+            color: var(--un-ink);
+            font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-size: 16px;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .un-body *, .un-body *::before, .un-body *::after { box-sizing: border-box; }
+        .un-body button, .un-body a, .un-body input, .un-body select { font: inherit; }
+        .un-body button, .un-body a { touch-action: manipulation; }
+        .un-body :focus-visible { outline: 2px solid var(--un-accent); outline-offset: 2px; }
+
+        /* 页头 */
+        .un-body header { max-width: 1120px; margin: 0 auto 24px; text-align: left; }
+        .un-body header h1 { margin: 0 0 8px; color: var(--un-ink); font-size: clamp(26px, 4vw, 38px); font-weight: 600; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
+        .un-body header p { margin: 0; color: var(--un-muted); font-size: 15px; }
+
+        /* 搜索与筛选 */
+        .un-body .search-row { max-width: 1120px; margin: 0 auto 12px; }
+        .un-body .search-bar { display: block; width: 100%; height: 52px; padding: 0 18px; border: 1px solid var(--un-line-strong); border-radius: 12px; background: var(--un-surface); color: var(--un-ink); font-size: 16px; line-height: 1.4; transition: border-color 0.15s ease, box-shadow 0.15s ease; }
+        .un-body .search-bar::placeholder { color: var(--un-muted); opacity: 1; }
+        .un-body .search-bar:focus { outline: none; border-color: var(--un-accent); box-shadow: 0 0 0 3px rgba(149, 62, 50, 0.14); }
+        .un-body .filters { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; max-width: 1120px; margin: 0 auto 24px; }
+        .un-body .filter-btn { min-height: 44px; padding: 0 14px; border: 1px solid var(--un-line); border-radius: 999px; background: transparent; color: var(--un-ink); font-size: 14px; font-weight: 500; line-height: 1.2; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+        .un-body .filter-btn:hover { border-color: var(--un-line-strong); background: var(--un-wash); }
+        .un-body .filter-btn.active { border-color: var(--un-ink); background: var(--un-ink); color: var(--un-bg); }
++
+        /* 结果列表 */
+        .un-body .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; max-width: 1120px; margin: 0 auto; }
+        .un-body .grid:empty::after { content: "没有找到匹配的工具，试试更短的关键词或切换分类。"; grid-column: 1 / -1; display: block; padding: 40px 20px; border: 1px dashed var(--un-line-strong); border-radius: var(--un-radius); background: var(--un-surface); color: var(--un-muted); font-size: 15px; text-align: center; }
+        .un-body .card { display: flex; flex-direction: column; min-width: 0; padding: 20px; background: var(--un-surface); border: 1px solid var(--un-line); border-radius: var(--un-radius); transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+        .un-body .card:hover { transform: translateY(-2px); border-color: var(--un-line-strong); box-shadow: 0 8px 18px rgba(37, 42, 48, 0.08); }
+        .un-body .card-cat { margin: 0 0 6px; color: var(--un-muted); font-size: 13px; font-weight: 600; letter-spacing: 0.02em; }
+        .un-body .card-title { margin: 0 0 8px; color: var(--un-ink); font-size: 18px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+        .un-body .card-desc { display: -webkit-box; flex: 1 1 auto; margin: 0 0 16px; overflow: hidden; color: var(--un-muted); font-size: 15px; line-height: 1.65; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+        .un-body .card-btns { display: flex; gap: 8px; margin-top: auto; }
+        .un-body .btn { display: inline-flex; flex: 1 1 0; align-items: center; justify-content: center; min-width: 0; min-height: 44px; padding: 0 12px; border: 1px solid transparent; border-radius: 10px; font-size: 14px; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease; }
+        .un-body .btn:active { transform: scale(0.98); }
+        .un-body .btn-main { border-color: var(--un-accent); background: var(--un-accent); color: #FFFFFF; }
+        .un-body .btn-main:hover { border-color: #7E332A; background: #7E332A; }
+        .un-body .btn-detail { border-color: var(--un-line-strong); background: transparent; color: var(--un-ink); }
+        .un-body .btn-detail:hover { border-color: var(--un-ink); background: var(--un-wash); }
++
+        /* 语义推荐 */
+        .un-body .ai-section { max-width: 1120px; margin: 32px auto 0; padding: 24px; background: var(--un-surface); border: 1px solid var(--un-line); border-radius: 16px; }
+        .un-body .ai-section h3 { margin: 0 0 16px; color: var(--un-ink); font-size: 18px; font-weight: 600; line-height: 1.4; }
+        .un-body .ai-config { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; margin: 0 0 12px; }
+        .un-body .ai-config input, .un-body .ai-config select { width: 100%; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid var(--un-line-strong); border-radius: 10px; background: var(--un-surface); color: var(--un-ink); font-size: 16px; }
+        .un-body .ai-config input:focus, .un-body .ai-config select:focus { outline: none; border-color: var(--un-accent); box-shadow: 0 0 0 3px rgba(149, 62, 50, 0.14); }
+        .un-body .cache-tip { margin: 0 0 8px; color: var(--un-accent); font-size: 13px; }
+        .un-body .chat-row { display: flex; gap: 10px; }
+        .un-body .chat-row input { flex: 1 1 auto; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid var(--un-line-strong); border-radius: 10px; background: var(--un-surface); color: var(--un-ink); font-size: 16px; }
+        .un-body .chat-row input:focus { outline: none; border-color: var(--un-accent); box-shadow: 0 0 0 3px rgba(149, 62, 50, 0.14); }
+        .un-body .btn-ai { flex: 0 0 auto; min-height: 46px; padding: 0 18px; border: 1px solid var(--un-accent); border-radius: 10px; background: var(--un-accent); color: #FFFFFF; font-size: 15px; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 0.15s ease, transform 0.1s ease; }
+        .un-body .btn-ai:hover { background: #7E332A; }
+        .un-body .btn-ai:active { transform: scale(0.98); }
+        .un-body .btn-ai:disabled { cursor: wait; animation: un-busy 1.2s ease-in-out infinite; }
+        .un-body .ai-out { min-height: 44px; margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--un-line); border-radius: 10px; background: var(--un-wash); color: var(--un-ink); font-size: 15px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+        @keyframes un-busy { 0%, 100% { opacity: 0.65; } 50% { opacity: 0.95; } }
++
+        /* 详情 */
+        .un-body .modal { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(37, 42, 48, 0.45); z-index: 1000; }
+        .un-body .modal-box { position: relative; width: 100%; max-width: 760px; max-height: 88vh; max-height: 88dvh; padding: 28px; overflow-y: auto; background: var(--un-bg); border: 1px solid var(--un-line); border-radius: 16px; }
+        .un-body .close { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--un-line); border-radius: 999px; background: var(--un-surface); color: var(--un-ink); font-size: 24px; line-height: 1; cursor: pointer; }
+        .un-body #m-title { margin: 0 0 8px; padding: 0 44px 12px 0; border: 0; border-bottom: 1px solid var(--un-line); color: var(--un-ink); font-size: 24px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+        .un-body .m-section { margin: 0; padding: 16px 0; border: 0; border-top: 1px solid var(--un-line); background: transparent; }
+        .un-body .m-section:first-of-type { padding-top: 0; border-top: 0; }
+        .un-body .m-label { display: block; margin: 0 0 6px; padding: 0; border: 0; color: var(--un-ink); font-size: 16px; font-weight: 600; }
+        .un-body .m-text { color: var(--un-ink); font-size: 15px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .un-body #m-link { display: flex; margin-top: 20px; }
++
+        /* 页脚 */
+        .un-body footer { max-width: 1120px; margin: 40px auto 0; padding: 20px 0 0; border-top: 1px solid var(--un-line); color: var(--un-muted); font-size: 14px; text-align: center; }
+        .un-body footer p { margin: 6px 0 0; }
++
+        @media (max-width: 720px) {
+            .un-body .ai-config { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 560px) {
+            .un-body .chat-row { flex-direction: column; }
+            .un-body .btn-ai { width: 100%; }
+            .un-body .modal-box { padding: 20px 16px; }
+            .un-body #m-title { font-size: 20px; }
+        }
+        @media (max-width: 380px) {
+            .un-body { padding: 12px; }
+            .un-body .card { padding: 16px; }
+            .un-body .ai-section { padding: 16px; }
+            .un-body .grid { gap: 12px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .un-body *, .un-body *::before, .un-body *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+        }
+    </style>
 </head>
-<body>
+<body class="un-body">
 
 <header>
     <h1>智能学习工具共建资料导航</h1>
     <p>完全收录《智能学习共建手册（2026年4月版）》101款工具原始文本</p>
 </header>
 
+<div class="search-row">
+    <input type="text" id="search" class="search-bar" placeholder="搜索工具名称、功能或原始场景描述...">
+</div>
+<div class="filters" id="filterBar"></div>
 <div class="ai-section">
-    <h3 style="margin-top:0; color:var(--primary); font-size: 1.1rem;">🤖 语义推荐助手 (支持密钥本地缓存)</h3>
+    <h3 style="margin-top:0; color:var(--primary); font-size: 1.1rem;">语义推荐助手 (支持密钥本地缓存)</h3>
     <div class="ai-config">
         <select id="apiUrl">
             <option value="https://api.deepseek.com/v1/chat/completions">DeepSeek 官方接口 (推荐)</option>
@@ -89,10 +201,6 @@
     <div id="aiOut" class="ai-out">请输入您的需求，AI将结合手册原文为您推荐最佳工具。</div>
 </div>
 
-<div class="search-row">
-    <input type="text" id="search" class="search-bar" placeholder="搜索工具名称、功能或原始场景描述...">
-</div>
-<div class="filters" id="filterBar"></div>
 <div class="grid" id="grid"></div>
 
 <div class="modal" id="modal">
@@ -689,6 +797,7 @@
     const filterBar = document.getElementById('filterBar');
     const search = document.getElementById('search');
     const cats = ['全部', ...new Set(tools.map(t => t.cat))];
+    const cards = new Map();
 
     // 初始化 API 缓存
     window.onload = () => {
@@ -709,19 +818,22 @@
     };
 
     function render(f = '全部', q = '') {
-        grid.innerHTML = '';
-        const filtered = tools.filter(t => 
-            (f === '全部' || t.cat === f) && 
-            (t.name.toLowerCase().includes(q.toLowerCase()) || 
-             t.intro.toLowerCase().includes(q.toLowerCase()) ||
-             t.scenarios.toLowerCase().includes(q.toLowerCase()))
+        const query = q.toLowerCase();
+        const filtered = tools.filter(t =>
+            (f === '全部' || t.cat === f) &&
+            (!query || t.name.toLowerCase().includes(query) ||
+             t.intro.toLowerCase().includes(query) ||
+             t.scenarios.toLowerCase().includes(query))
         );
-        filtered.forEach(t => {
+        grid.replaceChildren(...filtered.map(t => {
+            const card = cards.get(t);
+            if (card) return card;
             const div = document.createElement('div');
             div.className = 'card';
             div.innerHTML = `<div class="card-cat">${t.cat}</div><h3 class="card-title">${t.name}</h3><div class="card-desc">${t.intro}</div><div class="card-btns"><button class="btn btn-detail" onclick="show('${t.name}')">详细内容</button><a href="${t.url}" target="_blank" class="btn btn-main">直接进入</a></div>`;
-            grid.appendChild(div);
-        });
+            cards.set(t, div);
+            return div;
+        }));
     }
 
     cats.forEach(c => {
@@ -732,7 +844,7 @@
         filterBar.appendChild(b);
     });
 
-    search.oninput = (e) => render(document.querySelector('.filter-btn.active').innerText, e.target.value);
+    search.oninput = (e) => render(document.querySelector('.filter-btn.active').textContent, e.target.value);
 
     function show(n) {
         const t = tools.find(x => x.name === n);
@@ -749,13 +861,13 @@
     window.onclick = (e) => { if(e.target === document.getElementById('modal')) document.getElementById('modal').style.display = 'none'; };
 
     async function callAI() {
+        const btn = document.getElementById('aiBtn');
+        if (btn.disabled) return;
         const url = document.getElementById('apiUrl').value;
         const key = document.getElementById('apiKey').value;
         const model = document.getElementById('modelName').value;
         const q = document.getElementById('chatInput').value;
         const out = document.getElementById('aiOut');
-        const btn = document.getElementById('aiBtn');
-
         if(!key || !q) { out.innerText = "错误：请提供 API Key 和详细的需求描述。"; return; }
         
         // 保存缓存
@@ -789,4 +901,4 @@
     render();
 </script>
 </body>
-</html>
+</html>html>

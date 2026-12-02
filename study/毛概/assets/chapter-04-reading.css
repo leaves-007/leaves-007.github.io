@@ -1,0 +1,621 @@
+/*
+ * Local reading sample, loaded only by chapter-04.html in this isolated copy.
+ * Scope: body.reading-sample[data-reading-sample="chapter-04"].
+ * Content, IDs, answers, events, scoring and storage stay with the shared scripts.
+ */
+
+body.reading-sample[data-reading-sample="chapter-04"] {
+  --reading-paper: #faf8f4;
+  --reading-ink: #252a30;
+  --reading-muted: #505d68;
+  --reading-accent: #953e32;
+  --reading-good: #2f6b4f;
+  --reading-bad: #a34538;
+  --reading-line: rgba(37, 42, 48, 0.13);
+  --reading-soft: rgba(149, 62, 50, 0.06);
+  --reading-soft-good: rgba(47, 107, 79, 0.07);
+  --reading-soft-bad: rgba(163, 69, 56, 0.07);
+  --reading-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --reading-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --font-main: var(--reading-serif);
+  --font-display: var(--reading-serif);
+  --bg: #f4efe7;
+  --bg-deep: #e9dfd1;
+  --paper: var(--reading-paper);
+  --ink: var(--reading-ink);
+  --muted: var(--reading-muted);
+  --line: var(--reading-line);
+  --accent: var(--reading-accent);
+  --accent-soft: #a95545;
+  --accent-2: #505d68;
+  --good: var(--reading-good);
+  --bad: var(--reading-bad);
+  --shadow: 0 10px 30px rgba(37, 42, 48, 0.07);
+  --radius-xl: 18px;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+}
+
+/* Keep the local page background exactly as the shared stylesheet draws it. */
+
+body.reading-sample[data-reading-sample="chapter-04"] .page-shell {
+  max-width: 1280px;
+  gap: 14px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .fade-in {
+  animation: none;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .hero {
+  padding: 16px 20px;
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-lg);
+  background: var(--reading-paper);
+  box-shadow: none;
+  overflow: visible;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .hero::after {
+  display: none;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .hero-title {
+  max-width: 980px;
+  padding-right: 168px;
+  font-family: var(--reading-serif);
+  font-size: clamp(1.15rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: var(--reading-ink);
+  text-wrap: balance;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .hero-meta {
+  margin-top: 8px;
+  gap: 6px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .chip {
+  min-height: 0;
+  padding: 3px 8px;
+  border: 1px solid var(--reading-line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--reading-muted);
+  font-family: var(--reading-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-row {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-row a {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--reading-ink);
+  font-family: var(--reading-sans);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .panel,
+body.reading-sample[data-reading-sample="chapter-04"] .question-card,
+body.reading-sample[data-reading-sample="chapter-04"] .metric-card,
+body.reading-sample[data-reading-sample="chapter-04"] .chapter-card,
+body.reading-sample[data-reading-sample="chapter-04"] .empty-card {
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-lg);
+  background: var(--reading-paper);
+  box-shadow: none;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .section-title {
+  font-family: var(--reading-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--reading-ink);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .control-group {
+  background: transparent;
+  border-color: var(--reading-line);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .control-group h3 {
+  font-family: var(--reading-sans);
+  font-size: 0.94rem;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .section-caption,
+body.reading-sample[data-reading-sample="chapter-04"] .muted {
+  color: var(--reading-muted);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] label,
+body.reading-sample[data-reading-sample="chapter-04"] button,
+body.reading-sample[data-reading-sample="chapter-04"] input,
+body.reading-sample[data-reading-sample="chapter-04"] select,
+body.reading-sample[data-reading-sample="chapter-04"] textarea {
+  font-family: var(--reading-sans);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] input,
+body.reading-sample[data-reading-sample="chapter-04"] select,
+body.reading-sample[data-reading-sample="chapter-04"] textarea {
+  min-height: 44px;
+  border-color: rgba(80, 93, 104, 0.32);
+  border-radius: var(--radius-sm);
+  background: #fffdfa;
+  color: var(--reading-ink);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .ghost-button,
+body.reading-sample[data-reading-sample="chapter-04"] .primary-button,
+body.reading-sample[data-reading-sample="chapter-04"] .secondary-button,
+body.reading-sample[data-reading-sample="chapter-04"] .danger-button {
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  box-shadow: none;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--reading-accent);
+  outline-offset: 2px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] ::selection {
+  background: rgba(149, 62, 50, 0.16);
+  color: var(--reading-ink);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .layout-three {
+  grid-template-columns: minmax(240px, 300px) minmax(0, 780px) minmax(220px, 260px);
+  gap: 16px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .page-shell.has-active-session .layout-three {
+  grid-template-columns: minmax(220px, 280px) minmax(0, 800px) minmax(220px, 260px);
+  justify-content: center;
+}
+
+/* Question card: flatten wrappers so reading order can follow the task. */
+body.reading-sample[data-reading-sample="chapter-04"] .question-card {
+  display: grid;
+  gap: 0;
+  width: 100%;
+  max-width: 800px;
+  padding: 22px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-content-scroll,
+body.reading-sample[data-reading-sample="chapter-04"] .question-bottom-bar,
+body.reading-sample[data-reading-sample="chapter-04"] .question-footer,
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-row {
+  display: contents;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-meta {
+  order: 1;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-meta:nth-of-type(2) {
+  order: 2;
+  margin-bottom: 10px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-stem {
+  order: 3;
+  margin: 0 0 16px;
+  font-family: var(--reading-serif);
+  font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+  font-weight: 600;
+  line-height: 1.85;
+  color: var(--reading-ink);
+  text-wrap: pretty;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-material {
+  order: 4;
+  margin-bottom: 14px;
+  border: 1px solid var(--reading-line);
+  border-left: 3px solid var(--reading-accent);
+  border-radius: 0;
+  background: var(--reading-soft);
+  color: var(--reading-ink);
+  line-height: 1.8;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info {
+  order: 5;
+  min-width: 0;
+  margin-bottom: 14px;
+  padding: 8px 0 10px;
+  border-top: 1px solid var(--reading-line);
+  border-bottom: 1px solid var(--reading-line);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  font-family: var(--reading-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--reading-muted);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-label > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-label .muted {
+  color: var(--reading-ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-shell {
+  height: 5px;
+  margin-top: 6px;
+  background: rgba(80, 93, 104, 0.14);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-bar {
+  background: var(--reading-accent);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .answer-host {
+  order: 6;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .options-list {
+  gap: 10px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-item {
+  gap: 10px;
+  align-items: flex-start;
+  min-height: 56px;
+  padding: 12px;
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-md);
+  background: #fffdfa;
+  color: var(--reading-ink);
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-item:hover {
+  border-color: rgba(149, 62, 50, 0.42);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-item input {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  margin: 3px 0 0;
+  accent-color: var(--reading-accent);
+  cursor: pointer;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-key {
+  min-width: 18px;
+  padding-top: 1px;
+  color: var(--reading-accent);
+  font-family: var(--reading-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-item > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.98rem;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .option-item.is-selected {
+  border-color: var(--reading-accent);
+  background: var(--reading-soft);
+  box-shadow: inset 0 0 0 1px var(--reading-accent);
+}
+
+/* State is expressed with a written label as well as color and the checkbox. */
+body.reading-sample[data-reading-sample="chapter-04"] .question-content-scroll:has(.result-banner) .option-item.is-selected::after {
+  content: "已选";
+  align-self: flex-start;
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 2px 6px;
+  border: 1px solid rgba(149, 62, 50, 0.24);
+  border-radius: 4px;
+  color: var(--reading-accent);
+  font-family: var(--reading-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row {
+  order: 7;
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row .primary-button {
+  border: 1px solid var(--reading-accent);
+  background: var(--reading-accent);
+  color: #fffdfa;
+  font-weight: 600;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row .ghost-button {
+  border: 1px solid var(--reading-line);
+  background: transparent;
+  color: var(--reading-ink);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row button:hover {
+  border-color: var(--reading-ink);
+  background: var(--reading-ink);
+  color: #fffdfa;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row .primary-button:hover {
+  border-color: #743026;
+  background: #743026;
+}
+
+/* Answer and explanation follow submission in the reading order. */
+body.reading-sample[data-reading-sample="chapter-04"] .question-content-scroll > .control-stack:not(.answer-host) {
+  order: 8;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--reading-line);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .result-banner {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-family: var(--reading-sans);
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .result-good {
+  border: 1px solid rgba(47, 107, 79, 0.3);
+  background: var(--reading-soft-good);
+  color: var(--reading-good);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .result-bad {
+  border: 1px solid rgba(163, 69, 56, 0.3);
+  background: var(--reading-soft-bad);
+  color: var(--reading-bad);
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .answer-detail {
+  margin: 0;
+  color: var(--reading-ink);
+  font-size: 0.98rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .explanation-reveal-shell {
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-md);
+  background: transparent;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .explanation-reveal-title {
+  font-family: var(--reading-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .explanation-reveal-body {
+  color: var(--reading-muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .explanation-reveal-toggle {
+  min-height: 44px;
+  padding: 9px 14px;
+  border-color: var(--reading-line);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--reading-accent);
+  font-size: 0.9rem;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-button-group {
+  order: 9;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-button-group button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--reading-line);
+  background: transparent;
+  color: var(--reading-ink);
+  font-size: 0.88rem;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .nav-button-group button:hover:not(:disabled) {
+  border-color: var(--reading-ink);
+  background: var(--reading-ink);
+  color: #fffdfa;
+}
+
+body.reading-sample[data-reading-sample="chapter-04"] .question-overview-panel {
+  border: 1px solid var(--reading-line);
+  border-radius: var(--radius-lg);
+  background: var(--reading-paper);
+  box-shadow: none;
+}
+
+/* Narrow screens: header, controls and the answer bar stay in normal flow. */
+@media (max-width: 980px) {
+  body.reading-sample[data-reading-sample="chapter-04"] .layout-three,
+  body.reading-sample[data-reading-sample="chapter-04"] .page-shell.has-active-session .layout-three {
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .question-card {
+    max-width: none;
+  }
+}
+
+@media (max-width: 768px) {
+  body.reading-sample[data-reading-sample="chapter-04"] {
+    padding: 14px 12px 32px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .page-shell {
+    gap: 12px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .hero {
+    padding: 12px 14px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .hero-title {
+    padding-right: 0;
+    font-size: 1.12rem;
+    line-height: 1.5;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .nav-row {
+    position: static;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .nav-row a {
+    min-height: 44px;
+    padding: 8px 12px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .hero-meta {
+    margin-top: 6px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .chip {
+    font-size: 0.78rem;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .question-card {
+    padding: 16px 14px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .question-stem {
+    font-size: 1.04rem;
+    line-height: 1.8;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .option-item {
+    padding: 11px 10px;
+    line-height: 1.75;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .option-item > span:last-child {
+    font-size: 0.97rem;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .bottom-action-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .nav-button-group {
+    justify-content: stretch;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .nav-button-group button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 6px;
+    font-size: 0.84rem;
+  }
+
+  /* The overview drawer becomes an inline section instead of a fixed overlay. */
+  body.reading-sample[data-reading-sample="chapter-04"] .question-overview-shell {
+    position: static;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    z-index: auto;
+  }
+}
+
+@media (max-width: 360px) {
+  body.reading-sample[data-reading-sample="chapter-04"] {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .hero {
+    padding: 11px 12px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .hero-title {
+    font-size: 1.02rem;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .question-card {
+    padding: 14px 11px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .option-item {
+    gap: 8px;
+    padding: 10px 8px;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .option-item > span:last-child {
+    font-size: 0.95rem;
+  }
+
+  body.reading-sample[data-reading-sample="chapter-04"] .nav-progress-info .progress-label {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.reading-sample[data-reading-sample="chapter-04"] *,
+  body.reading-sample[data-reading-sample="chapter-04"] *::before,
+  body.reading-sample[data-reading-sample="chapter-04"] *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

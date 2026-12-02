@@ -970,8 +970,12 @@ body {
 }
 
 </style>
+<link rel="stylesheet" href="shared/nuclear-quiz-reading.css?v=20261202-columns">
+<link rel="stylesheet" href="/css/qixia-study-navigation.css?v=20261202-toc2">
 </head>
 <body>
+<nav class="qixia-study-return" aria-label="学习区导航" data-qixia-study-navigation><a href="/study/">返回学习区</a></nav>
+
 
 <header id="exampass-header">
   <div class="header-left"><span class="header-brand">ExamPass Assistant</span></div>
@@ -987,7 +991,12 @@ body {
 <p style="text-align:center;color:var(--ink-light)">来源文件 4 份，原始题目 3720 道，去重后 232 道。</p>
 <div class="hero-metrics"><div class="hero-metric"><strong>232</strong><span>重点题数</span></div><div class="hero-metric"><strong>165</strong><span>可自动判分</span></div><div class="hero-metric"><strong>6</strong><span>题型分区</span></div><div class="hero-metric"><strong>18</strong><span>无标准答案主观题</span></div></div>
 </section>
-<div class="layout-three">
+<div class="layout-three" data-reading-order="question-first">
+<section class="study-question-panel">
+<div id="score-box"><div class="score-num" id="score-num">0 / 0</div><div class="score-label">自动判分得分</div><div id="score-detail" style="margin-top:8px;color:var(--ink-light)"></div></div>
+<div id="questions-container" class="section-block"></div>
+</section>
+
 <aside class="study-side-panel">
 <div class="quiz-meta"><a class="meta-card meta-card-link" href="#questions-container"><strong>232</strong><span>重点题数</span></a><a class="meta-card meta-card-link" href="#section-choice"><strong>165</strong><span>可自动判分</span></a><a class="meta-card meta-card-link" href="核电厂重点版题库_错题本.html"><strong id="wrongbook-stat-count">0</strong><span>错题本</span></a><a class="meta-card meta-card-link" href="#card-short-1c3665cc0896"><strong>18</strong><span>无标准答案主观题</span></a><a class="meta-card meta-card-link" href="#section-choice" onclick="return jumpToSection('choice')"><strong>70</strong><span>一、单选题</span></a><a class="meta-card meta-card-link" href="#section-multi" onclick="return jumpToSection('multi')"><strong>54</strong><span>二、多选题</span></a><a class="meta-card meta-card-link" href="#section-fill" onclick="return jumpToSection('fill')"><strong>32</strong><span>三、填空题</span></a><a class="meta-card meta-card-link" href="#section-tf" onclick="return jumpToSection('tf')"><strong>9</strong><span>四、判断题</span></a><a class="meta-card meta-card-link" href="#section-short" onclick="return jumpToSection('short')"><strong>65</strong><span>五、简答题</span></a><a class="meta-card meta-card-link" href="#section-essay" onclick="return jumpToSection('essay')"><strong>2</strong><span>七、论述题</span></a></div>
 <section class="focus-module"><h2>重点版说明</h2><p>依据《核电厂设备_录音转写稿_章节题型版》中的章节与题型重点筛题</p><div class="quiz-meta"><div class="meta-card"><strong>232</strong><span>重点题数</span></div><div class="meta-card"><strong>7</strong><span>覆盖重点章节</span></div></div></section>
@@ -995,10 +1004,6 @@ body {
 <section class="study-toolbar no-print" id="study-actions"><div class="study-toolbar-title">重点练习操作</div><div class="quiz-toolbar"><button onclick="showFocusOnly()">只看重点题</button><button onclick="showFavoritesOnly()">只看错题</button><button onclick="window.location.href='核电厂重点版题库_错题本.html'">打开错题本</button><button onclick="showAllQuestions()">显示全部</button><button onclick="clearWrongbook()">清空错题本</button><button onclick="resetPageState()">重置本页</button></div></section>
 <nav id="section-nav" class="section-nav no-print"><a class="section-jump" data-section-jump="choice" href="#section-choice" onclick="return jumpToSection('choice')"><strong>70</strong><span>一、单选题</span></a><a class="section-jump" data-section-jump="multi" href="#section-multi" onclick="return jumpToSection('multi')"><strong>54</strong><span>二、多选题</span></a><a class="section-jump" data-section-jump="fill" href="#section-fill" onclick="return jumpToSection('fill')"><strong>32</strong><span>三、填空题</span></a><a class="section-jump" data-section-jump="tf" href="#section-tf" onclick="return jumpToSection('tf')"><strong>9</strong><span>四、判断题</span></a><a class="section-jump" data-section-jump="short" href="#section-short" onclick="return jumpToSection('short')"><strong>65</strong><span>五、简答题</span></a><a class="section-jump" data-section-jump="essay" href="#section-essay" onclick="return jumpToSection('essay')"><strong>2</strong><span>七、论述题</span></a></nav>
 </aside>
-<section class="study-question-panel">
-<div id="score-box"><div class="score-num" id="score-num">0 / 0</div><div class="score-label">自动判分得分</div><div id="score-detail" style="margin-top:8px;color:var(--ink-light)"></div></div>
-<div id="questions-container" class="section-block"></div>
-</section>
 <aside class="question-overview-shell no-print" id="question-overview-shell">
 <button type="button" class="overview-mobile-toggle" id="overview-mobile-toggle" onclick="return toggleOverviewDrawer()">题目概览</button>
 <section class="question-overview-panel" id="question-overview-panel"></section>
@@ -1802,6 +1807,13 @@ function renderOverviewLegend() {
     + '</div>';
 }
 
+var renderedOverviewQuestions = null;
+var renderedOverviewButtons = [];
+
+function getOverviewItemClass(questionId, index) {
+  return resolveOverviewStatusClass(getOverviewQuestionStatus(questionId, index));
+}
+
 function renderQuestionOverview(activeQuestions) {
   var shell = document.getElementById('question-overview-shell');
   var panel = document.getElementById('question-overview-panel');
@@ -1817,7 +1829,25 @@ function renderQuestionOverview(activeQuestions) {
     ? '题目概览 ' + (currentQuestionIndex + 1) + '/' + activeQuestions.length
     : '题目概览';
 
+  if (renderedOverviewQuestions &&
+      renderedOverviewQuestions.length === activeQuestions.length &&
+      activeQuestions.every(function(question, index) {
+        return question === renderedOverviewQuestions[index];
+      })) {
+    for (var i = 0; i < renderedOverviewButtons.length; i++) {
+      var button = renderedOverviewButtons[i];
+      var index = Number(button.dataset.overviewIndex);
+      var className = 'overview-button ' + getOverviewItemClass(activeQuestions[index].id, index);
+      if (button.className !== className) {
+        button.className = className;
+      }
+    }
+    return;
+  }
+
+  renderedOverviewQuestions = activeQuestions;
   if (!activeQuestions.length) {
+    renderedOverviewButtons = [];
     panel.innerHTML = ''
       + '<div class="overview-header">'
       + '<div><h2 class="section-title">题目概览</h2><div class="section-caption">按题号快速跳转当前题集。</div></div>'
@@ -1842,8 +1872,8 @@ function renderQuestionOverview(activeQuestions) {
     html += '<div class="overview-grid">';
     for (var itemIndex = 0; itemIndex < group.items.length; itemIndex++) {
       var item = group.items[itemIndex];
-      var stateClass = resolveOverviewStatusClass(getOverviewQuestionStatus(item.id, item.index));
-      html += '<button type="button" class="overview-button ' + stateClass + '" onclick="return jumpToQuestion(' + item.index + ')">' + item.number + '</button>';
+      var stateClass = getOverviewItemClass(item.id, item.index);
+      html += '<button type="button" class="overview-button ' + stateClass + '" data-overview-index="' + item.index + '" onclick="return jumpToQuestion(' + item.index + ')">' + item.number + '</button>';
     }
     html += '</div>';
     html += '</section>';
@@ -1851,6 +1881,7 @@ function renderQuestionOverview(activeQuestions) {
 
   html += '</div>';
   panel.innerHTML = html;
+  renderedOverviewButtons = panel.querySelectorAll(".overview-button");
 }
 
 function jumpToQuestion(index) {
@@ -1995,10 +2026,8 @@ function resetPageState() {
   window.location.reload();
 }
 
-document.addEventListener('DOMContentLoaded', build);
-if (document.readyState === 'interactive' || document.readyState === 'complete') {
-  build();
-}
+// The controls are already in the DOM. MathJax typesets after its deferred script loads.
+build();
 
 </script>
 </body>

@@ -1,0 +1,334 @@
+/* ---------- 内页：暖纸阅读版 ---------- */
+/* 作用域限定在共享主题的普通内页，不影响首页、友链页与导出笔记专用排版。 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) {
+  --paper: #f8f3ea;
+  --paper-deep: #efe6d6;
+  --ink: #2b2420;
+  --ink-soft: rgba(43, 36, 32, 0.74);
+  --ink-faint: rgba(43, 36, 32, 0.52);
+  --cinnabar: #b3352b;
+  --cinnabar-deep: #8e2219;
+  --hairline: rgba(43, 36, 32, 0.16);
+  --hairline-strong: rgba(43, 36, 32, 0.4);
+  --card: rgba(250, 246, 238, 0.86);
+  --card-strong: rgba(255, 252, 246, 0.94);
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+  --text-faint: var(--ink-faint);
+  --accent: var(--cinnabar);
+  --accent-soft: rgba(179, 53, 43, 0.08);
+  --border: var(--hairline);
+  --border-strong: rgba(179, 53, 43, 0.42);
+  --radius: 6px;
+  color: var(--ink);
+}
+
+/* 面板：暖白、高可读，保留轻微纸纹与原背景 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .rail-card,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-page,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .section-card {
+  background-color: var(--card);
+  background-image: radial-gradient(rgba(43, 36, 32, 0.045) 0.6px, transparent 0.7px);
+  background-size: 7px 7px;
+  border: 1px solid var(--hairline-strong);
+  box-shadow:
+    0 16px 40px rgba(20, 14, 10, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* 标题：延续首页的纸刊字感，分隔线改为暖色发丝线 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-header {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 3px double var(--hairline-strong);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-header h1 {
+  color: var(--ink);
+  font-size: clamp(34px, 5vw, 48px);
+  letter-spacing: 0.04em;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .eyebrow {
+  color: var(--cinnabar-deep);
+  letter-spacing: 0.22em;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-header p:not(.eyebrow),
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-meta {
+  color: var(--ink-soft);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-meta time {
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 返回首页：与友链页同款的细边书签 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .page-home-link {
+  color: var(--cinnabar-deep);
+  background: transparent;
+  border-color: rgba(179, 53, 43, 0.45);
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* 正文：深墨色文字、暖色链接、朱砂引用边 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose {
+  color: var(--ink);
+  font-size: 16.5px;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose h2,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose h3 {
+  color: var(--ink);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose h2 {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose a {
+  color: var(--cinnabar-deep);
+  text-decoration-color: rgba(179, 53, 43, 0.5);
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose a:hover,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose a:focus-visible {
+  color: var(--ink);
+  text-decoration-color: var(--cinnabar);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose blockquote {
+  color: var(--ink-soft);
+  background: rgba(255, 252, 246, 0.7);
+  border-left: 3px solid var(--cinnabar);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose th {
+  color: var(--cinnabar-deep);
+  background: rgba(255, 252, 246, 0.7);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose td {
+  border-bottom-color: var(--hairline);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose .headerlink {
+  color: var(--ink-faint);
+  text-decoration: none;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose .headerlink::after {
+  content: "#";
+}
+
+/* 归档 / 文章列表：书脊式条目 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row {
+  grid-template-columns: 118px minmax(0, 1fr);
+  padding: 12px 10px;
+  border-top: 1px solid var(--hairline);
+  border-radius: 0;
+  background: transparent;
+  transition: color 160ms ease, background 160ms ease, padding 160ms ease;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:hover,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:focus-visible {
+  color: var(--cinnabar-deep);
+  background: var(--accent-soft);
+  padding-left: 16px;
+  outline: none;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row time {
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row span {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:hover span,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:focus-visible span {
+  color: var(--cinnabar-deep);
+}
+
+/* 左栏：头像与站名 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .avatar-link {
+  border-color: rgba(255, 252, 246, 0.86);
+  box-shadow: 0 12px 28px rgba(20, 14, 10, 0.2);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .avatar-link:hover,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .avatar-link:focus-visible {
+  outline: 2px solid var(--cinnabar);
+  outline-offset: 4px;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .site-title strong {
+  color: var(--ink);
+  font-family: var(--qixia-serif);
+  font-size: 26px;
+  font-weight: 400;
+  text-shadow: none;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .site-title small {
+  color: var(--ink-faint);
+  text-shadow: none;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .left-intro-card h2,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .side-widget h2 {
+  color: var(--cinnabar-deep);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .left-intro-card p {
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .left-intro-card .notice-date {
+  color: var(--ink-faint);
+  font-size: 13px;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .left-intro-card hr {
+  background: var(--hairline);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .mini-icon-link {
+  color: var(--ink-soft);
+  background: rgba(255, 252, 246, 0.6);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .mini-icon-link:hover,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .mini-icon-link:focus-visible {
+  color: var(--cinnabar-deep);
+  background: var(--card-strong);
+  border-color: var(--border-strong);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts a {
+  border-top-color: var(--hairline);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts time {
+  color: var(--ink-faint);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts span {
+  color: var(--ink);
+  transition: color 160ms ease;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts a:hover span,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts a:focus-visible span {
+  color: var(--cinnabar-deep);
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .compact-posts a:focus-visible {
+  outline: 2px solid var(--cinnabar);
+  outline-offset: 2px;
+}
+
+/* 全局可见焦点 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) a:focus-visible {
+  outline: 2px solid var(--cinnabar);
+  outline-offset: 3px;
+}
+
+/* 落叶：降低密度，保留氛围 */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .falling-leaves {
+  inset: -10vh 0 0;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .falling-leaf {
+  opacity: 0;
+  filter: drop-shadow(0 6px 10px rgba(90, 24, 36, 0.12));
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-2,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-4,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-6,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-8,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-9,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-10,
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-12 {
+  display: none;
+}
+
+/* 入场：只做 4px 位移，面板与正文从第一帧起就完全不透明，不依赖 JS */
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-page {
+  animation: reading-enter 240ms ease-out both;
+}
+
+body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .rail-card {
+  animation: reading-enter 240ms ease-out both;
+}
+
+@keyframes reading-enter {
+  from {
+    transform: translateY(4px);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 760px) {
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-page {
+    padding: 22px 20px 24px;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-header h1 {
+    font-size: 32px;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .prose {
+    font-size: 16px;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row {
+    grid-template-columns: 1fr;
+    padding: 11px 6px;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:hover,
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .post-row:focus-visible {
+    padding-left: 10px;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-3,
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .leaf-7 {
+    display: none;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .falling-leaf {
+    opacity: 0;
+    animation-duration: 34s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .falling-leaves {
+    display: none;
+  }
+
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .content-page,
+  body.inner-page:not(.home-page):not(.links-page):not(.study-note-shell) .rail-card {
+    animation: none;
+  }
+}

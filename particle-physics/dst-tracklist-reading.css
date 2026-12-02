@@ -1,0 +1,69 @@
+/* Page-scoped layout for the Office-exported DST/REC TrackList. */
+html {
+  color-scheme: light;
+}
+
+body {
+  max-width: 72em;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 40px);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.Section1 {
+  max-width: 100%;
+}
+
+.table-scroll {
+  max-width: 100%;
+  margin: 1em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.35) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll:focus-visible {
+  outline: 2px solid #953e32;
+  outline-offset: 2px;
+}
+
+table.MsoTableGrid {
+  width: max-content;
+  min-width: 100%;
+  max-width: none;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+table.MsoTableGrid td,
+table.MsoTableGrid th {
+  overflow-wrap: normal;
+}
+
+a[name] {
+  scroll-margin-top: 1rem;
+}
+
+a[href^="#"] {
+  color: #1a5fb4;
+}
+
+a:focus-visible {
+  outline: 2px solid #953e32;
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  table.MsoTableGrid {
+    font-size: 13px;
+  }
+}

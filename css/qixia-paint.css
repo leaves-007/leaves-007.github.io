@@ -1,0 +1,251 @@
+/* Colors and surfaces sampled from the autumn illustration. */
+body.home-page,
+body.inner-page {
+  --qixia-ink: #28383e;
+  --qixia-muted: #48606a;
+  --qixia-maple: #964635;
+  --qixia-paper: #fff7ea;
+  --qixia-hairline: #74513a35;
+  --qixia-hover-wash: #5368730d;
+  --qixia-maple-wash: #a65b4220;
+  --qixia-paper-surface: linear-gradient(142deg, #fff9ef, var(--qixia-paper) 62%, #fbefdf);
+  --qixia-paper-shadow: 0 3px 0 #293b454d, 0 16px 40px #25353e40;
+  --text: var(--qixia-ink);
+  --text-soft: var(--qixia-muted);
+  --text-faint: #526873;
+  --accent: var(--qixia-maple);
+  --border: var(--qixia-hairline);
+  background-image: linear-gradient(#28383e0c, #26384324), var(--site-bg-image);
+}
+
+body.home-page .home-header,
+body.inner-page .home-header,
+body.inner-page .rail-card {
+  background: #faedda;
+  border-color: var(--qixia-hairline);
+  border-radius: 19px 15px 19px 16px;
+  box-shadow: 0 2px 0 #293b4533, 0 9px 26px #25353e38;
+}
+
+body.home-page .home-header {
+  border-radius: 19px 16px 0 0;
+  box-shadow: 0 3px 0 #5e48381f;
+}
+
+body.home-page .home-panel,
+body.inner-page .content-page,
+body.inner-page.links-page .content-page {
+  background: var(--qixia-paper-surface);
+  border-color: var(--qixia-hairline);
+  border-radius: 23px 19px 25px 18px;
+  box-shadow: var(--qixia-paper-shadow);
+}
+
+body.home-page .home-panel {
+  border-radius: 0 0 25px 18px;
+}
+
+body.inner-page:has(:is(.post-page, .physics-page)) {
+  background-image: linear-gradient(#28383e25, #26384345), var(--site-bg-image);
+}
+
+body.inner-page :is(.post-page, .physics-page) { background: #fff8ed; }
+body.inner-page :is(.post-page, .physics-page) .prose table { background: #fffaf3; }
+body.inner-page :is(.post-page, .physics-page) .prose th { background: #f4e7d6; }
+
+body.inner-page:has(.post-page) .rail-card {
+  background: #f3e7d7;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px #25353e26;
+}
+
+body.inner-page :is(.post-meta, .post-meta time, .post-meta a, .inner-page-description, .compact-posts time, .left-intro-card .notice-date) {
+  color: #3b5159;
+  letter-spacing: 0.01em;
+}
+
+.home-header .home-avatar {
+  box-shadow: 0 0 0 2px #fff7eb, 0 0 0 3px #80655445;
+}
+
+body.home-page .home-nav a,
+body.inner-page .home-nav a {
+  border-radius: 12px 9px 11px 10px;
+}
+
+body.home-page .home-nav a:hover,
+body.inner-page .home-nav a:hover,
+body.inner-page .home-nav a[aria-current="page"] {
+  color: #354e5a;
+  background: #dbe4e2;
+}
+
+body.home-page .home-sections {
+  gap: 12px;
+  grid-auto-rows: minmax(118px, 1fr);
+}
+
+body.home-page .home-section {
+  --qixia-tile: #f8e8d8;
+  --qixia-icon-paper: #efc9b4;
+  --qixia-icon-ink: #8b412e;
+  background: linear-gradient(118deg, var(--qixia-tile), #fff9ef 125%);
+  border: 1px solid #74513a26;
+  border-radius: 19px 15px 22px 17px;
+  box-shadow: 0 2px 5px #74513a16;
+}
+
+body.home-page .home-section--quarks {
+  --qixia-tile: #e8eeea;
+  --qixia-icon-paper: #cadbdc;
+  --qixia-icon-ink: #335868;
+  border-radius: 15px 21px 17px 20px;
+}
+
+body.home-page .home-section--book {
+  --qixia-tile: #f7eed9;
+  --qixia-icon-paper: #ead6ad;
+  --qixia-icon-ink: #76552b;
+  border-radius: 20px 17px 16px 22px;
+}
+
+body.home-page .home-section-title {
+  letter-spacing: 0.065em;
+}
+
+body.home-page .home-section-title a::after {
+  border-radius: 16px;
+}
+
+body.home-page .home-section-icon {
+  width: 47px;
+  height: 45px;
+  color: var(--qixia-icon-ink);
+  background: var(--qixia-icon-paper);
+  border: 1px solid #74513a1c;
+  border-radius: 43% 51% 45% 49%;
+}
+
+body.home-page .home-section--quarks .home-section-icon {
+  border-radius: 51% 43% 55% 42%;
+}
+
+body.home-page .home-section--book .home-section-icon {
+  border-radius: 42% 50% 44% 53%;
+}
+
+body.home-page .home-section-icon svg {
+  color: var(--qixia-icon-ink);
+}
+
+body.home-page .home-section-arrow {
+  color: var(--qixia-icon-ink);
+}
+
+body.home-page .home-section-links {
+  padding-left: 69px;
+}
+
+body.home-page .home-label {
+  color: #415c67;
+  letter-spacing: 0.13em;
+}
+
+body.home-page .home-notice {
+  position: relative;
+  padding: 16px 18px 8px;
+  background: linear-gradient(125deg, #fae9d4, #fff4e2);
+  border: 1px solid #8a573130;
+  border-radius: 16px 16px 19px 13px;
+}
+
+body.home-page .home-notice::after {
+  position: absolute;
+  inset: 9px 13px auto auto;
+  width: 33px;
+  height: 33px;
+  background: url("../images/qixia-brand-maple.webp") center / contain no-repeat;
+  content: "";
+  opacity: 0.72;
+  pointer-events: none;
+  transform: rotate(14deg);
+}
+
+body.home-page .home-recent-row {
+  padding-inline: 6px;
+}
+
+body.inner-page .content-header .page-home-link {
+  background: #f7ebd9;
+  border-radius: 11px 9px 10px 8px;
+}
+
+body.inner-page .content-header-top--section-icon .section-icon {
+  margin-right: 0;
+  padding: 7px;
+  color: #375a68;
+  background: #dae6e3;
+  border-radius: 45% 51% 43% 50%;
+}
+
+body.inner-page .study-page .content-header-top--section-icon .section-icon {
+  color: #7c532b;
+  background: #efdfbc;
+  border-radius: 50% 41% 47% 42%;
+}
+
+body.inner-page .link-card {
+  border-radius: 14px;
+}
+
+body.inner-page .prose th {
+  background: #48667213;
+}
+
+@media (max-width: 860px) {
+  body.home-page .home-sections {
+    grid-auto-rows: minmax(112px, auto);
+  }
+}
+
+@media (max-width: 699px) {
+  body.home-page,
+  body.inner-page {
+    background-position: 57% center;
+  }
+
+  body.home-page .home-header,
+  body.inner-page .home-header {
+    border-radius: 16px 13px 0 0;
+  }
+
+  body.home-page .home-sections {
+    gap: 8px;
+    grid-auto-rows: minmax(48px, auto);
+  }
+
+  body.home-page .home-section-title {
+    letter-spacing: 0.055em;
+  }
+
+  body.home-page .home-section-title a {
+    padding-inline: 7px;
+  }
+
+  body.home-page .home-section-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  body.home-page .home-section-links {
+    padding-left: 54px;
+  }
+
+  body.home-page .home-notice {
+    padding: 12px 12px 8px;
+  }
+
+  body.inner-page .content-header-top--section-icon .section-icon {
+    padding: 5px;
+  }
+}

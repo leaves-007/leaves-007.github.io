@@ -458,7 +458,7 @@ a {
   box-shadow: 0 12px 24px rgba(36, 93, 111, 0.22);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 980px) {
   .layout-three {
     grid-template-columns: minmax(260px, 320px) minmax(0, 1fr);
   }

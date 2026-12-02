@@ -1,0 +1,155 @@
+.qixia-discussions {
+  margin-block: 2rem;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--qixia-hairline);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  --waline-theme-color: var(--qixia-maple);
+  --waline-active-color: #793526;
+  --waline-color: var(--qixia-ink);
+  --waline-info-color: var(--qixia-muted);
+  --waline-border-color: var(--qixia-hairline);
+  --waline-bg-color: var(--qixia-paper);
+  --waline-bg-color-light: #fff9ef;
+  --qixia-discussion-maple: url('../images/discussion-maple.webp');
+}
+
+.qixia-discussions.qixia-standalone {
+  --qixia-maple: #9b4939;
+  --qixia-ink: #283c43;
+  --qixia-muted: #526870;
+  --qixia-hairline: #dcc9b6;
+  --qixia-paper: #fff8ed;
+}
+
+.qixia-discussions h2 {
+  margin: 0 0 0.75rem;
+  color: var(--qixia-ink);
+  font-size: 1.35rem;
+}
+
+.qixia-discussions :focus-visible {
+  outline: 2px solid var(--qixia-maple);
+  outline-offset: 3px;
+}
+
+.qixia-discussions [data-discussions-status],
+.qixia-siteviews {
+  color: var(--qixia-muted);
+  font-size: 0.875rem;
+}
+
+.qixia-siteviews {
+  margin: 0.4rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.qixia-discussions .wl-reaction-title {
+  font-size: 1rem;
+}
+
+/* Waline uses the empty-email hash for a guest without an avatar. */
+.qixia-discussions .wl-user-avatar[src*="/avatar/d41d8cd98f00b204e9800998ecf8427e"] {
+  display: none;
+}
+
+.qixia-discussions .wl-user:not(:has(> .wl-user-avatar))::before,
+.qixia-discussions .wl-user:has(> .wl-user-avatar[src*="/avatar/d41d8cd98f00b204e9800998ecf8427e"])::before {
+  content: '';
+  display: block;
+  inline-size: var(--avatar-size);
+  block-size: var(--avatar-size);
+  border: 1px solid var(--qixia-hairline);
+  border-radius: var(--waline-avatar-radius);
+  background: #f8ead7 var(--qixia-discussion-maple) center / 82% no-repeat;
+}
+
+.qixia-discussions .wl-like > svg {
+  display: none;
+}
+
+.qixia-discussions .wl-like::before {
+  content: '';
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  margin-inline-end: 0.2em;
+  background: url('../images/leaf-acer-palmatum.webp') center / contain no-repeat;
+}
+
+.qixia-discussions .wl-like[aria-label='取消点赞'] {
+  color: var(--waline-active-color);
+}
+
+.qixia-guestbook-visibility {
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: 0;
+  color: var(--qixia-ink);
+}
+
+.qixia-guestbook-visibility legend {
+  margin-block-end: 0.25rem;
+  color: var(--qixia-muted);
+  font-size: 0.875rem;
+}
+
+.qixia-guestbook-visibility label {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.5rem;
+  gap: 0.4rem;
+  margin-inline-end: 1rem;
+  cursor: pointer;
+}
+
+.qixia-guestbook-visibility input {
+  margin: 0;
+  accent-color: var(--qixia-maple);
+}
+
+.qixia-guestbook-private:not([hidden]) {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1rem;
+  border: 1px solid var(--qixia-hairline);
+  border-radius: 0.65rem;
+}
+
+.qixia-guestbook-private p {
+  margin: 0 0 0.4rem;
+  color: var(--qixia-muted);
+  font-size: 0.875rem;
+}
+
+.qixia-guestbook-private input,
+.qixia-guestbook-private textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin-block-end: 0.35rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--qixia-hairline);
+  border-radius: 0.45rem;
+  background: var(--waline-bg-color-light);
+  color: var(--qixia-ink);
+  font: inherit;
+}
+
+.qixia-guestbook-private button {
+  min-block-size: 2.5rem;
+  padding: 0.35rem 0.85rem;
+  border: 0;
+  border-radius: 0.45rem;
+  background: var(--qixia-maple);
+  color: #fff9ef;
+  font: inherit;
+  cursor: pointer;
+}
+
+.qixia-guestbook-private button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.qixia-guestbook-private [data-private-status]:not(:empty) {
+  margin-block: 0.55rem 0;
+}

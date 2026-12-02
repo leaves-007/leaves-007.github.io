@@ -1,0 +1,47 @@
+.qixia-leaf-field {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.qixia-leaf-foreground {
+  z-index: 3;
+}
+
+.qixia-leaf-field .qixia-environment-leaf {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--leaf-diameter);
+  aspect-ratio: 1;
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+}
+
+.inner-page .qixia-leaf-toggle:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  align-self: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--qixia-muted);
+  cursor: pointer;
+}
+
+.inner-page .qixia-leaf-toggle:hover { background: var(--qixia-maple-wash); color: var(--qixia-maple); }
+.inner-page .qixia-leaf-toggle svg { width: 19px; height: 19px; }
+.inner-page .qixia-leaf-toggle .qixia-leaf-toggle-icon-play,
+.inner-page .qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-icon-pause { display: none; }
+.inner-page .qixia-leaf-toggle[data-qixia-leaf-state='paused'] .qixia-leaf-toggle-icon-play { display: block; }
+

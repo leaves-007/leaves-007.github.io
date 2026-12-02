@@ -1,0 +1,901 @@
+/*
+ * Shared quiz interface for the 毛概 / 国家安全教育 / 习思想 question-bank families.
+ * Scope: .page-shell, the root rendered by practice_app.js, exam_app.js and
+ * wrong_book_app.js. Pages outside these three families never load this file.
+ * Visual language follows assets/chapter-04-reading.css.
+ * Question data, IDs, answer keys, scoring, storage keys and exam behaviour stay
+ * with the shared scripts; this file only carries presentation.
+ * The page background drawn by styles.css is deliberately left untouched.
+ */
+
+/* ---------- 1. Tokens ---------- */
+
+.page-shell {
+  --paper: #fff6e9;
+  --ink: #28383e;
+  --muted: #415b66;
+  --line: rgba(156, 105, 75, 0.24);
+  --line-strong: rgba(65, 91, 102, 0.35);
+  --accent: #9c4a39;
+  --accent-soft: #9c4a39;
+  --accent-2: #536873;
+  --good: #2f6b4f;
+  --bad: #a34538;
+  --warn: #8a5a14;
+  --shadow: none;
+  --radius-xl: 18px;
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+  --quiz-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --quiz-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --quiz-soft: rgba(156, 74, 57, 0.06);
+  --quiz-soft-good: rgba(47, 107, 79, 0.08);
+  --quiz-soft-bad: rgba(163, 69, 56, 0.08);
+  gap: 16px;
+  font-family: var(--quiz-sans);
+  color: var(--ink);
+}
+
+/* ---------- 2. Surfaces ---------- */
+
+.page-shell .hero {
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: none;
+  overflow: visible;
+  backdrop-filter: none;
+}
+
+.page-shell .hero::after {
+  display: none;
+}
+
+.page-shell .panel,
+.page-shell .question-card,
+.page-shell .metric-card,
+.page-shell .chapter-card,
+.page-shell .page-card,
+.page-shell .list-card,
+.page-shell .graph-card,
+.page-shell .empty-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.page-shell .fade-in {
+  animation: none;
+}
+
+/* ---------- 3. Title and navigation ---------- */
+
+.page-shell .hero-title {
+  max-width: 1040px;
+  margin: 0;
+  padding-right: 200px;
+  font-family: var(--quiz-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.page-shell .hero-subtitle {
+  max-width: 900px;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.page-shell .hero-meta {
+  margin-top: 10px;
+  gap: 6px;
+}
+
+.page-shell .chip {
+  min-height: 0;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--quiz-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.page-shell .question-meta .chip {
+  min-height: 0;
+  padding: 3px 8px;
+  font-size: 0.8rem;
+}
+
+.page-shell .question-meta .chip-question-type {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.page-shell .nav-row {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+.page-shell .nav-row a {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--quiz-sans);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.page-shell .nav-row a:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fffdfa;
+  transform: none;
+}
+
+/* ---------- 4. Section headings ---------- */
+
+.page-shell .section-title {
+  margin: 0 0 12px;
+  font-family: var(--quiz-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.page-shell .section-caption,
+.page-shell .muted {
+  color: var(--muted);
+}
+
+.page-shell .control-group {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+
+.page-shell .control-group h3 {
+  font-family: var(--quiz-sans);
+  font-size: 0.94rem;
+}
+
+.page-shell label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ---------- 5. Controls ---------- */
+
+.page-shell :is(.ghost-button, .primary-button, .secondary-button, .danger-button) {
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-family: var(--quiz-sans);
+  font-size: 0.92rem;
+  box-shadow: none;
+  transform: none;
+}
+
+.page-shell .primary-button {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fffdfa;
+  font-weight: 600;
+}
+
+.page-shell .secondary-button {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+}
+
+.page-shell .ghost-button {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+.page-shell .danger-button {
+  border: 1px solid rgba(163, 69, 56, 0.34);
+  background: transparent;
+  color: var(--bad);
+}
+
+.page-shell .primary-button:hover:not(:disabled) {
+  border-color: #743026;
+  background: #743026;
+  transform: none;
+}
+
+.page-shell :is(.ghost-button, .secondary-button):hover:not(:disabled) {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fffdfa;
+  transform: none;
+}
+
+.page-shell .danger-button:hover:not(:disabled) {
+  border-color: var(--bad);
+  background: var(--quiz-soft-bad);
+  transform: none;
+}
+
+.page-shell :is(.ghost-button, .primary-button, .secondary-button, .danger-button):disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.page-shell input:not([type="checkbox"]):not([type="radio"]),
+.page-shell select,
+.page-shell textarea {
+  min-height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: #fffdfa;
+  color: var(--ink);
+  font-family: var(--quiz-sans);
+}
+
+.page-shell :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.page-shell ::selection {
+  background: rgba(156, 74, 57, 0.16);
+  color: var(--ink);
+}
+
+/* One clear main action per action group. */
+.page-shell .section-actions > .primary-button {
+  flex: 1 1 100%;
+}
+
+/* ---------- 6. Layout ---------- */
+
+.page-shell .layout-three {
+  grid-template-columns: minmax(240px, 300px) minmax(0, 780px) minmax(220px, 260px);
+  gap: 16px;
+}
+
+.page-shell.has-active-session .layout-three {
+  grid-template-columns: minmax(220px, 280px) minmax(0, 800px) minmax(220px, 260px);
+  justify-content: center;
+}
+
+/* ---------- 7. Question card: reading order follows the task ---------- */
+
+.page-shell .question-card {
+  display: grid;
+  gap: 0;
+  width: 100%;
+  padding: 22px;
+}
+
+.page-shell .question-content-scroll,
+.page-shell .question-bottom-bar,
+.page-shell .question-footer,
+.page-shell .nav-progress-row {
+  display: contents;
+}
+
+.page-shell .question-meta {
+  order: 1;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.page-shell .tag-list {
+  order: 2;
+  margin-bottom: 10px;
+}
+
+.page-shell .question-stem {
+  order: 3;
+  margin: 0 0 16px;
+  font-family: var(--quiz-serif);
+  font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+  font-weight: 600;
+  line-height: 1.85;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.page-shell .question-material {
+  order: 4;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--quiz-soft);
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+/* Progress sits above the options so the position is always readable first. */
+.page-shell .nav-progress-info {
+  order: 5;
+  min-width: 0;
+  margin-bottom: 14px;
+  padding: 8px 0 10px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.page-shell .nav-progress-info .progress-label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  font-family: var(--quiz-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.page-shell .nav-progress-info .progress-label > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.page-shell .nav-progress-info .progress-label .muted {
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.page-shell .nav-progress-info .progress-shell {
+  height: 5px;
+  margin-top: 6px;
+  background: rgba(83, 104, 115, 0.14);
+}
+
+.page-shell .nav-progress-info .progress-bar {
+  background: var(--accent);
+}
+
+.page-shell .answer-host {
+  order: 6;
+}
+
+/* ---------- 8. Options ---------- */
+
+.page-shell .options-list {
+  gap: 10px;
+}
+
+.page-shell .option-item {
+  gap: 10px;
+  align-items: flex-start;
+  min-height: 56px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fffdfa;
+  color: var(--ink);
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+.page-shell .option-item:hover {
+  border-color: rgba(156, 74, 57, 0.42);
+}
+
+.page-shell .option-item input {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  margin: 3px 0 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.page-shell .option-key {
+  min-width: 18px;
+  padding-top: 1px;
+  color: var(--accent);
+  font-family: var(--quiz-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.page-shell .option-item > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.98rem;
+}
+
+.page-shell .option-item.is-selected {
+  border-color: var(--accent);
+  background: var(--quiz-soft);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+/* Written state label, so the answer state never relies on color alone. */
+.page-shell .question-content-scroll:has(.result-banner) .option-item.is-selected::after {
+  content: "已选";
+  align-self: flex-start;
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 2px 6px;
+  border: 1px solid rgba(156, 74, 57, 0.24);
+  border-radius: 4px;
+  color: var(--accent);
+  font-family: var(--quiz-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ---------- 9. Actions, result and navigation ---------- */
+
+.page-shell .bottom-action-row {
+  order: 7;
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.page-shell .bottom-action-row .primary-button {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fffdfa;
+  font-weight: 600;
+}
+
+.page-shell .bottom-action-row .ghost-button,
+.page-shell .bottom-action-row .secondary-button {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+.page-shell .question-content-scroll > .control-stack:not(.answer-host) {
+  order: 8;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.page-shell .result-banner {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-family: var(--quiz-sans);
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.page-shell .result-good {
+  border: 1px solid rgba(47, 107, 79, 0.32);
+  background: var(--quiz-soft-good);
+  color: var(--good);
+}
+
+.page-shell .result-bad {
+  border: 1px solid rgba(163, 69, 56, 0.32);
+  background: var(--quiz-soft-bad);
+  color: var(--bad);
+}
+
+.page-shell .answer-detail {
+  color: var(--ink);
+  font-size: 0.98rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.page-shell .answer-reveal-shell,
+.page-shell .explanation-reveal-shell {
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: transparent;
+}
+
+.page-shell .answer-reveal-label,
+.page-shell .explanation-reveal-title {
+  font-family: var(--quiz-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.page-shell .answer-reveal-body,
+.page-shell .explanation-reveal-body {
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.page-shell .answer-reveal-toggle,
+.page-shell .explanation-reveal-toggle {
+  min-height: 44px;
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.page-shell .nav-button-group {
+  order: 9;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.page-shell .nav-button-group button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+
+.page-shell .nav-button-group button:hover:not(:disabled) {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fffdfa;
+}
+
+.page-shell .nav-button-group button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.page-shell .answer-actions {
+  gap: 8px;
+}
+
+/* ---------- 10. Overview panel ---------- */
+
+.page-shell .question-overview-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.page-shell .overview-mobile-toggle {
+  min-height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--quiz-sans);
+  box-shadow: none;
+}
+
+.page-shell .overview-swatch {
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  background: #fffdfa;
+}
+
+.page-shell .overview-swatch.is-current {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.page-shell .overview-swatch.is-current-wrong {
+  border-color: var(--bad);
+  background: var(--bad);
+  box-shadow: none;
+}
+
+.page-shell .overview-swatch.is-wrong {
+  border-color: rgba(163, 69, 56, 0.45);
+  background: var(--quiz-soft-bad);
+}
+
+.page-shell .overview-swatch.is-answered,
+.page-shell .overview-swatch.is-viewed {
+  border-color: var(--line-strong);
+  background: rgba(83, 104, 115, 0.16);
+}
+
+.page-shell .overview-button {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.page-shell .overview-button:hover {
+  border-color: var(--ink);
+  background: rgba(83, 104, 115, 0.08);
+  box-shadow: none;
+  transform: none;
+}
+
+.page-shell .overview-button.is-current {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fffdfa;
+  box-shadow: none;
+}
+
+.page-shell .overview-button.is-current-wrong {
+  border-color: var(--bad);
+  background: var(--bad);
+  color: #fffdfa;
+  box-shadow: none;
+}
+
+.page-shell .overview-button.is-wrong {
+  border-color: rgba(163, 69, 56, 0.45);
+  background: var(--quiz-soft-bad);
+  color: var(--bad);
+}
+
+.page-shell .overview-button.is-answered,
+.page-shell .overview-button.is-viewed {
+  border-color: var(--line-strong);
+  background: rgba(83, 104, 115, 0.08);
+  color: var(--ink);
+}
+
+.page-shell .question-overview-empty {
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--muted);
+}
+
+/* ---------- 11. Statistics and chapter cards ---------- */
+
+.page-shell .metric-card {
+  padding: 16px;
+}
+
+.page-shell .metric-label {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.page-shell .metric-value {
+  margin-top: 6px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.page-shell .chapter-card {
+  padding: 16px;
+}
+
+.page-shell .mastery-label,
+.page-shell .bar-label {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 12. Narrow screens: nothing covers the question ---------- */
+
+@media (max-width: 980px) {
+  .page-shell .layout-three,
+  .page-shell.has-active-session .layout-three {
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 768px) {
+  body:has(.page-shell) {
+    padding: 14px 12px 32px;
+  }
+
+  .page-shell {
+    gap: 12px;
+  }
+
+  .page-shell .hero {
+    padding: 12px 14px;
+  }
+
+  .page-shell .hero-title {
+    padding-right: 0;
+    font-size: 1.12rem;
+    line-height: 1.5;
+  }
+
+  .page-shell .nav-row {
+    position: static;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  .page-shell .nav-row a {
+    min-height: 44px;
+    padding: 8px 12px;
+  }
+
+  .page-shell .chip {
+    font-size: 0.78rem;
+  }
+
+  .page-shell .question-card {
+    padding: 16px 14px;
+  }
+
+  .page-shell .question-stem {
+    font-size: 1.04rem;
+    line-height: 1.8;
+  }
+
+  .page-shell .option-item {
+    padding: 11px 10px;
+    line-height: 1.75;
+  }
+
+  .page-shell .option-item > span:last-child {
+    font-size: 0.97rem;
+  }
+
+  .page-shell .bottom-action-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-shell .nav-button-group {
+    justify-content: stretch;
+  }
+
+  .page-shell .nav-button-group button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 6px;
+    font-size: 0.84rem;
+  }
+
+  /* The overview drawer and the action bar join the normal flow. */
+  .page-shell .question-overview-shell {
+    position: static;
+    bottom: auto;
+    z-index: auto;
+  }
+
+  .page-shell .question-overview-panel {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .page-shell #study-actions,
+  .page-shell #wrongbook-actions {
+    position: static;
+    z-index: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .page-shell #study-actions > .primary-button,
+  .page-shell #wrongbook-actions > .primary-button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 360px) {
+  body:has(.page-shell) {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .page-shell .hero {
+    padding: 11px 12px;
+  }
+
+  .page-shell .hero-title {
+    font-size: 1.02rem;
+  }
+
+  .page-shell .question-card {
+    padding: 14px 11px;
+  }
+
+  .page-shell .option-item {
+    gap: 8px;
+    padding: 10px 8px;
+  }
+
+  .page-shell .option-item > span:last-child {
+    font-size: 0.95rem;
+  }
+
+  .page-shell .nav-progress-info .progress-label {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-shell *,
+  .page-shell *::before,
+  .page-shell *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+
+/* Keep question navigation close to the active question. */
+@media (min-width: 981px) {
+  .page-shell .question-overview-shell {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page-shell .question-overview-panel {
+    order: -1;
+  }
+}
+
+@media (max-width: 980px) {
+  .page-shell .question-overview-shell {
+    position: static;
+    display: block;
+  }
+
+  .page-shell .overview-mobile-toggle {
+    position: fixed;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    background: var(--paper);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .page-shell .question-overview-panel {
+    position: fixed;
+    top: auto;
+    right: 16px;
+    bottom: calc(72px + env(safe-area-inset-bottom));
+    z-index: 30;
+    display: none;
+    width: min(360px, calc(100vw - 32px));
+    max-height: min(45vh, 360px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.16);
+  }
+
+  .page-shell .question-overview-shell.is-open .question-overview-panel {
+    display: flex;
+  }
+}

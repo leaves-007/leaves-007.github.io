@@ -6,61 +6,115 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="栖霞是一个红叶主题的个人博客，收纳工具、粒子物理、课程学习和随笔记录。">
   <title>站主页面 | 栖霞</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/qixia.css">
+  
+  <link rel="preload" as="image" type="image/webp" media="(max-width: 699px)" href="/images/qixia-autumn-dusk-mobile.webp">
+  <link rel="preload" as="image" type="image/webp" media="(width > 699px)" href="/images/qixia-autumn-dusk-desktop.webp">
+  
+  <link rel="stylesheet" href="/css/qixia.css?v=2">
+  
+  
+  <link rel="stylesheet" href="/css/qixia-inner.css">
+  
+  
+  
+  <link rel="stylesheet" href="/css/qixia-leaves.css?v=5">
+  
+  
+  <link rel="stylesheet" href="/css/qixia-paint.css">
+  
+  
+  
 <meta name="generator" content="Hexo 8.1.1"></head>
-<body class="" style="--site-bg-image: url('/images/site-background.jpeg'); --maple-leaf-image: url('/images/maple-leaf.png');">
+<body class="inner-page" data-qixia-responsive-background style="--site-bg-image: var(--qixia-background-selected, url('/images/qixia-autumn-dusk.jpg')); --qixia-background-mobile: url('/images/qixia-autumn-dusk-mobile.webp'); --qixia-background-desktop: url('/images/qixia-autumn-dusk-desktop.webp'); --maple-leaf-image: url('/images/qixia-decoration-maple.webp');">
   <a class="skip-link" href="#main">跳到正文</a>
-  <div class="falling-leaves" aria-hidden="true">
-    
-      <span class="falling-leaf leaf-1"></span>
-    
-      <span class="falling-leaf leaf-2"></span>
-    
-      <span class="falling-leaf leaf-3"></span>
-    
-      <span class="falling-leaf leaf-4"></span>
-    
-      <span class="falling-leaf leaf-5"></span>
-    
-      <span class="falling-leaf leaf-6"></span>
-    
-      <span class="falling-leaf leaf-7"></span>
-    
-      <span class="falling-leaf leaf-8"></span>
-    
-      <span class="falling-leaf leaf-9"></span>
-    
-      <span class="falling-leaf leaf-10"></span>
-    
-      <span class="falling-leaf leaf-11"></span>
-    
-      <span class="falling-leaf leaf-12"></span>
-    
-  </div>
+  
+  <div class="qixia-leaf-field" data-qixia-leaf-field="quiet" aria-hidden="true"></div>
+  <div class="qixia-leaf-field qixia-leaf-foreground" data-qixia-leaf-foreground aria-hidden="true"></div>
+  
   <div class="blog-layout">
-    <aside class="left-rail" aria-label="站点信息">
-      <div class="left-profile">
-        <a class="avatar-link" href="/about/" aria-label="站主入口" title="站主入口">
-          <img src="/images/avatar.jpg" alt="Leaves 的头像">
+    
+      <header class="home-header">
+        <a class="home-brand" href="/">
+          
+          <img class="home-avatar" src="/images/qixia-avatar-128.webp" alt="Leaves 的头像" width="30" height="30">
+          
+          <span class="home-brand-text">
+            
+            <strong><span class="qixia-wordmark">栖霞</span><span class="qixia-wordmark-detail">Leaves's Dimension</span></strong>
+            
+          </span>
         </a>
-        <div class="title-cluster">
-          <a class="site-title" href="/">
-            <strong>Leaves's Dimension</strong>
-            <small>栖霞</small>
-          </a>
-        </div>
-      </div>
+        <nav class="home-nav" aria-label="站点导航">
+          
+            <a href="/tools/">工具</a>
+            <a href="/particle-physics/">粒子物理</a>
+            <a href="/study/">学习区</a>
+          
+            <a href="/archives/">归档</a>
+            <a href="/links/">友链</a>
+            <a href="/search/">搜索</a>
+            
+          <button type="button" class="qixia-leaf-toggle" data-qixia-leaf-toggle hidden aria-label="关闭落叶" title="关闭落叶">
+            <svg class="qixia-leaf-toggle-icon qixia-leaf-toggle-icon-pause" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19.5 4.5c-6.8.2-11.6 2.4-13.6 6.4-1.2 2.4-.6 5.2 1.4 6.6 2 1.4 4.8.8 6.2-1.6 2-3.9 1.6-8.6 6-11.4Z"/>
+              <path d="M4.5 19.5c2.4-3.6 5.2-6 8.8-7.6"/>
+            </svg>
+            <svg class="qixia-leaf-toggle-icon qixia-leaf-toggle-icon-play" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19.5 4.5c-6.8.2-11.6 2.4-13.6 6.4-1.2 2.4-.6 5.2 1.4 6.6 2 1.4 4.8.8 6.2-1.6 2-3.9 1.6-8.6 6-11.4Z"/>
+              <path d="M4.5 19.5c2.4-3.6 5.2-6 8.8-7.6"/>
+              <path d="M10 9.5v5l4-2.5Z" fill="currentColor" stroke="none"/>
+            </svg>
+          </button>
+        </nav>
+      </header>
+    
+    <main id="main" class="main-column">
+      
+<article
+  class="content-page inner-sheet"
+  data-page-path="about/index.html"
+  data-page-title="站主页面"
+>
+  <header class="content-header">
+    <div class="content-header-top">
+      <h1><span class="qixia-heading-leaf" aria-hidden="true"></span>站主页面</h1>
+      
+    </div>
+    
+      <p class="inner-page-description">关于站主、这个站的来历，以及更新日志。</p>
+    
+    <a class="page-home-link" href="/"><span aria-hidden="true">←</span> 返回首页</a>
+  </header>
+  <div class="prose">
+    <h2 id="关于站主"><a href="#关于站主" class="headerlink" title="关于站主"></a>关于站主</h2><h2 id="喜好"><a href="#喜好" class="headerlink" title="喜好"></a>喜好</h2><h2 id="来历"><a href="#来历" class="headerlink" title="来历"></a>来历</h2><h2 id="更新日志"><a href="#更新日志" class="headerlink" title="更新日志"></a>更新日志</h2><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>记录</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2026-05-02</td>
+<td>栖霞第一版结构建立：站主页面、工具、粒子物理、学习区、随笔区。</td>
+</tr>
+<tr>
+<td>2026-05-01</td>
+<td>写下第一篇开张记录，确认这个站会慢慢长成自己的资料角落。</td>
+</tr>
+</tbody></table>
 
+  </div>
+  
+</article>
+
+    </main>
+
+    
+    <aside class="left-rail" aria-label="站点信息">
       <section class="rail-card left-intro-card">
         <h2>公告</h2>
         <p class="notice-date">5/2/26</p>
         <p>本站初步建立成功！</p>
-        <hr>
-        <h2>这是什么地方？</h2>
-        <p>这是Leaves的博客，会放一些自己vibecoding的一些小工具，还有一些自己的学习经验和随笔吐槽</p>
         <div class="secondary-links">
           
             <a
@@ -86,50 +140,10 @@
         </div>
       </section>
     </aside>
-
-    <main id="main" class="main-column">
-      <article
-  class="content-page"
-  data-page-path="about/index.html"
-  data-page-title="站主页面"
->
-  <header class="content-header">
-    <div class="content-header-top">
-      <h1>站主页面</h1>
-      <a class="page-home-link" href="/">返回首页</a>
-    </div>
     
-      <p>关于站主、这个站的来历，以及更新日志。</p>
-    
-  </header>
-  <div class="prose">
-    <h2 id="关于站主"><a href="#关于站主" class="headerlink" title="关于站主"></a>关于站主</h2><h2 id="喜好"><a href="#喜好" class="headerlink" title="喜好"></a>喜好</h2><h2 id="来历"><a href="#来历" class="headerlink" title="来历"></a>来历</h2><h2 id="更新日志"><a href="#更新日志" class="headerlink" title="更新日志"></a>更新日志</h2><table>
-<thead>
-<tr>
-<th>日期</th>
-<th>记录</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>2026-05-02</td>
-<td>栖霞第一版结构建立：站主页面、工具、粒子物理、学习区、随笔区。</td>
-</tr>
-<tr>
-<td>2026-05-01</td>
-<td>写下第一篇开张记录，确认这个站会慢慢长成自己的资料角落。</td>
-</tr>
-</tbody></table>
-
-  </div>
-</article>
-
-    </main>
 
     <aside class="right-rail" aria-label="站点侧栏">
-      <section class="rail-card side-widget">
-        <h2>栖霞</h2>
-        <p>红叶、粒子物理、课程笔记和小工具的安静收纳处。</p>
-      </section>
+      
       <section class="rail-card side-widget">
         <h2>最近</h2>
         
@@ -145,10 +159,20 @@
                 <span>搭建完 Blog 的第一晚</span>
               </a>
             
+              <a href="/2026/12/02/half-year-update/">
+                <time datetime="2026-12-02">12.02</time>
+                <span>时隔半年大更新</span>
+              </a>
+            
           </div>
         
       </section>
+      
     </aside>
   </div>
+  
+  <script defer src="/js/qixia-leaves.js?v=5"></script>
+  
+  
 </body>
 </html>

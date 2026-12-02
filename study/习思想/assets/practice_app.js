@@ -11,6 +11,7 @@
   let state = shared.loadState();
   let currentSession = null;
   let scopedQuestions = getScopedQuestions();
+  const overviewDefaultIds = scopedQuestions.map(function (question) { return question.id; });
   let scopedBank = shared.buildScopedBank(pageConfig.chapterKey ? { chapterKey: pageConfig.chapterKey } : null);
   let revealedShortAnswerQuestionId = "";
   const overviewStatus =
@@ -1761,7 +1762,7 @@ function buildAnswerInputs(question, host, restoredAnswer) {
 
   function renderStats() {
     const stats = shared.core.computeStats(scopedBank, state, shared.core.getTodayDateText());
-    const statsGrid = dom.statsGrid || document.getElementById("stats-grid");
+    const statsGrid = dom.statsGrid?.isConnected ? dom.statsGrid : document.getElementById("stats-grid");
     dom.statsGrid = statsGrid;
     if (statsGrid) {
       shared.renderStatsGrid(statsGrid, stats);
@@ -1932,6 +1933,7 @@ function buildAnswerInputs(question, host, restoredAnswer) {
   }
 
   let practiceOverviewDrawerOpen = false;
+  let renderedOverview;
 
   function getPracticeOverviewStorageKey() {
     return `national-security-practice-overview:${pageConfig.pageType}:${pageConfig.chapterKey || "all"}`;
@@ -1999,6 +2001,8 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     }
     dom.overviewShell.classList.toggle("is-open", practiceOverviewDrawerOpen);
     if (dom.overviewToggle) {
+      dom.overviewToggle.setAttribute("aria-expanded", String(practiceOverviewDrawerOpen));
+      dom.overviewToggle.setAttribute("aria-controls", "question-overview-panel");
       dom.overviewToggle.textContent = practiceOverviewDrawerOpen ? "收起题目概览" : "题目概览";
     }
   }
@@ -2021,6 +2025,12 @@ function buildAnswerInputs(question, host, restoredAnswer) {
   }
 
   function jumpToOverviewQuestion(index) {
+    if (!currentSession) {
+      startSession({
+        mode: "sequential",
+        label: pageConfig.chapterKey ? pageConfig.chapterTitle + " · 顺序刷题" : "全库顺序刷题",
+      });
+    }
     if (!currentSession || !currentSession.questionIds.length) {
       return;
     }
@@ -2032,12 +2042,12 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     persistCurrentSession();
     renderQuestionPanel();
     renderStudyActions();
-    if (window.innerWidth <= 820) {
+    if (window.innerWidth <= 980) {
       practiceOverviewDrawerOpen = false;
       persistPracticeOverviewDrawerState();
       syncPracticeOverviewShell();
-      dom.questionPanel.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+    dom.questionPanel.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function restoreOverviewPanelScroll(previousOverviewScrollTop) {
@@ -2059,6 +2069,25 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     if (!dom.overviewPanel) {
       return;
     }
+    const questionIds = currentSession?.questionIds || overviewDefaultIds;
+    const label = currentSession?.label || (pageConfig.chapterKey ? pageConfig.chapterTitle + " · 顺序刷题" : "全库顺序刷题");
+    if (
+      renderedOverview?.panel === dom.overviewPanel &&
+      renderedOverview.questionIds === questionIds &&
+      renderedOverview.label === label
+    ) {
+      // The order is fixed within a session. Keep button identity and panel scroll.
+      for (const button of renderedOverview.buttons) {
+        const status = getPracticeOverviewStatus(button.dataset.questionId, Number(button.dataset.overviewIndex));
+        if (status !== button.dataset.overviewStatus) {
+          button.classList.replace('is-' + button.dataset.overviewStatus, 'is-' + status);
+          button.dataset.overviewStatus = status;
+        }
+      }
+      syncPracticeOverviewShell();
+      return;
+    }
+
     const previousOverviewScrollTop = dom.overviewPanel.scrollTop;
 
     const legend = [
@@ -2073,7 +2102,7 @@ function buildAnswerInputs(question, host, restoredAnswer) {
       { label: "做错题目", status: "wrong" }
     );
 
-    if (!currentSession || !currentSession.questionIds.length) {
+    if (!questionIds?.length) {
       shared.renderOverviewPanel({
         panel: dom.overviewPanel,
         title: "题目概览",
@@ -2082,6 +2111,7 @@ function buildAnswerInputs(question, host, restoredAnswer) {
         groups: [],
         emptyMessage: "当前还没有活跃题集。",
       });
+      renderedOverview = { panel: dom.overviewPanel, questionIds, label, buttons: [] };
       restoreOverviewPanelScroll(previousOverviewScrollTop);
       syncPracticeOverviewShell();
       return;
@@ -2090,9 +2120,9 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     shared.renderOverviewPanel({
       panel: dom.overviewPanel,
       title: "题目概览",
-      caption: `${currentSession.label} · 共 ${currentSession.questionIds.length} 题`,
+      caption: `${label} · 共 ${questionIds.length} 题`,
       legend: legend,
-      groups: shared.buildOverviewGroups(currentSession.questionIds, questionMap),
+      groups: shared.buildOverviewGroups(questionIds, questionMap),
       getStatus: function (item) {
         return getPracticeOverviewStatus(item.questionId, item.index);
       },
@@ -2101,6 +2131,12 @@ function buildAnswerInputs(question, host, restoredAnswer) {
       },
     });
 
+    renderedOverview = {
+      panel: dom.overviewPanel,
+      questionIds,
+      label,
+      buttons: dom.overviewPanel.querySelectorAll(".overview-button"),
+    };
     restoreOverviewPanelScroll(previousOverviewScrollTop);
     syncPracticeOverviewShell();
   }
@@ -2121,6 +2157,7 @@ function buildAnswerInputs(question, host, restoredAnswer) {
 
   function activatePracticeOverviewEnhancements() {
     ensurePracticeOverviewShell();
+    renderStats();
     renderOverviewPanel();
   }
 

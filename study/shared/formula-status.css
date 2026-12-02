@@ -1,0 +1,36 @@
+.formula-status {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 10;
+  padding: .3em .7em;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #555;
+  background: #fff;
+  font: 13px/1.5 sans-serif;
+  pointer-events: none;
+}
+
+.formula-status::before {
+  content: "";
+  display: inline-block;
+  width: .45em;
+  height: .45em;
+  margin-right: .5em;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: .12em;
+  animation: formula-status-breathe 1.5s ease-in-out infinite;
+}
+
+@keyframes formula-status-breathe {
+  0%, 100% { opacity: .45; transform: scale(.85); }
+  50% { opacity: .85; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .formula-status::before { animation: none; }
+}
+
+.formula-status[hidden] { display: none; }

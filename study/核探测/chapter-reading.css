@@ -1,0 +1,203 @@
+/* 页面限定：第六章 辐射与物质的相互作用。末端覆盖，仅调版式。 */
+html {
+  --paper: #fff6e9;
+  --ink: #28383e;
+  --ink-soft: #415b66;
+  --maple: #9c4a39;
+  --hairline: rgba(40, 56, 62, 0.14);
+  --measure: 42rem;
+  color: var(--ink);
+  background: var(--paper);
+  color-scheme: light;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", "Noto Sans SC", "Microsoft YaHei", serif;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.markdown-rendered {
+  width: min(100%, 72em);
+  padding: clamp(32px, 6vw, 72px) clamp(20px, 6vw, 56px) 96px;
+  background: var(--paper);
+  box-shadow: none;
+  overflow-wrap: normal;
+}
+
+/* 文本流收进约 42em；图、公式、宽表可伸出这一列。 */
+.markdown-rendered > h1,
+.markdown-rendered > h2,
+.markdown-rendered > h3,
+.markdown-rendered > h4,
+.markdown-rendered > h5,
+.markdown-rendered > h6,
+.markdown-rendered > p,
+.markdown-rendered > ul,
+.markdown-rendered > ol,
+.markdown-rendered > blockquote,
+.markdown-rendered > hr {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+.markdown-rendered > h1 {
+  max-width: var(--measure);
+  margin: 0 auto 1.4em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid var(--maple);
+  color: var(--ink);
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.1rem);
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+
+.markdown-rendered > h2 {
+  margin-top: 2.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+.markdown-rendered > h3 {
+  margin-top: 2em;
+  font-size: 1.2rem;
+}
+
+.markdown-rendered > h4 {
+  font-size: 1.05rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.markdown-rendered a {
+  color: var(--maple);
+  text-decoration-color: rgba(156, 74, 57, 0.45);
+}
+
+.markdown-rendered a:focus-visible {
+  outline: 2px solid var(--maple);
+  outline-offset: 2px;
+}
+
+.markdown-rendered li {
+  padding-left: 0;
+}
+
+.markdown-rendered mark {
+  color: var(--ink);
+  background: #f3e4c8;
+}
+
+.markdown-rendered blockquote {
+  margin-left: 0;
+  padding: 0.2em 1em;
+  border-left: 2px solid var(--maple);
+  color: var(--ink-soft);
+}
+
+.markdown-rendered hr {
+  border-top-color: var(--hairline);
+}
+
+.markdown-rendered code {
+  color: var(--ink);
+  background: rgba(40, 56, 62, 0.06);
+}
+
+/* 图、图注、三图并排：保持原图比例，允许比正文列更宽。 */
+.markdown-rendered .note-figure {
+  max-width: min(100%, 52em);
+}
+
+.markdown-rendered .obsidian-image-caption-row {
+  max-width: min(100%, 60em);
+  margin-inline: auto;
+}
+
+/* 宽表：外层容器负责横向滚动与键盘焦点，内层保持原生表格语义与 colgroup。 */
+.markdown-rendered .table-scroll {
+  max-width: min(100%, 60rem);
+  margin: 1.5em auto;
+  overflow-x: auto;
+  border: 1px solid var(--hairline);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(40, 56, 62, 0.32) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+.markdown-rendered .table-scroll:focus-visible {
+  outline: 2px solid var(--maple);
+  outline-offset: 2px;
+}
+
+.markdown-rendered .table-scroll table {
+  display: table;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  border: 0;
+  font-size: 0.94em;
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown-rendered .table-scroll col {
+  width: auto !important;
+}
+
+.markdown-rendered .table-scroll th,
+.markdown-rendered .table-scroll td {
+  padding: 0.6em 0.9em;
+  border: 0;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--ink);
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown-rendered .table-scroll th {
+  border-top: 1px solid var(--hairline);
+  background: rgba(40, 56, 62, 0.05);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.markdown-rendered .table-scroll td {
+  white-space: nowrap;
+}
+
+.markdown-rendered .table-scroll tbody tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .markdown-rendered {
+    padding: 28px 18px 64px;
+  }
+
+  .markdown-rendered > h1 {
+    font-size: 1.6rem;
+  }
+
+  .markdown-rendered .table-scroll {
+    margin-inline: 0;
+  }
+
+  .markdown-rendered .table-scroll th,
+  .markdown-rendered .table-scroll td {
+    padding: 0.65em 0.85em;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

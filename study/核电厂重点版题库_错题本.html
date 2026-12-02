@@ -970,8 +970,12 @@ body {
 }
 
 </style>
+<link rel="stylesheet" href="shared/nuclear-quiz-reading.css?v=20261202-columns">
+<link rel="stylesheet" href="/css/qixia-study-navigation.css?v=20261202-toc2">
 </head>
 <body>
+<nav class="qixia-study-return" aria-label="学习区导航" data-qixia-study-navigation><a href="/study/">返回学习区</a></nav>
+
 
 <header id="exampass-header">
   <div class="header-left"><span class="header-brand">ExamPass Assistant</span></div>
@@ -986,15 +990,16 @@ body {
 <p class="hero-subtitle">这里集中重做和回看来自《核电厂重点版题库》的错题或手动收藏题，不再把错题目录塞回总题页。</p>
 <div class="hero-metrics"><div class="hero-metric"><strong id="wrongbook-count">0</strong><span>当前错题数</span></div><div class="hero-metric"><strong>1</strong><span>独立复盘界面</span></div></div>
 </section>
-<div class="layout-three">
-<aside class="control-stack">
-<section class="panel"><h2 class="section-title">错题概览</h2><div class="quiz-meta"><div class="meta-card"><strong id="wrongbook-stat-count">0</strong><span>当前错题数</span></div><a class="meta-card meta-card-link" href="核电厂重点版题库.html"><strong>返回</strong><span>返回总题页</span></a></div></section>
-<section class="panel no-print" id="wrongbook-actions"><div class="study-toolbar"><div class="study-toolbar-title">错题操作</div><div class="quiz-toolbar"><button onclick="window.location.href='核电厂重点版题库.html'">返回总题页</button><button onclick="clearWrongbook()">清空错题本</button><button onclick="resetPageState()">重置本页</button></div></div></section>
-</aside>
+<div class="layout-three" data-reading-order="question-first">
 <section class="study-question-panel">
 <div id="score-box"><div class="score-num" id="score-num">0 / 0</div><div class="score-label">自动判分得分</div><div id="score-detail" style="margin-top:8px;color:var(--ink-light)"></div></div>
 <div id="questions-container" class="section-block"></div>
 </section>
+
+<aside class="control-stack">
+<section class="panel"><h2 class="section-title">错题概览</h2><div class="quiz-meta"><div class="meta-card"><strong id="wrongbook-stat-count">0</strong><span>当前错题数</span></div><a class="meta-card meta-card-link" href="核电厂重点版题库.html"><strong>返回</strong><span>返回总题页</span></a></div></section>
+<section class="panel no-print" id="wrongbook-actions"><div class="study-toolbar"><div class="study-toolbar-title">错题操作</div><div class="quiz-toolbar"><button onclick="window.location.href='核电厂重点版题库.html'">返回总题页</button><button onclick="clearWrongbook()">清空错题本</button><button onclick="resetPageState()">重置本页</button></div></div></section>
+</aside>
 <aside class="question-overview-shell no-print" id="question-overview-shell">
 <button type="button" class="overview-mobile-toggle" id="overview-mobile-toggle" onclick="return toggleOverviewDrawer()">题目概览</button>
 <section class="question-overview-panel" id="question-overview-panel"></section>
@@ -1798,6 +1803,13 @@ function renderOverviewLegend() {
     + '</div>';
 }
 
+var renderedOverviewQuestions = null;
+var renderedOverviewButtons = [];
+
+function getOverviewItemClass(questionId, index) {
+  return resolveOverviewStatusClass(getOverviewQuestionStatus(questionId, index));
+}
+
 function renderQuestionOverview(activeQuestions) {
   var shell = document.getElementById('question-overview-shell');
   var panel = document.getElementById('question-overview-panel');
@@ -1813,7 +1825,25 @@ function renderQuestionOverview(activeQuestions) {
     ? '题目概览 ' + (currentQuestionIndex + 1) + '/' + activeQuestions.length
     : '题目概览';
 
+  if (renderedOverviewQuestions &&
+      renderedOverviewQuestions.length === activeQuestions.length &&
+      activeQuestions.every(function(question, index) {
+        return question === renderedOverviewQuestions[index];
+      })) {
+    for (var i = 0; i < renderedOverviewButtons.length; i++) {
+      var button = renderedOverviewButtons[i];
+      var index = Number(button.dataset.overviewIndex);
+      var className = 'overview-button ' + getOverviewItemClass(activeQuestions[index].id, index);
+      if (button.className !== className) {
+        button.className = className;
+      }
+    }
+    return;
+  }
+
+  renderedOverviewQuestions = activeQuestions;
   if (!activeQuestions.length) {
+    renderedOverviewButtons = [];
     panel.innerHTML = ''
       + '<div class="overview-header">'
       + '<div><h2 class="section-title">题目概览</h2><div class="section-caption">按题号快速跳转当前题集。</div></div>'
@@ -1838,8 +1868,8 @@ function renderQuestionOverview(activeQuestions) {
     html += '<div class="overview-grid">';
     for (var itemIndex = 0; itemIndex < group.items.length; itemIndex++) {
       var item = group.items[itemIndex];
-      var stateClass = resolveOverviewStatusClass(getOverviewQuestionStatus(item.id, item.index));
-      html += '<button type="button" class="overview-button ' + stateClass + '" onclick="return jumpToQuestion(' + item.index + ')">' + item.number + '</button>';
+      var stateClass = getOverviewItemClass(item.id, item.index);
+      html += '<button type="button" class="overview-button ' + stateClass + '" data-overview-index="' + item.index + '" onclick="return jumpToQuestion(' + item.index + ')">' + item.number + '</button>';
     }
     html += '</div>';
     html += '</section>';
@@ -1847,6 +1877,7 @@ function renderQuestionOverview(activeQuestions) {
 
   html += '</div>';
   panel.innerHTML = html;
+  renderedOverviewButtons = panel.querySelectorAll(".overview-button");
 }
 
 function jumpToQuestion(index) {
@@ -1991,10 +2022,8 @@ function resetPageState() {
   window.location.reload();
 }
 
-document.addEventListener('DOMContentLoaded', build);
-if (document.readyState === 'interactive' || document.readyState === 'complete') {
-  build();
-}
+// The controls are already in the DOM. MathJax typesets after its deferred script loads.
+build();
 
 </script>
 </body>
