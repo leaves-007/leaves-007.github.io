@@ -249,3 +249,6 @@ body.inner-page .prose th {
     padding: 5px;
   }
 }
+
+body.home-page .home-game-link { position:absolute; z-index:2; right:7px; top:4px; width:45px; height:45px; border-radius:50%; }
+body.home-page .home-game-link:focus-visible { outline:2px solid #a94c32; outline-offset:2px; }
