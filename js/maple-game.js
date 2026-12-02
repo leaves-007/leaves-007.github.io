@@ -34,10 +34,14 @@ function drawLeaf(l,clip){
   if (clip) { ctx.beginPath();clip.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.clip(); }
   ctx.translate(l.x,l.y);ctx.rotate(l.angle);ctx.drawImage(l.art.image,-l.r,-l.r,l.r*2,l.r*2);ctx.restore();
 }
+const usedLeafArt = new Set();
 function addLeaf(){
   const available=leafArt.filter(art=>art.mask.length);if(!available.length)return;
+  let choices=available.filter(art=>!usedLeafArt.has(art));
+  if(!choices.length){usedLeafArt.clear();choices=available}
+  const art=choices[Math.floor(Math.random()*choices.length)];usedLeafArt.add(art);
   const r=38+Math.random()*14;
-  leaves.push({x:width*(.12+Math.random()*.76),y:-r,vx:(Math.random()-.5)*20,vy:55+Math.random()*45,r,angle:Math.random()*6,spin:(Math.random()-.5)*1.2,phase:Math.random()*Math.PI*2,art:available[Math.floor(Math.random()*available.length)]});
+  leaves.push({x:width*(.12+Math.random()*.76),y:-r,vx:(Math.random()-.5)*20,vy:55+Math.random()*45,r,angle:Math.random()*6,spin:(Math.random()-.5)*1.2,phase:Math.random()*Math.PI*2,art});
 }
 function cut(a,b){
   if(!playing||Math.hypot(b.x-a.x,b.y-a.y)<2)return;

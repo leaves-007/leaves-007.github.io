@@ -4,3 +4,5 @@
 
 /* The dark water keeps the falling leaves and scores readable. */
 .stage{background-image:linear-gradient(rgba(28,42,45,.12),rgba(28,42,45,.2)),url("../images/maple-game-autumn-pond.png");background-position:center;background-size:cover}
+
+@media(max-width:720px){.stage{background-color:#506269;background-image:linear-gradient(rgba(28,42,45,.06),rgba(28,42,45,.14)),url("../images/maple-game-autumn-pond-mobile.jpg");background-position:center top}}
