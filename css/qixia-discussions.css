@@ -64,6 +64,19 @@
   background: #f8ead7 var(--qixia-discussion-maple) center / 82% no-repeat;
 }
 
+.qixia-discussions .wl-user:has(> .administrator-icon) > .wl-user-avatar {
+  display: none;
+}
+
+.qixia-discussions .wl-user:has(> .administrator-icon)::before {
+  content: '';
+  display: block;
+  inline-size: var(--avatar-size);
+  block-size: var(--avatar-size);
+  border-radius: var(--waline-avatar-radius);
+  background: url('../images/qixia-avatar-128.webp') center / cover no-repeat;
+}
+
 .qixia-discussions .wl-like > svg {
   display: none;
 }

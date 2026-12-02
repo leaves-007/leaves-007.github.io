@@ -80,8 +80,8 @@
       for (const leaf of leaves) leaf.animation.play();
     } else {
       farSpeciesIndex = nearSpeciesIndex + foregroundLimit();
-      for (let index = 0; index < foregroundLimit(); index++) addLeaf(true, index);
-      if (home) addLeaf(false, 0);
+      for (let index = 0; index < foregroundLimit(); index++) addLeaf(true);
+      if (home) addLeaf(false);
     }
     scheduleLeaf(home ? random(2500, 4000) : random(4500, 6500));
   }
@@ -109,7 +109,7 @@
     leaf.item.remove();
   }
 
-  function addLeaf(near, seedSlot = null) {
+  function addLeaf(near) {
     const small = compact.matches;
     const motion = motions[motionIndex++ % motions.length];
     const kind = species[(near ? nearSpeciesIndex++ : farSpeciesIndex++) % species.length];
@@ -123,15 +123,14 @@
       far: small ? [12, 20] : [17, 30],
     })[depth];
     const diameter = random(...size);
-    const edge = small ? 25 : Math.min(150, width * 0.14);
-    const edgeOrigin = random(diameter * 0.1, edge);
-    const edgeX = Math.random() < 0.5 ? edgeOrigin : width - edgeOrigin;
-    const altitude = home && near && seedSlot !== null
-      ? (seedSlot + random(0.1, 0.9)) / foregroundLimit() : null;
-    const startX = !near ? edgeX : width * random(0.12, 0.88);
-    const startY = height * (skim ? random(0.62, 0.80) : altitude === null ? random(-0.06, 0.35) : altitude * 0.6);
     const direction = Math.random() < 0.5 ? -1 : 1;
-    const drift = near ? width * random(skim ? 0.14 : 0.055, skim ? 0.38 : 0.25) : random(10, small ? 30 : 90);
+    const edgeOffset = diameter + (small ? 30 : 80);
+    const startX = skim
+      ? (direction > 0 ? -edgeOffset : width + edgeOffset)
+      : width * random(0.05, 0.95);
+    const startY = skim ? height * random(0.62, 0.80) : -diameter * 1.6 - 20;
+    const drift = skim ? width * random(0.16, 0.38)
+      : near ? width * random(0.055, 0.25) : random(10, small ? 30 : 90);
     const item = document.createElement('span');
     item.className = 'qixia-environment-leaf';
     item.dataset.leafMotion = motion.name;
@@ -145,7 +144,7 @@
     const motionPath = {
       near, motion, direction, width, duration,
       startX, startY,
-      drop: height * random(...motion.drop) * (near && !skim ? random(0.59, 0.82) : 1),
+      drop: skim ? height * random(...motion.drop) : height * random(1.15, 1.35) + diameter,
       drift: direction * drift,
       amplitude: random(small ? 8 : 15, small ? 21 : 51) * motion.sway * (kind.sway ?? 1),
       phase: random(0, fullTurn),
@@ -158,7 +157,6 @@
       samplePath(motionPath, index / framesPerLeaf)
     );
     const animation = item.animate(keyframes, { duration: duration * 1000 });
-    if (seedSlot !== null) animation.currentTime = random(900, 2700);
     const leaf = { item, near, animation, motionPath, diameter };
     leaves.add(leaf);
     if (near) nearCount++;
@@ -301,8 +299,12 @@
     if (!active || event.pointerType !== 'mouse') return;
     const point = { x: event.clientX, y: event.clientY, time: event.timeStamp };
     const previous = previousPointer;
+    if (!previous || point.time - previous.time > 250) {
+      previousPointer = point;
+      return;
+    }
+    if (Math.hypot(point.x - previous.x, point.y - previous.y) < 2) return;
     previousPointer = point;
-    if (!previous || point.time - previous.time > 150 || Math.hypot(point.x - previous.x, point.y - previous.y) < 4) return;
     for (const leaf of leaves) cutLeaf(leaf, previous, point);
   }, { passive: true });
   window.addEventListener('pointerout', (event) => {
