@@ -24,6 +24,8 @@
   
   
   
+  <link rel="stylesheet" href="/css/qixia-discussions.css?v=20261202-notes">
+  
 <meta name="generator" content="Hexo 8.1.1"></head>
 <body class="inner-page" data-qixia-responsive-background style="--site-bg-image: var(--qixia-background-selected, url('/images/qixia-autumn-dusk.jpg')); --qixia-background-mobile: url('/images/qixia-autumn-dusk-mobile.webp'); --qixia-background-desktop: url('/images/qixia-autumn-dusk-desktop.webp'); --maple-leaf-image: url('/images/qixia-decoration-maple.webp');">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -53,6 +55,8 @@
             <a href="/archives/">归档</a>
             <a href="/links/">友链</a>
             <a href="/search/">搜索</a>
+            
+            <a href="/guestbook/" aria-current="page">留言板</a>
             
           <button type="button" class="qixia-leaf-toggle" data-qixia-leaf-toggle hidden aria-label="关闭落叶" title="关闭落叶">
             <svg class="qixia-leaf-toggle-icon qixia-leaf-toggle-icon-pause" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -87,7 +91,33 @@
     
   </div>
   
-  <p>留言服务尚未开通。</p>
+  <section id="discussions" class="qixia-discussions" aria-labelledby="discussions-title" data-qixia-discussions>
+  <h2 id="discussions-title">访客留言</h2>
+  
+  <fieldset class="qixia-guestbook-visibility" data-guestbook-visibility hidden>
+    <legend>留言可见范围</legend>
+    <label><input type="radio" name="guestbook-visibility" value="public" checked>公开可见</label>
+    <label><input type="radio" name="guestbook-visibility" value="private">仅 Leaves 可见</label>
+  </fieldset>
+  <form class="qixia-guestbook-private" method="post" autocomplete="off" data-private-guestbook hidden>
+    <p>这条留言会发送给 Leaves。</p>
+    <label for="guestbook-nickname">昵称</label>
+    <input id="guestbook-nickname" name="nickname" maxlength="50" required>
+    <label for="guestbook-message">私密留言</label>
+    <textarea id="guestbook-message" name="message" rows="5" maxlength="1500" required></textarea>
+    <div>
+      <button type="submit">发送私密留言</button>
+      <p data-private-status role="status"></p>
+    </div>
+  </form>
+  
+  <div data-public-discussions>
+    <p data-discussions-status role="status">正在加载留言…</p>
+    <div data-discussions-widget></div>
+  </div>
+  <noscript><p>启用 JavaScript 后可以参与互动。</p></noscript>
+</section>
+
   
 </article>
 
@@ -126,6 +156,8 @@
   
   <script defer src="/js/qixia-leaves.js?v=5"></script>
   
+  
+  <script type="module" src="/js/qixia-discussions.js?v=20261202-acer" data-qixia-discussions-script data-server-url="https://qixia-waline.fuqianglea.workers.dev"></script>
   
 </body>
 </html>
