@@ -858,7 +858,10 @@
   }
 
   .page-shell .question-overview-panel {
+    position: static;
     order: -1;
+    max-height: min(65vh, 560px);
+    margin-bottom: 16px;
   }
 }
 
