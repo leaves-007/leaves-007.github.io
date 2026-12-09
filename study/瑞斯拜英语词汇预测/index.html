@@ -18,7 +18,7 @@
 <main>
   <section id="home">
     <div class="intro">
-      <p class="eyebrow">TRANSLATION PRACTICE</p>
+      <p class="eyebrow">VOCABULARY PRACTICE</p>
       <h1>瑞斯拜英语词汇预测</h1>
     </div>
     <div class="stats" id="stats"></div>
@@ -26,13 +26,24 @@
       <button data-mode="learn"><small>LEARN</small><strong>学习新词</strong><span>从尚未学习的词开始 →</span></button>
       <button data-mode="review"><small>REVIEW</small><strong>到期复习</strong><span>回顾需要巩固的表达 →</span></button>
       <button data-mode="all"><small>QUICK PRACTICE</small><strong>全部速刷</strong><span>477 个独立词条，一次畅练 →</span></button>
+      <button id="open-favorites" type="button"><small>FAVORITES</small><strong>收藏单词本</strong><span id="favorites-count">查看并重刷收藏的词 →</span></button>
     </div>
     <div class="section-head">
       <div><p class="eyebrow">BY TOPIC</p><h2>按主题练习</h2></div>
-      <p>按截图提供的主题分类</p>
     </div>
     <div id="chapters" class="chapters"></div>
     <p class="footnote">拆分后每个词单独记录学习进度，原分组记录仍保存在此浏览器。学习进度保存在此浏览器。更换设备或清除浏览器数据后不会同步。复习间隔为实用安排，速刷和主题练习不改变复习计划。</p>
+  </section>
+  <section id="favorites" hidden>
+    <div class="favorites-header">
+      <button id="favorites-back" class="link" type="button">← 返回首页</button>
+      <div><p class="eyebrow">FAVORITES</p><h1>收藏单词本</h1></div>
+      <button id="favorites-start" type="button">重刷收藏 →</button>
+    </div>
+    <p id="favorites-status" class="footnote" aria-live="polite" hidden></p>
+    <p id="favorites-empty" class="footnote" hidden>还没有收藏的单词。练习时点击词条下方的收藏按钮，即可加入。</p>
+    <div id="favorites-list" class="favorites-list"></div>
+    <p class="footnote">收藏保存在此浏览器，收藏重刷不会改变复习计划。</p>
   </section>
   <section id="practice" hidden>
     <div class="practice-top">
@@ -42,6 +53,7 @@
     <div class="progress" aria-hidden="true"><span id="bar"></span></div>
     <article class="card">
       <h2 id="prompt"></h2>
+      <button id="favorite-toggle" class="favorite-toggle" type="button" aria-pressed="false"><svg class="favorite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.2 2.72 5.51 6.08.89-4.4 4.29 1.04 6.05L12 17.08l-5.44 2.86 1.04-6.05L3.2 9.6l6.08-.89L12 3.2Z"/></svg><span class="favorite-label">收藏单词</span></button>
       <p class="instruction" id="instruction">写出对应英文表达</p>
       <form id="answer-form">
         <label class="sr-only" for="answer">英文译法</label>
@@ -61,7 +73,16 @@
         <button id="next" type="button" hidden>下一题 →</button>
       </div>
     </article>
-    <p class="footnote">快捷键：Enter 提交；Alt + S 查看答案；Alt + ← / → 上一词 / 下一词；Alt + C 自行确认。忽略大小写、连字符和多余空格；其他合理表达可自行判断。</p>
+    <div class="practice-help" aria-label="练习快捷键">
+      <div class="shortcut-list">
+        <span><kbd>Enter</kbd> 提交</span>
+        <span><kbd>Alt</kbd> + <kbd>S</kbd> 查看答案</span>
+        <span><kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd> 切换词条</span>
+        <span><kbd>Alt</kbd> + <kbd>C</kbd> 自行确认</span>
+        <span><kbd>Alt</kbd> + <kbd>K</kbd> 收藏 / 取消收藏</span>
+      </div>
+      <p>忽略大小写、连字符和多余空格；其他合理表达可自行判断。</p>
+    </div>
   </section>
   <section id="finish" hidden>
     <div class="finish">
