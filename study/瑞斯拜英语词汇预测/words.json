@@ -1,10 +1,11 @@
 [
   {
     "zh": "高质量发展",
-    "en": "High quality development",
+    "en": "high-quality development",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 0,
     "answers": [
+      "high-quality development",
       "High quality development"
     ]
   },
@@ -28,10 +29,11 @@
   },
   {
     "zh": "高水平对外开放",
-    "en": "High standard opening up",
+    "en": "high-standard opening up",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 0,
     "answers": [
+      "high-standard opening up",
       "High standard opening up"
     ]
   },
@@ -83,10 +85,11 @@
   },
   {
     "zh": "绿色低碳转型",
-    "en": "Green and low carbon transition",
+    "en": "green and low-carbon transition",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 0,
     "answers": [
+      "green and low-carbon transition",
       "Green and low carbon transition"
     ]
   },
@@ -130,12 +133,15 @@
   },
   {
     "zh": "知识产权",
-    "en": "Intellectual property",
+    "en": "intellectual property (IP)",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 0,
     "answers": [
-      "Intellectual property"
-    ]
+      "intellectual property (IP)",
+      "Intellectual property",
+      "IP"
+    ],
+    "prompt": "知识产权（含缩写）"
   },
   {
     "zh": "科技创新",
@@ -184,10 +190,11 @@
   },
   {
     "zh": "推动高质量发展",
-    "en": "Promote high quality development",
+    "en": "promote high-quality development",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
+      "promote high-quality development",
       "Promote high quality development"
     ]
   },
@@ -259,12 +266,14 @@
   },
   {
     "zh": "一带一路合作 / 倡议",
-    "en": "Belt and Road cooperation / Initiative",
+    "en": "Belt and Road cooperation / Belt and Road Initiative (BRI)",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
       "Belt and Road cooperation",
-      "Initiative"
+      "Belt and Road Initiative (BRI)",
+      "Belt and Road Initiative",
+      "BRI"
     ]
   },
   {
@@ -289,13 +298,14 @@
   },
   {
     "zh": "机场 / 高铁站 / 高铁",
-    "en": "Airport / high-speed rail station / railway",
+    "en": "airport / high-speed rail station / high-speed railway",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
-      "Airport",
+      "airport",
       "high-speed rail station",
-      "railway"
+      "high-speed railway",
+      "Airport"
     ]
   },
   {
@@ -310,34 +320,41 @@
   },
   {
     "zh": "共同富裕",
-    "en": "Common prosperity",
+    "en": "common prosperity / prosperous",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
+      "common prosperity",
+      "prosperous",
       "Common prosperity"
-    ]
+    ],
+    "prompt": "共同富裕 / 繁荣的"
   },
   {
     "zh": "民生 / 民生福祉",
-    "en": "People's livelihoods / well-being",
+    "en": "people’s livelihoods / people’s well-being",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
-      "People's livelihoods",
-      "well-being"
-    ]
+      "people’s livelihoods",
+      "people’s well-being",
+      "People's livelihoods"
+    ],
+    "prompt": "民生 / 民生福祉"
   },
   {
     "zh": "人口老龄化 / 老龄化人口 / 社会 / 社区",
-    "en": "Population aging / aging population / society / community",
+    "en": "population aging / aging population / aging society / aging community",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 1,
     "answers": [
-      "Population aging",
+      "population aging",
       "aging population",
-      "society",
-      "community"
-    ]
+      "aging society",
+      "aging community",
+      "Population aging"
+    ],
+    "prompt": "人口老龄化 / 老龄化人口 / 老龄化社会 / 老龄化社区"
   },
   {
     "zh": "银发经济 / 老年消费者",
@@ -388,33 +405,37 @@
   },
   {
     "zh": "智能经济 / 设备",
-    "en": "Smart economy / device",
+    "en": "smart economy / smart device",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 2,
     "answers": [
-      "Smart economy",
-      "device"
-    ]
+      "smart economy",
+      "smart device",
+      "Smart economy"
+    ],
+    "prompt": "智能经济 / 智能设备"
   },
   {
     "zh": "AI智能体",
-    "en": "AI agent / codex / Claude Code",
-    "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
+    "en": "AI agent (codex / Claude Code)",
+    "tip": "图片中 codex、Claude Code 是 AI 智能体的示例。",
     "category": 2,
     "answers": [
       "AI agent",
-      "codex",
-      "Claude Code"
+      "AI agent (codex / Claude Code)"
     ]
   },
   {
     "zh": "大语言模型 / 词元",
-    "en": "Large language model / token",
+    "en": "large language model (LLM) / token",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 2,
     "answers": [
+      "large language model (LLM)",
+      "token",
       "Large language model",
-      "token"
+      "large language model",
+      "LLM"
     ]
   },
   {
@@ -456,13 +477,20 @@
   },
   {
     "zh": "虚拟现实 / 增强现实 / 混合现实",
-    "en": "Virtual reality / augmented reality / mixed reality",
+    "en": "virtual reality (VR) / augmented reality (AR) / mixed reality (MR)",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 2,
     "answers": [
+      "virtual reality (VR)",
+      "augmented reality (AR)",
+      "mixed reality (MR)",
       "Virtual reality",
       "augmented reality",
-      "mixed reality"
+      "mixed reality",
+      "virtual reality",
+      "VR",
+      "AR",
+      "MR"
     ]
   },
   {
@@ -472,7 +500,9 @@
     "category": 2,
     "answers": [
       "5G",
-      "Internet of Things (IoT)"
+      "Internet of Things (IoT)",
+      "IoT",
+      "Internet of Things"
     ]
   },
   {
@@ -537,24 +567,29 @@
   },
   {
     "zh": "数据隐私 / 安全 / 私人的",
-    "en": "Data privacy / security / private",
+    "en": "data privacy / data security / privacy / private",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 2,
     "answers": [
-      "Data privacy",
-      "security",
-      "private"
-    ]
+      "data privacy",
+      "data security",
+      "privacy",
+      "private",
+      "Data privacy"
+    ],
+    "prompt": "数据隐私 / 数据安全 / 隐私 / 私人的"
   },
   {
     "zh": "网络安全 / 攻击",
-    "en": "Cyber security / attack",
+    "en": "cybersecurity / cyberattack",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 2,
     "answers": [
-      "Cyber security",
-      "attack"
-    ]
+      "cybersecurity",
+      "cyberattack",
+      "Cyber security"
+    ],
+    "prompt": "网络安全 / 网络攻击"
   },
   {
     "zh": "算法偏见",
@@ -628,12 +663,13 @@
   },
   {
     "zh": "文化认同 / 自信",
-    "en": "Cultural identity / confidence",
+    "en": "cultural identity / cultural confidence",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 3,
     "answers": [
-      "Cultural identity",
-      "confidence"
+      "cultural identity",
+      "cultural confidence",
+      "Cultural identity"
     ]
   },
   {
@@ -777,20 +813,28 @@
   },
   {
     "zh": "劳动力",
-    "en": "Workforce / Labor",
+    "en": "workforce / labour",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 4,
     "answers": [
+      "workforce",
+      "labour",
       "Workforce",
       "Labor"
     ]
   },
   {
     "zh": "就业 / 有就业能力 / 失业 / 被解雇 / 辞职",
-    "en": "Employment / Employable / Unemployment / Laid off / Quit",
+    "en": "employment / employable / unemployment / laid off / quit / resign",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 4,
     "answers": [
+      "employment",
+      "employable",
+      "unemployment",
+      "laid off",
+      "quit",
+      "resign",
       "Employment",
       "Employable",
       "Unemployment",
@@ -829,13 +873,14 @@
   },
   {
     "zh": "终身学习 / 职业技能 / 职业培训",
-    "en": "Lifelong learning / vocational skills / training",
+    "en": "lifelong learning / vocational skills / vocational training",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 4,
     "answers": [
-      "Lifelong learning",
+      "lifelong learning",
       "vocational skills",
-      "training"
+      "vocational training",
+      "Lifelong learning"
     ]
   },
   {
@@ -976,18 +1021,21 @@
       "taxation",
       "levy tax on",
       "tariff"
-    ]
+    ],
+    "prompt": "税收 / 征税 / 对……征税 / 关税"
   },
   {
     "zh": "财政的 / 财务的 / 财政的刺激",
-    "en": "Financial / fiscal / stimulus",
+    "en": "financial / fiscal / stimulus",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 5,
     "answers": [
-      "Financial",
+      "financial",
       "fiscal",
-      "stimulus"
-    ]
+      "stimulus",
+      "Financial"
+    ],
+    "prompt": "财务的 / 财政的 / 刺激"
   },
   {
     "zh": "通货膨胀 / 通货紧缩",
@@ -1064,13 +1112,14 @@
   },
   {
     "zh": "气候变化 / 气候危机 / 全球变暖",
-    "en": "Climate change / crisis / global warming",
+    "en": "climate change / climate crisis / global warming",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 6,
     "answers": [
-      "Climate change",
-      "crisis",
-      "global warming"
+      "climate change",
+      "climate crisis",
+      "global warming",
+      "Climate change"
     ]
   },
   {
@@ -1105,23 +1154,25 @@
   },
   {
     "zh": "碳足迹 / 碳排放 / 排放",
-    "en": "Carbon footprint / emission / emit",
+    "en": "carbon footprint / carbon emission / emit",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 6,
     "answers": [
-      "Carbon footprint",
-      "emission",
-      "emit"
+      "carbon footprint",
+      "carbon emission",
+      "emit",
+      "Carbon footprint"
     ]
   },
   {
     "zh": "温室气体 / 温室效应",
-    "en": "Greenhouse gases / effect",
+    "en": "greenhouse gases / greenhouse effect",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 6,
     "answers": [
-      "Greenhouse gases",
-      "effect"
+      "greenhouse gases",
+      "greenhouse effect",
+      "Greenhouse gases"
     ]
   },
   {
@@ -1135,7 +1186,7 @@
   },
   {
     "zh": "可再生能源 / 太阳能 / 风能 / 水电 / 电池",
-    "en": "Renewable energy / solar power / wind power / hydropower / battery",
+    "en": "renewable energy / solar power / wind power / hydro power / battery",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 6,
     "answers": [
@@ -1143,7 +1194,8 @@
       "solar power",
       "wind power",
       "hydropower",
-      "battery"
+      "battery",
+      "hydro power"
     ]
   },
   {
@@ -1167,13 +1219,15 @@
   },
   {
     "zh": "生态系统 / 生物多样性",
-    "en": "Ecological ecosystem / biodiversity",
+    "en": "ecological / ecosystem / biodiversity",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 6,
     "answers": [
-      "Ecological ecosystem",
+      "ecological",
+      "ecosystem",
       "biodiversity"
-    ]
+    ],
+    "prompt": "生态的 / 生态系统 / 生物多样性"
   },
   {
     "zh": "生态修复 / 修复",
@@ -1228,18 +1282,20 @@
       "healthy",
       "fit",
       "strong"
-    ]
+    ],
+    "prompt": "健康 / 健身 / 健康的 / 健壮的"
   },
   {
     "zh": "公共卫生 / 医疗保健 / 医疗的 / 医学 / 药物",
-    "en": "Public health / healthcare / medical / medicine",
+    "en": "public health / health care / medical / medicine",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 7,
     "answers": [
       "Public health",
       "healthcare",
       "medical",
-      "medicine"
+      "medicine",
+      "health care"
     ]
   },
   {
@@ -1285,13 +1341,15 @@
   },
   {
     "zh": "睡眠不足 / 障碍",
-    "en": "Sleep deprivation / disorder",
+    "en": "sleep deprivation / sleep disorder",
     "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
     "category": 7,
     "answers": [
-      "Sleep deprivation",
-      "disorder"
-    ]
+      "sleep deprivation",
+      "sleep disorder",
+      "Sleep deprivation"
+    ],
+    "prompt": "睡眠不足 / 睡眠障碍"
   },
   {
     "zh": "肥胖 / 肥胖的 / 胖的",
@@ -1316,12 +1374,14 @@
   },
   {
     "zh": "糖尿病类型",
-    "en": "Diabetes type A/B",
-    "tip": "按截图原文收录；斜杠分隔的是同组词语或表达。",
+    "en": "diabetes / type",
+    "tip": "原图为 diabetes（糖尿病）/ type（类型）；图片中的两个词分别列出。",
     "category": 7,
     "answers": [
-      "Diabetes type A/B"
-    ]
+      "diabetes",
+      "type"
+    ],
+    "prompt": "糖尿病 / 类型"
   },
   {
     "zh": "中风 / 心脏病 / 心脏病发作",
@@ -1439,6 +1499,862 @@
       "treat",
       "therapy",
       "prevention"
+    ]
+  },
+  {
+    "zh": "乡村 / 偏远农村地区",
+    "en": "rural / remote rural areas",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 0,
+    "answers": [
+      "rural",
+      "remote rural areas"
+    ]
+  },
+  {
+    "zh": "城市的",
+    "en": "urban",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 0,
+    "answers": [
+      "urban"
+    ]
+  },
+  {
+    "zh": "智力的",
+    "en": "intellectual",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 0,
+    "answers": [
+      "intellectual"
+    ]
+  },
+  {
+    "zh": "无障碍设施与服务 / 无障碍通行",
+    "en": "accessible facilities and services / barrier-free access",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 1,
+    "answers": [
+      "accessible facilities and services",
+      "barrier-free access"
+    ]
+  },
+  {
+    "zh": "残障人士",
+    "en": "disabled people",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 1,
+    "answers": [
+      "disabled people"
+    ]
+  },
+  {
+    "zh": "缩小差距",
+    "en": "narrow the gap / bridge the gap",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 1,
+    "answers": [
+      "narrow the gap",
+      "bridge the gap"
+    ]
+  },
+  {
+    "zh": "人口 / 人口结构",
+    "en": "population / demographic structure",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 1,
+    "answers": [
+      "population",
+      "demographic structure"
+    ]
+  },
+  {
+    "zh": "人机协作 / 合作",
+    "en": "human-machine collaboration / cooperation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 2,
+    "answers": [
+      "human-machine collaboration",
+      "cooperation"
+    ]
+  },
+  {
+    "zh": "人工智能伦理 / 伦理担忧",
+    "en": "AI ethics / ethical concern",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 2,
+    "answers": [
+      "AI ethics",
+      "ethical concern"
+    ]
+  },
+  {
+    "zh": "大一 / 大二 / 大三 / 大四学生 / 毕业生",
+    "en": "freshman / sophomore / junior / senior / graduate",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior",
+      "graduate"
+    ]
+  },
+  {
+    "zh": "本科生 / 学士学位 / 副学士 / 文凭证书",
+    "en": "undergraduate / bachelor (B.A.) / associate bachelor / diploma",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "undergraduate",
+      "bachelor (B.A.)",
+      "associate bachelor",
+      "diploma",
+      "bachelor",
+      "B.A."
+    ]
+  },
+  {
+    "zh": "研究生 / 硕士 / 博士",
+    "en": "postgraduate / master / doctorate / PhD",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "postgraduate",
+      "master",
+      "doctorate",
+      "PhD"
+    ]
+  },
+  {
+    "zh": "学院 / 大学 / 社区大学",
+    "en": "college / university / community college",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "college",
+      "university",
+      "community college"
+    ]
+  },
+  {
+    "zh": "学校 / 校园 / 诊所 / 图书馆",
+    "en": "school / campus / clinic / library",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "school",
+      "campus",
+      "clinic",
+      "library"
+    ]
+  },
+  {
+    "zh": "全体教员 / 设施设备",
+    "en": "faculty / facility",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "faculty",
+      "facility"
+    ]
+  },
+  {
+    "zh": "教师 / 导师 / 讲师 / 辅导导师 / 教授 / 副教授 / 助理教授",
+    "en": "teacher / instructor / lecturer / tutor / professor / associate professor / assistant professor",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "teacher",
+      "instructor",
+      "lecturer",
+      "tutor",
+      "professor",
+      "associate professor",
+      "assistant professor"
+    ]
+  },
+  {
+    "zh": "食堂",
+    "en": "dining hall / canteen / cafeteria",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "dining hall",
+      "canteen",
+      "cafeteria"
+    ]
+  },
+  {
+    "zh": "宿舍 / 食宿",
+    "en": "dormitory (dorm) / accommodation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "dormitory (dorm)",
+      "accommodation",
+      "dormitory",
+      "dorm"
+    ]
+  },
+  {
+    "zh": "班级、课程 / 讲座 / 课程",
+    "en": "class / lecture / lesson",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "class",
+      "lecture",
+      "lesson"
+    ]
+  },
+  {
+    "zh": "课程体系 / 教学大纲 / 课外的",
+    "en": "curriculum / syllabus / extracurricular",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "curriculum",
+      "syllabus",
+      "extracurricular"
+    ]
+  },
+  {
+    "zh": "作业 / 任务作业 / 分配 / 截止日期",
+    "en": "homework / assignment / assign / deadline",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "homework",
+      "assignment",
+      "assign",
+      "deadline"
+    ]
+  },
+  {
+    "zh": "讲义、手册 / 证书",
+    "en": "handout / certificate",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "handout",
+      "certificate"
+    ]
+  },
+  {
+    "zh": "社团 / 学生会",
+    "en": "club / student union",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "club",
+      "student union"
+    ]
+  },
+  {
+    "zh": "实习 / 实地考察 / 野外实习 / 求职",
+    "en": "internship / fieldwork / field trip / job hunting",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "internship",
+      "fieldwork",
+      "field trip",
+      "job hunting"
+    ]
+  },
+  {
+    "zh": "网课 / 慕课 / 在线教育 / 远程学习",
+    "en": "online courses / MOOCs / online education / distance learning / internet-based learning",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "online courses",
+      "MOOCs",
+      "online education",
+      "distance learning",
+      "internet-based learning"
+    ]
+  },
+  {
+    "zh": "填鸭式学习 / 补习学校",
+    "en": "cram / cram school",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "cram",
+      "cram school"
+    ]
+  },
+  {
+    "zh": "毕业论文",
+    "en": "thesis",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "thesis"
+    ]
+  },
+  {
+    "zh": "学术诚信 / 抄袭（v.） / 抄袭（n.） / 抄袭者 / AI生成的",
+    "en": "academic integrity / plagiarize / plagiarism / plagiarist / AI-generated",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "academic integrity",
+      "plagiarize",
+      "plagiarism",
+      "plagiarist",
+      "AI-generated"
+    ]
+  },
+  {
+    "zh": "奖学金 / 学费 / 费用",
+    "en": "scholarship / tuition / fee",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "scholarship",
+      "tuition",
+      "fee"
+    ]
+  },
+  {
+    "zh": "数字素养",
+    "en": "digital literacy",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 8,
+    "answers": [
+      "digital literacy"
+    ]
+  },
+  {
+    "zh": "舒适区",
+    "en": "comfort zone",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "comfort zone"
+    ]
+  },
+  {
+    "zh": "心理状态 / 心理健康 / 身心健康",
+    "en": "mental state / mental health / psychological health / physical and mental health",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "mental state",
+      "mental health",
+      "psychological health",
+      "physical and mental health"
+    ]
+  },
+  {
+    "zh": "焦虑 / 焦虑的 / 抑郁的 / 抑郁",
+    "en": "anxiety / anxious / depressed / depression",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "anxiety",
+      "anxious",
+      "depressed",
+      "depression"
+    ]
+  },
+  {
+    "zh": "倦怠",
+    "en": "burnout",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "burnout"
+    ]
+  },
+  {
+    "zh": "同辈压力",
+    "en": "peer pressure",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "peer pressure"
+    ]
+  },
+  {
+    "zh": "自尊 / 自信 / 自律",
+    "en": "self-esteem / self-confidence / self-discipline",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "self-esteem",
+      "self-confidence",
+      "self-discipline"
+    ]
+  },
+  {
+    "zh": "延迟满足 / 即时满足",
+    "en": "delayed gratification (satisfaction) / instant gratification",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "delayed gratification (satisfaction)",
+      "instant gratification",
+      "delayed gratification",
+      "satisfaction"
+    ]
+  },
+  {
+    "zh": "专注力 / 专注于",
+    "en": "concentration / focus on / concentrate on",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "concentration",
+      "focus on",
+      "concentrate on"
+    ]
+  },
+  {
+    "zh": "分心",
+    "en": "distraction",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "distraction"
+    ]
+  },
+  {
+    "zh": "拖延（n.） / 拖延（v.）",
+    "en": "procrastination / procrastinate",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "procrastination",
+      "procrastinate"
+    ]
+  },
+  {
+    "zh": "心理韧性（逆商） / 有韧性的",
+    "en": "resilience / resilient",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "resilience",
+      "resilient"
+    ]
+  },
+  {
+    "zh": "适应能力",
+    "en": "adaptability",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "adaptability"
+    ]
+  },
+  {
+    "zh": "内在动力",
+    "en": "intrinsic motivation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "intrinsic motivation"
+    ]
+  },
+  {
+    "zh": "成就感",
+    "en": "sense of achievement / fulfillment",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "sense of achievement",
+      "fulfillment"
+    ]
+  },
+  {
+    "zh": "挫折",
+    "en": "setback",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "setback"
+    ]
+  },
+  {
+    "zh": "应对机制",
+    "en": "coping mechanism",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "coping mechanism"
+    ]
+  },
+  {
+    "zh": "情绪管理",
+    "en": "emotional regulation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 9,
+    "answers": [
+      "emotional regulation"
+    ]
+  },
+  {
+    "zh": "社交媒体 / 短视频 / 短剧",
+    "en": "social media / short video / short-form video / short drama",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "social media",
+      "short video",
+      "short-form video",
+      "short drama"
+    ]
+  },
+  {
+    "zh": "数字素养",
+    "en": "digital literacy",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "digital literacy"
+    ]
+  },
+  {
+    "zh": "信息过载",
+    "en": "information overload",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "information overload"
+    ]
+  },
+  {
+    "zh": "不实信息 / 蓄意虚假信息",
+    "en": "misinformation / disinformation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "misinformation",
+      "disinformation"
+    ]
+  },
+  {
+    "zh": "信息茧房",
+    "en": "filter bubble",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "filter bubble"
+    ]
+  },
+  {
+    "zh": "网络暴力 / 网瘾 / 屏幕使用时间",
+    "en": "cyberbully / internet addiction / screen time",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "cyberbully",
+      "internet addiction",
+      "screen time"
+    ]
+  },
+  {
+    "zh": "数字鸿沟",
+    "en": "digital divide",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "digital divide"
+    ]
+  },
+  {
+    "zh": "移动支付 / 电子支付",
+    "en": "mobile payment / electronic payment",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "mobile payment",
+      "electronic payment"
+    ]
+  },
+  {
+    "zh": "共享单车",
+    "en": "shared bikes / bike-sharing",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "shared bikes",
+      "bike-sharing"
+    ]
+  },
+  {
+    "zh": "快递 / 快递柜",
+    "en": "express delivery / parcel locker",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "express delivery",
+      "parcel locker"
+    ]
+  },
+  {
+    "zh": "外卖 / 点外卖",
+    "en": "food delivery / takeout food / takeaway / order takeout",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "food delivery",
+      "takeout food",
+      "takeaway",
+      "order takeout"
+    ]
+  },
+  {
+    "zh": "物流 / 配送骑手",
+    "en": "logistics / delivery rider",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "logistics",
+      "delivery rider"
+    ]
+  },
+  {
+    "zh": "即时零售 / 直播带货",
+    "en": "instant retail / livestreaming e-commerce",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "instant retail",
+      "livestreaming e-commerce"
+    ]
+  },
+  {
+    "zh": "团购 / 社区团购",
+    "en": "group buying / community group buying",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "group buying",
+      "community group buying"
+    ]
+  },
+  {
+    "zh": "线上线下融合",
+    "en": "online to offline (O2O)",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 10,
+    "answers": [
+      "online to offline (O2O)",
+      "online to offline",
+      "O2O"
+    ]
+  },
+  {
+    "zh": "研究对象 / 实验 / 项目 / 方案 / 民意调查 / 调查 / 问卷 / 投票 / 研究",
+    "en": "subject / experiment / project / program / poll / survey / questionnaire / vote / study / research",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "subject",
+      "experiment",
+      "project",
+      "program",
+      "poll",
+      "survey",
+      "questionnaire",
+      "vote",
+      "study",
+      "research"
+    ]
+  },
+  {
+    "zh": "实验目的 / 目标",
+    "en": "aim / goal / objective / purpose / intention / to do / target",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "aim",
+      "goal",
+      "objective",
+      "purpose",
+      "intention",
+      "to do",
+      "target"
+    ]
+  },
+  {
+    "zh": "实验手段 / 举措 / 方法",
+    "en": "practice / means / initiative / measure / method / way",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "practice",
+      "means",
+      "initiative",
+      "measure",
+      "method",
+      "way"
+    ]
+  },
+  {
+    "zh": "结果、后果",
+    "en": "consequence",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "consequence"
+    ]
+  },
+  {
+    "zh": "发现 / 表明 / 指出 / 证明 / 说明 / 揭示 / 展示 / 结果是",
+    "en": "find (found) / suggest / indicate / demonstrate / illustrate / reveal / display / show / turn out",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "find (found)",
+      "suggest",
+      "indicate",
+      "demonstrate",
+      "illustrate",
+      "reveal",
+      "display",
+      "show",
+      "turn out",
+      "find",
+      "found"
+    ]
+  },
+  {
+    "zh": "受访者（回应者） / 参与者",
+    "en": "respondent / participant",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "respondent",
+      "participant"
+    ]
+  },
+  {
+    "zh": "作者 / 研究人员 / 同事 / 团队",
+    "en": "author / researcher / colleague / team",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "author",
+      "researcher",
+      "colleague",
+      "team"
+    ]
+  },
+  {
+    "zh": "假设 / 变量",
+    "en": "hypothesis / variable",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "hypothesis",
+      "variable"
+    ]
+  },
+  {
+    "zh": "相关性 / 因果关系",
+    "en": "correlation / causation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 11,
+    "answers": [
+      "correlation",
+      "causation"
+    ]
+  },
+  {
+    "zh": "投稿、提交（n.） / 提交（v.）",
+    "en": "submission / submit",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "submission",
+      "submit"
+    ]
+  },
+  {
+    "zh": "提案（建议信） / 申请 / 申请（v.） / 应用程序 / 建议",
+    "en": "proposal / application / apply / app / recommendation",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "proposal",
+      "application",
+      "apply",
+      "app",
+      "recommendation"
+    ]
+  },
+  {
+    "zh": "通知 / 公告 / 新闻报告 / 报告",
+    "en": "notice / announcement / news report / report",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "notice",
+      "announcement",
+      "news report",
+      "report"
+    ]
+  },
+  {
+    "zh": "简历",
+    "en": "resume / CV",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "resume",
+      "CV"
+    ]
+  },
+  {
+    "zh": "简介 / 总结 / 调查 / 广告 / 短文（议论文）",
+    "en": "introduction / summary / survey / advertisement / essay",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "introduction",
+      "summary",
+      "survey",
+      "advertisement",
+      "essay"
+    ]
+  },
+  {
+    "zh": "观点 / 现象 / 争议",
+    "en": "perspective / phenomenon / controversy",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "perspective",
+      "phenomenon",
+      "controversy"
+    ]
+  },
+  {
+    "zh": "重要性 / 必要性 / 可行性",
+    "en": "significance / necessity / feasibility",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "significance",
+      "necessity",
+      "feasibility"
+    ]
+  },
+  {
+    "zh": "措施 / 解决方法",
+    "en": "measure / solution",
+    "tip": "按图片词表收录；斜杠分隔的是同组词语或表达。",
+    "category": 12,
+    "answers": [
+      "measure",
+      "solution"
     ]
   }
 ]
