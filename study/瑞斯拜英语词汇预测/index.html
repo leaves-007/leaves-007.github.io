@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瑞斯拜英语词汇预测 · 词汇练习</title>
+<link rel="stylesheet" href="../四六级翻译/style.css">
+<link rel="preload" href="words.json" as="fetch" crossorigin="anonymous">
+<link rel="stylesheet" href="/css/qixia-study-navigation.css?v=20261202-toc2">
+</head>
+<body>
+<nav class="qixia-study-return" aria-label="学习区导航" data-qixia-study-navigation><a href="/study/">返回学习区</a></nav>
+
+<header>
+  <a href="/study/">← 学习区</a>
+  <span class="brand">瑞斯拜英语词汇预测 · 词汇练习</span>
+</header>
+<main>
+  <section id="home">
+    <div class="intro">
+      <p class="eyebrow">TRANSLATION PRACTICE</p>
+      <h1>瑞斯拜英语词汇预测</h1>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="actions">
+      <button data-mode="learn"><small>LEARN</small><strong>学习新词</strong><span>从尚未学习的词开始 →</span></button>
+      <button data-mode="review"><small>REVIEW</small><strong>到期复习</strong><span>回顾需要巩固的表达 →</span></button>
+      <button data-mode="all"><small>QUICK PRACTICE</small><strong>全部速刷</strong><span>143 组词汇，一次畅练 →</span></button>
+    </div>
+    <div class="section-head">
+      <div><p class="eyebrow">BY TOPIC</p><h2>按主题练习</h2></div>
+      <p>按截图提供的主题分类</p>
+    </div>
+    <div id="chapters" class="chapters"></div>
+    <p class="footnote">学习进度保存在此浏览器。更换设备或清除浏览器数据后不会同步。复习间隔为实用安排，速刷和主题练习不改变复习计划。</p>
+  </section>
+  <section id="practice" hidden>
+    <div class="practice-top">
+      <button id="back" class="link" type="button">← 返回</button>
+      <div class="session-meta"><span id="mode-label"></span><span id="category"></span><span id="counter"></span></div>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+    <article class="card">
+      <h2 id="prompt"></h2>
+      <p class="instruction" id="instruction">写出任一对应英文表达</p>
+      <form id="answer-form">
+        <label class="sr-only" for="answer">英文译法</label>
+        <input id="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="instruction" placeholder="在这里输入英文…">
+        <button id="submit" type="submit">提交答案 ↗</button>
+      </form>
+      <div id="feedback" aria-live="polite"></div>
+      <div id="reveal" hidden>
+        <div class="answer-label">参考译法</div>
+        <div class="translation" id="translation"></div>
+        <div class="tip"><strong>备考提示</strong><p id="tip"></p></div>
+      </div>
+      <div class="controls">
+        <button id="previous" type="button" class="link">← 上一词</button>
+        <button id="show" type="button" class="link">查看答案</button>
+        <button id="self" type="button" class="link" hidden>我的答案也正确</button>
+        <button id="next" type="button" hidden>下一题 →</button>
+      </div>
+    </article>
+    <p class="footnote">快捷键：Enter 提交；Alt + S 查看答案；Alt + ← / → 上一词 / 下一词；Alt + C 自行确认。忽略大小写、连字符和多余空格；其他合理表达可自行判断。</p>
+  </section>
+  <section id="finish" hidden>
+    <div class="finish">
+      <p class="eyebrow">SESSION COMPLETE</p>
+      <h1>这一组完成了<span>。</span></h1>
+      <p id="finish-text"></p>
+      <button id="finish-home" type="button">返回首页</button>
+    </div>
+  </section>
+</main>
+<script>window.VOCAB_CONFIG={"names": ["时政核心高频", "国家发展与社会民生", "人工智能与现代科技", "传统文化与价值观", "社会生活与职场发展", "经济发展与消费观念", "环境保护与绿色发展", "医疗卫生与健康生活"], "key": "reisibai-vocab-v1"};</script>
+<script src="../四六级翻译/core.js"></script>
+<script src="../四六级翻译/app.js"></script>
+
+<script type="module" src="/js/qixia-discussions.js?v=20261202-like-guard" data-qixia-static-pageviews data-count-page data-server-url="https://qixia-waline.fuqianglea.workers.dev"></script></body>
+</html>
