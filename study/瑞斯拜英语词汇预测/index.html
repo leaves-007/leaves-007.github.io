@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>瑞斯拜英语词汇预测 · 词汇练习</title>
 <link rel="stylesheet" href="../四六级翻译/style.css">
-<link rel="preload" href="words.json" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="words-split.json" as="fetch" crossorigin="anonymous">
 <link rel="stylesheet" href="/css/qixia-study-navigation.css?v=20261202-toc2">
 </head>
 <body>
@@ -25,14 +25,14 @@
     <div class="actions">
       <button data-mode="learn"><small>LEARN</small><strong>学习新词</strong><span>从尚未学习的词开始 →</span></button>
       <button data-mode="review"><small>REVIEW</small><strong>到期复习</strong><span>回顾需要巩固的表达 →</span></button>
-      <button data-mode="all"><small>QUICK PRACTICE</small><strong>全部速刷</strong><span>221 个独立词条，一次畅练 →</span></button>
+      <button data-mode="all"><small>QUICK PRACTICE</small><strong>全部速刷</strong><span>477 个独立词条，一次畅练 →</span></button>
     </div>
     <div class="section-head">
       <div><p class="eyebrow">BY TOPIC</p><h2>按主题练习</h2></div>
       <p>按截图提供的主题分类</p>
     </div>
     <div id="chapters" class="chapters"></div>
-    <p class="footnote">学习进度保存在此浏览器。更换设备或清除浏览器数据后不会同步。复习间隔为实用安排，速刷和主题练习不改变复习计划。</p>
+    <p class="footnote">拆分后每个词单独记录学习进度，原分组记录仍保存在此浏览器。学习进度保存在此浏览器。更换设备或清除浏览器数据后不会同步。复习间隔为实用安排，速刷和主题练习不改变复习计划。</p>
   </section>
   <section id="practice" hidden>
     <div class="practice-top">
@@ -42,7 +42,7 @@
     <div class="progress" aria-hidden="true"><span id="bar"></span></div>
     <article class="card">
       <h2 id="prompt"></h2>
-      <p class="instruction" id="instruction">写出任一对应英文表达</p>
+      <p class="instruction" id="instruction">写出对应英文表达</p>
       <form id="answer-form">
         <label class="sr-only" for="answer">英文译法</label>
         <input id="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="instruction" placeholder="在这里输入英文…">
@@ -72,7 +72,7 @@
     </div>
   </section>
 </main>
-<script>window.VOCAB_CONFIG={"names": ["时政核心高频", "国家发展与社会民生", "人工智能与现代科技", "传统文化与价值观", "社会生活与职场发展", "经济发展与消费观念", "环境保护与绿色发展", "医疗卫生与健康生活", "校园生活与现代教育", "心理健康与个人成长", "互联网与数字生活", "科研实验与阅读高频词", "作文题干与写作高频词"], "key": "reisibai-vocab-v1"};</script>
+<script>window.VOCAB_CONFIG={"names": ["时政核心高频", "国家发展与社会民生", "人工智能与现代科技", "传统文化与价值观", "社会生活与职场发展", "经济发展与消费观念", "环境保护与绿色发展", "医疗卫生与健康生活", "校园生活与现代教育", "心理健康与个人成长", "互联网与数字生活", "科研实验与阅读高频词", "作文题干与写作高频词"], "key": "risibai-vocabulary-split-v1", "wordsFile": "words-split.json"};</script>
 <script src="../四六级翻译/core.js"></script>
 <script src="../四六级翻译/app.js"></script>
 

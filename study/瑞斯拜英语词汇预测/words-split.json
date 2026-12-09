@@ -1,0 +1,4869 @@
+[
+  {
+    "zh": "高质量发展",
+    "id": "split-v1:高质量发展|high-quality development",
+    "en": "high-quality development",
+    "answers": [
+      "high-quality development"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "社会保障",
+    "id": "split-v1:社会保障|social security",
+    "en": "Social security",
+    "answers": [
+      "Social security"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "新质生产力",
+    "id": "split-v1:新质生产力|new quality productive forces",
+    "en": "New quality productive forces",
+    "answers": [
+      "New quality productive forces"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "高水平对外开放",
+    "id": "split-v1:高水平对外开放|high-standard opening up",
+    "en": "high-standard opening up",
+    "answers": [
+      "high-standard opening up"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "改革开放",
+    "id": "split-v1:改革开放|reform and opening up",
+    "en": "Reform and opening up",
+    "answers": [
+      "Reform and opening up"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "乡村振兴",
+    "id": "split-v1:乡村振兴|rural revitalization",
+    "en": "Rural revitalization",
+    "answers": [
+      "Rural revitalization"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "人工智能",
+    "id": "split-v1:人工智能|artificial intelligence",
+    "en": "Artificial intelligence / AI",
+    "answers": [
+      "Artificial intelligence",
+      "AI"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "扩大内需",
+    "id": "split-v1:扩大内需|expand domestic demand",
+    "en": "Expand domestic demand",
+    "answers": [
+      "Expand domestic demand"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "服务贸易",
+    "id": "split-v1:服务贸易|trade in services",
+    "en": "Trade in services",
+    "answers": [
+      "Trade in services"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "绿色低碳转型",
+    "id": "split-v1:绿色低碳转型|green and low-carbon transition",
+    "en": "green and low-carbon transition",
+    "answers": [
+      "green and low-carbon transition"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "数字化转型",
+    "id": "split-v1:数字化转型|digital transformation",
+    "en": "Digital transformation",
+    "answers": [
+      "Digital transformation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "碳达峰",
+    "id": "split-v1:碳达峰|carbon peaking",
+    "en": "Carbon peaking",
+    "answers": [
+      "Carbon peaking"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "碳中和",
+    "id": "split-v1:碳中和|carbon neutrality",
+    "en": "carbon neutrality",
+    "answers": [
+      "carbon neutrality"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "情报，智能",
+    "id": "split-v1:情报，智能|intelligence",
+    "en": "Intelligence",
+    "answers": [
+      "Intelligence"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "智能的",
+    "id": "split-v1:智能的|intelligent",
+    "en": "Intelligent / smart",
+    "answers": [
+      "Intelligent",
+      "smart"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "知识产权（含缩写）",
+    "id": "split-v1:知识产权（含缩写）|intellectual property (ip)",
+    "en": "intellectual property (IP)",
+    "answers": [
+      "intellectual property (IP)",
+      "intellectual property",
+      "IP"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "科技创新",
+    "id": "split-v1:科技创新|scientific and technological innovation",
+    "en": "Scientific and technological innovation",
+    "answers": [
+      "Scientific and technological innovation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "非物质文化遗产",
+    "id": "split-v1:非物质文化遗产|intangible cultural heritage",
+    "en": "Intangible cultural heritage",
+    "answers": [
+      "Intangible cultural heritage"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "继承",
+    "id": "split-v1:继承|inherit",
+    "en": "Inherit",
+    "answers": [
+      "Inherit"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "人文交流",
+    "id": "split-v1:人文交流|people-to-people exchanges",
+    "en": "People-to-people exchanges",
+    "answers": [
+      "People-to-people exchanges"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "发展新质生产力",
+    "id": "split-v1:发展新质生产力|develop new quality productive forces",
+    "en": "Develop new quality productive forces",
+    "answers": [
+      "Develop new quality productive forces"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "推动高质量发展",
+    "id": "split-v1:推动高质量发展|promote high-quality development",
+    "en": "promote high-quality development",
+    "answers": [
+      "promote high-quality development"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "中国式现代化",
+    "id": "split-v1:中国式现代化|chinese modernization",
+    "en": "Chinese modernization",
+    "answers": [
+      "Chinese modernization"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "实现现代化",
+    "id": "split-v1:实现现代化|modernize",
+    "en": "Modernize",
+    "answers": [
+      "Modernize"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "推进乡村振兴",
+    "id": "split-v1:推进乡村振兴|advance rural revitalization",
+    "en": "Advance rural revitalization",
+    "answers": [
+      "Advance rural revitalization"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "扶贫（名词）",
+    "id": "split-v1:扶贫（名词）|poverty alleviation",
+    "en": "Poverty alleviation",
+    "answers": [
+      "Poverty alleviation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "扶贫（动词）",
+    "id": "split-v1:扶贫（动词）|alleviate poverty",
+    "en": "alleviate poverty",
+    "answers": [
+      "alleviate poverty"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "城市化",
+    "id": "split-v1:城市化|urbanization",
+    "en": "Urbanization",
+    "answers": [
+      "Urbanization"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "区域发展",
+    "id": "split-v1:区域发展|regional development",
+    "en": "Regional development",
+    "answers": [
+      "Regional development"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "长三角",
+    "id": "split-v1:长三角|yangtze river delta",
+    "en": "Yangtze River Delta",
+    "answers": [
+      "Yangtze River Delta"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "粤港澳大湾区",
+    "id": "split-v1:粤港澳大湾区|greater bay area",
+    "en": "Greater Bay Area",
+    "answers": [
+      "Greater Bay Area"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "自由贸易试验区",
+    "id": "split-v1:自由贸易试验区|pilot free trade zone",
+    "en": "Pilot free trade zone",
+    "answers": [
+      "Pilot free trade zone"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "一带一路合作",
+    "id": "split-v1:一带一路合作|belt and road cooperation",
+    "en": "Belt and Road cooperation",
+    "answers": [
+      "Belt and Road cooperation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "“一带一路”倡议",
+    "id": "split-v1:倡议|belt and road initiative (bri)",
+    "en": "Belt and Road Initiative (BRI)",
+    "answers": [
+      "Belt and Road Initiative (BRI)",
+      "Belt and Road Initiative",
+      "BRI"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "基础设施",
+    "id": "split-v1:基础设施|infrastructure",
+    "en": "Infrastructure",
+    "answers": [
+      "Infrastructure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "公共设施",
+    "id": "split-v1:公共设施|public facilities",
+    "en": "public facilities",
+    "answers": [
+      "public facilities"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "电网",
+    "id": "split-v1:电网|power grid",
+    "en": "Power grid",
+    "answers": [
+      "Power grid"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "桥梁",
+    "id": "split-v1:桥梁|bridge",
+    "en": "bridge",
+    "answers": [
+      "bridge"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "机场",
+    "id": "split-v1:机场|airport",
+    "en": "airport",
+    "answers": [
+      "airport"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "高铁站",
+    "id": "split-v1:高铁站|high-speed rail station",
+    "en": "high-speed rail station",
+    "answers": [
+      "high-speed rail station"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "高铁",
+    "id": "split-v1:高铁|high-speed railway",
+    "en": "high-speed railway",
+    "answers": [
+      "high-speed railway"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "公共服务",
+    "id": "split-v1:公共服务|public services",
+    "en": "Public services",
+    "answers": [
+      "Public services"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "公共交通",
+    "id": "split-v1:公共交通|public transport",
+    "en": "public transport",
+    "answers": [
+      "public transport"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "共同富裕",
+    "id": "split-v1:共同富裕|common prosperity",
+    "en": "common prosperity",
+    "answers": [
+      "common prosperity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "繁荣的",
+    "id": "split-v1:繁荣的|prosperous",
+    "en": "prosperous",
+    "answers": [
+      "prosperous"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "民生",
+    "id": "split-v1:民生|people’s livelihoods",
+    "en": "people’s livelihoods",
+    "answers": [
+      "people’s livelihoods"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "民生福祉",
+    "id": "split-v1:民生福祉|people’s well-being",
+    "en": "people’s well-being",
+    "answers": [
+      "people’s well-being"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "人口老龄化",
+    "id": "split-v1:人口老龄化|population aging",
+    "en": "population aging",
+    "answers": [
+      "population aging"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "老龄化人口",
+    "id": "split-v1:老龄化人口|aging population",
+    "en": "aging population",
+    "answers": [
+      "aging population"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "老龄化社会",
+    "id": "split-v1:老龄化社会|aging society",
+    "en": "aging society",
+    "answers": [
+      "aging society"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "老龄化社区",
+    "id": "split-v1:老龄化社区|aging community",
+    "en": "aging community",
+    "answers": [
+      "aging community"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "银发经济",
+    "id": "split-v1:银发经济|silver economy",
+    "en": "Silver economy",
+    "answers": [
+      "Silver economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "老年消费者",
+    "id": "split-v1:老年消费者|elderly consumers",
+    "en": "elderly consumers",
+    "answers": [
+      "elderly consumers"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "养老服务",
+    "id": "split-v1:养老服务|elderly care services",
+    "en": "Elderly care services",
+    "answers": [
+      "Elderly care services"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "社会福利",
+    "id": "split-v1:社会福利|social welfare",
+    "en": "Social welfare",
+    "answers": [
+      "Social welfare"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "生成式人工智能",
+    "id": "split-v1:生成式人工智能|generative ai",
+    "en": "Generative AI",
+    "answers": [
+      "Generative AI"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "人造的",
+    "id": "split-v1:人造的|artificial",
+    "en": "Artificial",
+    "answers": [
+      "Artificial"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "手工的、人力的",
+    "id": "split-v1:手工的、人力的|manual",
+    "en": "manual",
+    "answers": [
+      "manual"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "智能经济",
+    "id": "split-v1:智能经济|smart economy",
+    "en": "smart economy",
+    "answers": [
+      "smart economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "智能设备",
+    "id": "split-v1:智能设备|smart device",
+    "en": "smart device",
+    "answers": [
+      "smart device"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "AI智能体",
+    "id": "split-v1:AI智能体|ai agent",
+    "en": "AI agent",
+    "answers": [
+      "AI agent"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "大语言模型",
+    "id": "split-v1:大语言模型|large language model (llm)",
+    "en": "large language model (LLM)",
+    "answers": [
+      "large language model (LLM)",
+      "large language model",
+      "LLM"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "词元",
+    "id": "split-v1:词元|token",
+    "en": "token",
+    "answers": [
+      "token"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "算法",
+    "id": "split-v1:算法|algorithm",
+    "en": "Algorithm",
+    "answers": [
+      "Algorithm"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "自动化",
+    "id": "split-v1:自动化|automation",
+    "en": "Automation",
+    "answers": [
+      "Automation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "机器学习",
+    "id": "split-v1:机器学习|machine learning",
+    "en": "Machine learning",
+    "answers": [
+      "Machine learning"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "深度学习",
+    "id": "split-v1:深度学习|deep learning",
+    "en": "deep learning",
+    "answers": [
+      "deep learning"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "人形机器人",
+    "id": "split-v1:人形机器人|humanoid robot",
+    "en": "Humanoid robot",
+    "answers": [
+      "Humanoid robot"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "虚拟现实",
+    "id": "split-v1:虚拟现实|virtual reality (vr)",
+    "en": "virtual reality (VR)",
+    "answers": [
+      "virtual reality (VR)",
+      "virtual reality",
+      "VR"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "增强现实",
+    "id": "split-v1:增强现实|augmented reality (ar)",
+    "en": "augmented reality (AR)",
+    "answers": [
+      "augmented reality (AR)",
+      "augmented reality",
+      "AR"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "混合现实",
+    "id": "split-v1:混合现实|mixed reality (mr)",
+    "en": "mixed reality (MR)",
+    "answers": [
+      "mixed reality (MR)",
+      "mixed reality",
+      "MR"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "5G",
+    "id": "split-v1:5G|5g",
+    "en": "5G",
+    "answers": [
+      "5G"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "物联网",
+    "id": "split-v1:物联网|internet of things (iot)",
+    "en": "Internet of Things (IoT)",
+    "answers": [
+      "Internet of Things (IoT)",
+      "Internet of Things",
+      "IoT"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "云计算",
+    "id": "split-v1:云计算|cloud computing",
+    "en": "Cloud computing",
+    "answers": [
+      "Cloud computing"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "大数据",
+    "id": "split-v1:大数据|big data",
+    "en": "big data",
+    "answers": [
+      "big data"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "虚拟货币",
+    "id": "split-v1:虚拟货币|cryptocurrency",
+    "en": "Cryptocurrency",
+    "answers": [
+      "Cryptocurrency"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "区块链",
+    "id": "split-v1:区块链|blockchain",
+    "en": "blockchain",
+    "answers": [
+      "blockchain"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "自动驾驶汽车 / 无人驾驶汽车",
+    "id": "split-v1:自动驾驶汽车 / 无人驾驶汽车|automatic vehicle",
+    "en": "Automatic vehicle / self-driving car / autonomous vehicle / driverless car",
+    "answers": [
+      "Automatic vehicle",
+      "self-driving car",
+      "autonomous vehicle",
+      "driverless car"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "辅助驾驶",
+    "id": "split-v1:辅助驾驶|assisted driving",
+    "en": "Assisted driving",
+    "answers": [
+      "Assisted driving"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "自动驾驶",
+    "id": "split-v1:自动驾驶|autonomous driving",
+    "en": "Autonomous driving",
+    "answers": [
+      "Autonomous driving"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "无人机",
+    "id": "split-v1:无人机|drone",
+    "en": "Drone / unmanned aircraft",
+    "answers": [
+      "Drone",
+      "unmanned aircraft"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "数据隐私",
+    "id": "split-v1:数据隐私|data privacy",
+    "en": "data privacy",
+    "answers": [
+      "data privacy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "数据安全",
+    "id": "split-v1:数据安全|data security",
+    "en": "data security",
+    "answers": [
+      "data security"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "隐私",
+    "id": "split-v1:隐私|privacy",
+    "en": "privacy",
+    "answers": [
+      "privacy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "私人的",
+    "id": "split-v1:私人的|private",
+    "en": "private",
+    "answers": [
+      "private"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "网络安全",
+    "id": "split-v1:网络安全|cybersecurity",
+    "en": "cybersecurity",
+    "answers": [
+      "cybersecurity",
+      "cyber security"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "网络攻击",
+    "id": "split-v1:网络攻击|cyberattack",
+    "en": "cyberattack",
+    "answers": [
+      "cyberattack",
+      "cyber attack"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "算法偏见",
+    "id": "split-v1:算法偏见|algorithmic bias",
+    "en": "Algorithmic bias",
+    "answers": [
+      "Algorithmic bias"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "技术突破与创新",
+    "id": "split-v1:技术突破与创新|technological breakthrough and innovation",
+    "en": "Technological breakthrough and innovation",
+    "answers": [
+      "Technological breakthrough and innovation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "家训",
+    "id": "split-v1:家训|family teachings",
+    "en": "Family teachings / precepts",
+    "answers": [
+      "Family teachings",
+      "precepts"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "家风",
+    "id": "split-v1:家风|family traditions and values",
+    "en": "Family traditions and values",
+    "answers": [
+      "Family traditions and values"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "美德",
+    "id": "split-v1:美德|virtue",
+    "en": "Virtue",
+    "answers": [
+      "Virtue"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "节俭的",
+    "id": "split-v1:节俭的|frugal",
+    "en": "frugal",
+    "answers": [
+      "frugal"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "节俭",
+    "id": "split-v1:节俭|frugality",
+    "en": "frugality",
+    "answers": [
+      "frugality"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "勤奋的",
+    "id": "split-v1:勤奋的|diligent",
+    "en": "diligent",
+    "answers": [
+      "diligent"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "勤奋",
+    "id": "split-v1:勤奋|diligence",
+    "en": "diligence",
+    "answers": [
+      "diligence"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "孝道",
+    "id": "split-v1:孝道|filial piety",
+    "en": "Filial piety",
+    "answers": [
+      "Filial piety"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "孝敬父母",
+    "id": "split-v1:孝敬父母|respect for parents",
+    "en": "respect for parents",
+    "answers": [
+      "respect for parents"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "儒家的",
+    "id": "split-v1:儒家的|confucian",
+    "en": "Confucian",
+    "answers": [
+      "Confucian"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "儒家思想",
+    "id": "split-v1:儒家思想|confucianism",
+    "en": "Confucianism",
+    "answers": [
+      "Confucianism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "文化认同",
+    "id": "split-v1:文化认同|cultural identity",
+    "en": "cultural identity",
+    "answers": [
+      "cultural identity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "文化自信",
+    "id": "split-v1:自信|cultural confidence",
+    "en": "cultural confidence",
+    "answers": [
+      "cultural confidence"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "多样性",
+    "id": "split-v1:多样性|diversity",
+    "en": "Diversity",
+    "answers": [
+      "Diversity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "传统的",
+    "id": "split-v1:传统的|traditional",
+    "en": "Traditional",
+    "answers": [
+      "Traditional"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "常规的",
+    "id": "split-v1:常规的|conventional",
+    "en": "conventional",
+    "answers": [
+      "conventional"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "传统手工艺",
+    "id": "split-v1:传统手工艺|traditional handicrafts",
+    "en": "Traditional handicrafts",
+    "answers": [
+      "Traditional handicrafts"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "工匠",
+    "id": "split-v1:工匠|craftsman",
+    "en": "craftsman",
+    "answers": [
+      "craftsman"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "工艺",
+    "id": "split-v1:工艺|craftsmanship",
+    "en": "craftsmanship",
+    "answers": [
+      "craftsmanship"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "工匠精神",
+    "id": "split-v1:工匠精神|spirit of craftsmanship",
+    "en": "Spirit of craftsmanship",
+    "answers": [
+      "Spirit of craftsmanship"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "精湛工艺",
+    "id": "split-v1:精湛工艺|exquisite craftsmanship",
+    "en": "exquisite craftsmanship",
+    "answers": [
+      "exquisite craftsmanship"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "传承",
+    "id": "split-v1:传承|pass down",
+    "en": "Pass down / hand down",
+    "answers": [
+      "Pass down",
+      "hand down"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "保护 / 保存",
+    "id": "split-v1:保护 / 保存|preserve",
+    "en": "Preserve",
+    "answers": [
+      "Preserve"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "振兴",
+    "id": "split-v1:振兴|revitalize",
+    "en": "revitalize",
+    "answers": [
+      "revitalize"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "民间艺术",
+    "id": "split-v1:民间艺术|folk art",
+    "en": "Folk art",
+    "answers": [
+      "Folk art"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "国宝",
+    "id": "split-v1:国宝|national treasure",
+    "en": "National Treasure",
+    "answers": [
+      "National Treasure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "风俗与传统",
+    "id": "split-v1:风俗与传统|customs and traditions",
+    "en": "Customs and traditions",
+    "answers": [
+      "Customs and traditions"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "仪式",
+    "id": "split-v1:仪式|ceremony",
+    "en": "Ceremony / ritual",
+    "answers": [
+      "Ceremony",
+      "ritual"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "礼仪",
+    "id": "split-v1:礼仪|etiquette",
+    "en": "Etiquette",
+    "answers": [
+      "Etiquette"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "礼貌",
+    "id": "split-v1:礼貌|manners",
+    "en": "manners",
+    "answers": [
+      "manners"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "朝代",
+    "id": "split-v1:朝代|dynasty",
+    "en": "Dynasty",
+    "answers": [
+      "Dynasty"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "唐朝",
+    "id": "split-v1:唐朝|tang dynasty",
+    "en": "Tang Dynasty",
+    "answers": [
+      "Tang Dynasty"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "象征（名词）",
+    "id": "split-v1:象征（名词）|symbol",
+    "en": "Symbol",
+    "answers": [
+      "Symbol"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "象征（动词）",
+    "id": "split-v1:象征（动词）|symbolize",
+    "en": "symbolize",
+    "answers": [
+      "symbolize"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "象征性的",
+    "id": "split-v1:象征性的|symbolic",
+    "en": "symbolic",
+    "answers": [
+      "symbolic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 3
+  },
+  {
+    "zh": "职业生涯",
+    "id": "split-v1:职业生涯|career",
+    "en": "Career",
+    "answers": [
+      "Career"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "职业发展",
+    "id": "split-v1:职业发展|career development",
+    "en": "career development",
+    "answers": [
+      "career development"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "职场",
+    "id": "split-v1:职场|workplace",
+    "en": "workplace",
+    "answers": [
+      "workplace"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "劳动力",
+    "id": "split-v1:劳动力|workforce",
+    "en": "workforce / labour",
+    "answers": [
+      "workforce",
+      "labour",
+      "labor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "就业",
+    "id": "split-v1:就业|employment",
+    "en": "employment",
+    "answers": [
+      "employment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "有就业能力的",
+    "id": "split-v1:有就业能力的|employable",
+    "en": "employable",
+    "answers": [
+      "employable"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "失业",
+    "id": "split-v1:失业|unemployment",
+    "en": "unemployment",
+    "answers": [
+      "unemployment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "被解雇",
+    "id": "split-v1:被解雇|laid off",
+    "en": "laid off",
+    "answers": [
+      "laid off"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "辞职",
+    "id": "split-v1:辞职|quit",
+    "en": "quit / resign",
+    "answers": [
+      "quit",
+      "resign"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "灵活就业",
+    "id": "split-v1:灵活就业|flexible employment",
+    "en": "Flexible employment",
+    "answers": [
+      "Flexible employment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "零工经济",
+    "id": "split-v1:零工经济|gig economy",
+    "en": "gig economy",
+    "answers": [
+      "gig economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "远程办公",
+    "id": "split-v1:远程办公|remote working",
+    "en": "Remote working",
+    "answers": [
+      "Remote working"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "工作与生活平衡",
+    "id": "split-v1:工作与生活平衡|work-life balance",
+    "en": "work-life balance",
+    "answers": [
+      "work-life balance"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "生产率",
+    "id": "split-v1:生产率|productivity",
+    "en": "Productivity",
+    "answers": [
+      "Productivity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "终身学习",
+    "id": "split-v1:终身学习|lifelong learning",
+    "en": "lifelong learning",
+    "answers": [
+      "lifelong learning"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "职业技能",
+    "id": "split-v1:职业技能|vocational skills",
+    "en": "vocational skills",
+    "answers": [
+      "vocational skills"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "职业培训",
+    "id": "split-v1:职业培训|vocational training",
+    "en": "vocational training",
+    "answers": [
+      "vocational training"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "歧视（动词）",
+    "id": "split-v1:歧视（动词）|discriminate",
+    "en": "Discriminate",
+    "answers": [
+      "Discriminate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "歧视（名词）",
+    "id": "split-v1:歧视（名词）|discrimination",
+    "en": "discrimination",
+    "answers": [
+      "discrimination"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "职场歧视",
+    "id": "split-v1:职场歧视|workplace discrimination",
+    "en": "workplace discrimination",
+    "answers": [
+      "workplace discrimination"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "偏见",
+    "id": "split-v1:偏见|bias",
+    "en": "Bias",
+    "answers": [
+      "Bias"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "成见",
+    "id": "split-v1:成见|prejudice",
+    "en": "prejudice",
+    "answers": [
+      "prejudice"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "刻板印象",
+    "id": "split-v1:刻板印象|stereotype",
+    "en": "stereotype",
+    "answers": [
+      "stereotype"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "陈词滥调",
+    "id": "split-v1:陈词滥调|cliché",
+    "en": "cliché",
+    "answers": [
+      "cliché",
+      "cliche"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "性别平等",
+    "id": "split-v1:性别平等|gender equality",
+    "en": "Gender equality",
+    "answers": [
+      "Gender equality"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "性别歧视",
+    "id": "split-v1:性别歧视|sexism",
+    "en": "sexism",
+    "answers": [
+      "sexism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "种族的",
+    "id": "split-v1:种族的|racial",
+    "en": "Racial",
+    "answers": [
+      "Racial"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "种族",
+    "id": "split-v1:种族|race",
+    "en": "race",
+    "answers": [
+      "race"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "种族主义",
+    "id": "split-v1:种族主义|racism",
+    "en": "racism",
+    "answers": [
+      "racism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "种族主义者",
+    "id": "split-v1:种族主义者|racist",
+    "en": "racist",
+    "answers": [
+      "racist"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 4
+  },
+  {
+    "zh": "实体经济",
+    "id": "split-v1:实体经济|real economy",
+    "en": "Real economy",
+    "answers": [
+      "Real economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "数字经济",
+    "id": "split-v1:数字经济|digital economy",
+    "en": "digital economy",
+    "answers": [
+      "digital economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "民营经济",
+    "id": "split-v1:民营经济|private economy",
+    "en": "Private economy",
+    "answers": [
+      "Private economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "国有经济",
+    "id": "split-v1:国有经济|state-owned economy",
+    "en": "State-owned economy",
+    "answers": [
+      "State-owned economy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "数字商务",
+    "id": "split-v1:数字商务|digital commerce",
+    "en": "Digital commerce",
+    "answers": [
+      "Digital commerce"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "电子商务",
+    "id": "split-v1:电子商务|e-commerce",
+    "en": "e-commerce",
+    "answers": [
+      "e-commerce"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "网购",
+    "id": "split-v1:网购|online shopping",
+    "en": "online shopping",
+    "answers": [
+      "online shopping"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "消费者",
+    "id": "split-v1:消费者|consumer",
+    "en": "Consumer",
+    "answers": [
+      "Consumer"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "消费",
+    "id": "split-v1:消费|consumption",
+    "en": "consumption",
+    "answers": [
+      "consumption"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "消耗",
+    "id": "split-v1:消耗|consume",
+    "en": "consume",
+    "answers": [
+      "consume"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "消费主义",
+    "id": "split-v1:消费主义|consumerism",
+    "en": "consumerism",
+    "answers": [
+      "consumerism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "性价比",
+    "id": "split-v1:性价比|value for money",
+    "en": "Value for money",
+    "answers": [
+      "Value for money"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "高性价比的",
+    "id": "split-v1:高性价比的|cost-effective",
+    "en": "cost-effective",
+    "answers": [
+      "cost-effective"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "生活成本 / 生活开支",
+    "id": "split-v1:生活成本 / 生活开支|cost of living",
+    "en": "Cost of living / living expenses",
+    "answers": [
+      "Cost of living",
+      "living expenses"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "金融素养",
+    "id": "split-v1:金融素养|financial literacy",
+    "en": "Financial literacy",
+    "answers": [
+      "Financial literacy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "预算",
+    "id": "split-v1:预算|budget",
+    "en": "Budget",
+    "answers": [
+      "Budget"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "储蓄",
+    "id": "split-v1:储蓄|savings",
+    "en": "savings",
+    "answers": [
+      "savings"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "债务",
+    "id": "split-v1:债务|debt",
+    "en": "debt",
+    "answers": [
+      "debt"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "税收",
+    "id": "split-v1:税收|tax",
+    "en": "Tax / taxation",
+    "answers": [
+      "Tax",
+      "taxation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "对……征税",
+    "id": "split-v1:对……征税|levy tax on",
+    "en": "levy tax on",
+    "answers": [
+      "levy tax on"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "关税",
+    "id": "split-v1:关税|tariff",
+    "en": "tariff",
+    "answers": [
+      "tariff"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "财务的",
+    "id": "split-v1:财务的|financial",
+    "en": "financial",
+    "answers": [
+      "financial"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "财政的",
+    "id": "split-v1:财政的|fiscal",
+    "en": "fiscal",
+    "answers": [
+      "fiscal"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "刺激",
+    "id": "split-v1:刺激|stimulus",
+    "en": "stimulus",
+    "answers": [
+      "stimulus"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "通货膨胀",
+    "id": "split-v1:通货膨胀|inflation",
+    "en": "Inflation",
+    "answers": [
+      "Inflation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "通货紧缩",
+    "id": "split-v1:通货紧缩|deflation",
+    "en": "deflation",
+    "answers": [
+      "deflation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "先进制造业",
+    "id": "split-v1:先进制造业|advanced manufacturing",
+    "en": "Advanced manufacturing",
+    "answers": [
+      "Advanced manufacturing"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "供应链",
+    "id": "split-v1:供应链|supply chain",
+    "en": "Supply chain",
+    "answers": [
+      "Supply chain"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "产业链",
+    "id": "split-v1:产业链|industrial chain",
+    "en": "industrial chain",
+    "answers": [
+      "industrial chain"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "连锁店",
+    "id": "split-v1:连锁店|chain shop",
+    "en": "chain shop",
+    "answers": [
+      "chain shop"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "产业升级",
+    "id": "split-v1:产业升级|industrial upgrading",
+    "en": "Industrial upgrading",
+    "answers": [
+      "Industrial upgrading"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "现代化产业体系",
+    "id": "split-v1:现代化产业体系|modern industrial system",
+    "en": "modern industrial system",
+    "answers": [
+      "modern industrial system"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "营商环境",
+    "id": "split-v1:营商环境|business environment",
+    "en": "Business environment",
+    "answers": [
+      "Business environment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "优化营商环境",
+    "id": "split-v1:优化营商环境|improve business environment",
+    "en": "improve business environment",
+    "answers": [
+      "improve business environment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "市场准入",
+    "id": "split-v1:市场准入|market access",
+    "en": "market access",
+    "answers": [
+      "market access"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 5
+  },
+  {
+    "zh": "环保的",
+    "id": "split-v1:环保的|environmentally friendly",
+    "en": "Environmentally friendly",
+    "answers": [
+      "Environmentally friendly"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "环境保护",
+    "id": "split-v1:环境保护|environmental protection",
+    "en": "environmental protection",
+    "answers": [
+      "environmental protection"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "污染",
+    "id": "split-v1:污染|pollution",
+    "en": "Pollution",
+    "answers": [
+      "Pollution"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "塑料",
+    "id": "split-v1:塑料|plastic",
+    "en": "plastic",
+    "answers": [
+      "plastic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "微塑料",
+    "id": "split-v1:微塑料|microplastics",
+    "en": "microplastics",
+    "answers": [
+      "microplastics"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "塑料污染",
+    "id": "split-v1:塑料污染|plastic pollution",
+    "en": "plastic pollution",
+    "answers": [
+      "plastic pollution"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "气候变化",
+    "id": "split-v1:气候变化|climate change",
+    "en": "climate change",
+    "answers": [
+      "climate change"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "气候危机",
+    "id": "split-v1:气候危机|climate crisis",
+    "en": "climate crisis",
+    "answers": [
+      "climate crisis"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "全球变暖",
+    "id": "split-v1:全球变暖|global warming",
+    "en": "global warming",
+    "answers": [
+      "global warming"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "极端天气",
+    "id": "split-v1:极端天气|extreme weather",
+    "en": "Extreme weather",
+    "answers": [
+      "Extreme weather"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "灾难",
+    "id": "split-v1:灾难|disaster",
+    "en": "Disaster",
+    "answers": [
+      "Disaster"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "地震",
+    "id": "split-v1:地震|earthquake",
+    "en": "earthquake",
+    "answers": [
+      "earthquake"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "洪水",
+    "id": "split-v1:洪水|flood",
+    "en": "flood",
+    "answers": [
+      "flood"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "干旱",
+    "id": "split-v1:干旱|drought",
+    "en": "drought",
+    "answers": [
+      "drought"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "城市热岛效应",
+    "id": "split-v1:城市热岛效应|urban heat island effect",
+    "en": "Urban heat island effect",
+    "answers": [
+      "Urban heat island effect"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "碳足迹",
+    "id": "split-v1:碳足迹|carbon footprint",
+    "en": "carbon footprint",
+    "answers": [
+      "carbon footprint"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "碳排放",
+    "id": "split-v1:碳排放|carbon emission",
+    "en": "carbon emission",
+    "answers": [
+      "carbon emission"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "排放",
+    "id": "split-v1:排放|emit",
+    "en": "emit",
+    "answers": [
+      "emit"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "温室气体",
+    "id": "split-v1:温室气体|greenhouse gases",
+    "en": "greenhouse gases",
+    "answers": [
+      "greenhouse gases"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "温室效应",
+    "id": "split-v1:温室效应|greenhouse effect",
+    "en": "greenhouse effect",
+    "answers": [
+      "greenhouse effect"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "化石燃料",
+    "id": "split-v1:化石燃料|fossil fuel",
+    "en": "Fossil fuel",
+    "answers": [
+      "Fossil fuel"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "可再生能源",
+    "id": "split-v1:可再生能源|renewable energy",
+    "en": "renewable energy",
+    "answers": [
+      "renewable energy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "太阳能",
+    "id": "split-v1:太阳能|solar power",
+    "en": "solar power",
+    "answers": [
+      "solar power"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "风能",
+    "id": "split-v1:风能|wind power",
+    "en": "wind power",
+    "answers": [
+      "wind power"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "水电",
+    "id": "split-v1:水电|hydro power",
+    "en": "hydro power",
+    "answers": [
+      "hydro power",
+      "hydropower"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "电池",
+    "id": "split-v1:电池|battery",
+    "en": "battery",
+    "answers": [
+      "battery"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "新能源汽车",
+    "id": "split-v1:新能源汽车|new energy vehicle",
+    "en": "New energy vehicle",
+    "answers": [
+      "New energy vehicle"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "绿色出行",
+    "id": "split-v1:绿色出行|green travel",
+    "en": "Green travel",
+    "answers": [
+      "Green travel"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "可持续发展",
+    "id": "split-v1:可持续发展|sustainable development",
+    "en": "sustainable development",
+    "answers": [
+      "sustainable development"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "生态的",
+    "id": "split-v1:生态的|ecological",
+    "en": "ecological",
+    "answers": [
+      "ecological"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "生态系统",
+    "id": "split-v1:生态系统|ecosystem",
+    "en": "ecosystem",
+    "answers": [
+      "ecosystem"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "生物多样性",
+    "id": "split-v1:生物多样性|biodiversity",
+    "en": "biodiversity",
+    "answers": [
+      "biodiversity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "生态修复",
+    "id": "split-v1:生态修复|ecological restoration",
+    "en": "Ecological restoration",
+    "answers": [
+      "Ecological restoration"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "修复",
+    "id": "split-v1:修复|restore",
+    "en": "restore",
+    "answers": [
+      "restore"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "栖息地",
+    "id": "split-v1:栖息地|habitat",
+    "en": "Habitat",
+    "answers": [
+      "Habitat"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "栖息地丧失",
+    "id": "split-v1:栖息地丧失|habitat loss",
+    "en": "habitat loss",
+    "answers": [
+      "habitat loss"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "森林",
+    "id": "split-v1:森林|forest",
+    "en": "Forest",
+    "answers": [
+      "Forest"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "毁林",
+    "id": "split-v1:毁林|deforestation",
+    "en": "deforestation",
+    "answers": [
+      "deforestation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "植树造林",
+    "id": "split-v1:植树造林|afforestation",
+    "en": "afforestation",
+    "answers": [
+      "afforestation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "垃圾分类",
+    "id": "split-v1:垃圾分类|waste sorting",
+    "en": "Waste sorting",
+    "answers": [
+      "Waste sorting"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "回收利用",
+    "id": "split-v1:回收利用|recycle",
+    "en": "recycle",
+    "answers": [
+      "recycle"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "减少浪费",
+    "id": "split-v1:减少浪费|waste reduction",
+    "en": "waste reduction",
+    "answers": [
+      "waste reduction"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 6
+  },
+  {
+    "zh": "健康",
+    "id": "split-v1:健康|health",
+    "en": "Health",
+    "answers": [
+      "Health"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "健身",
+    "id": "split-v1:健身|fitness",
+    "en": "fitness",
+    "answers": [
+      "fitness"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "健康的",
+    "id": "split-v1:健康的|healthy",
+    "en": "healthy",
+    "answers": [
+      "healthy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "健壮的",
+    "id": "split-v1:健壮的|fit",
+    "en": "fit / strong",
+    "answers": [
+      "fit",
+      "strong"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "公共卫生",
+    "id": "split-v1:公共卫生|public health",
+    "en": "public health",
+    "answers": [
+      "public health"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "医疗保健",
+    "id": "split-v1:医疗保健|health care",
+    "en": "health care",
+    "answers": [
+      "health care",
+      "healthcare"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "医疗的",
+    "id": "split-v1:医疗的|medical",
+    "en": "medical",
+    "answers": [
+      "medical"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "医学 / 药物",
+    "id": "split-v1:医学 / 药物|medicine",
+    "en": "medicine",
+    "answers": [
+      "medicine"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "药片",
+    "id": "split-v1:药片|pill",
+    "en": "Pill",
+    "answers": [
+      "Pill"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "胶囊",
+    "id": "split-v1:胶囊|capsule",
+    "en": "capsule",
+    "answers": [
+      "capsule"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "注射",
+    "id": "split-v1:注射|injection",
+    "en": "injection",
+    "answers": [
+      "injection"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "口罩",
+    "id": "split-v1:口罩|face mask",
+    "en": "face mask",
+    "answers": [
+      "face mask"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "疾病",
+    "id": "split-v1:疾病|illness",
+    "en": "Illness / disease",
+    "answers": [
+      "Illness",
+      "disease"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "远程医疗",
+    "id": "split-v1:远程医疗|telemedicine",
+    "en": "Telemedicine",
+    "answers": [
+      "Telemedicine"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "康复",
+    "id": "split-v1:康复|recovery",
+    "en": "recovery",
+    "answers": [
+      "recovery"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "久坐的生活方式",
+    "id": "split-v1:久坐的生活方式|sedentary lifestyle",
+    "en": "Sedentary lifestyle",
+    "answers": [
+      "Sedentary lifestyle"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "睡眠不足",
+    "id": "split-v1:睡眠不足|sleep deprivation",
+    "en": "sleep deprivation",
+    "answers": [
+      "sleep deprivation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "睡眠障碍",
+    "id": "split-v1:睡眠障碍|sleep disorder",
+    "en": "sleep disorder",
+    "answers": [
+      "sleep disorder"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "肥胖",
+    "id": "split-v1:肥胖|obesity",
+    "en": "Obesity",
+    "answers": [
+      "Obesity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "肥胖的",
+    "id": "split-v1:肥胖的|obese",
+    "en": "obese",
+    "answers": [
+      "obese"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "胖的",
+    "id": "split-v1:胖的|fat",
+    "en": "fat",
+    "answers": [
+      "fat"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "高血压",
+    "id": "split-v1:高血压|hypertension",
+    "en": "Hypertension / high blood pressure",
+    "answers": [
+      "Hypertension",
+      "high blood pressure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "糖尿病",
+    "id": "split-v1:糖尿病|diabetes",
+    "en": "diabetes",
+    "answers": [
+      "diabetes"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "类型",
+    "id": "split-v1:类型|type",
+    "en": "type",
+    "answers": [
+      "type"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "中风",
+    "id": "split-v1:中风|stroke",
+    "en": "Stroke",
+    "answers": [
+      "Stroke"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "心脏病",
+    "id": "split-v1:心脏病|heart disease",
+    "en": "heart disease",
+    "answers": [
+      "heart disease"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "心脏病发作",
+    "id": "split-v1:心脏病发作|heart attack",
+    "en": "heart attack",
+    "answers": [
+      "heart attack"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "慢性的",
+    "id": "split-v1:慢性的|chronic",
+    "en": "Chronic",
+    "answers": [
+      "Chronic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "急性的",
+    "id": "split-v1:急性的|acute",
+    "en": "acute",
+    "answers": [
+      "acute"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "心血管的",
+    "id": "split-v1:心血管的|cardiovascular",
+    "en": "cardiovascular",
+    "answers": [
+      "cardiovascular"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "认知能力下降",
+    "id": "split-v1:认知能力下降|cognitive ability decline",
+    "en": "Cognitive ability decline",
+    "answers": [
+      "Cognitive ability decline"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "痴呆",
+    "id": "split-v1:痴呆|dementia",
+    "en": "dementia",
+    "answers": [
+      "dementia"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "免疫系统",
+    "id": "split-v1:免疫系统|immune system",
+    "en": "Immune system",
+    "answers": [
+      "Immune system"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "免疫力",
+    "id": "split-v1:免疫力|immunity",
+    "en": "immunity",
+    "answers": [
+      "immunity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "免疫的",
+    "id": "split-v1:免疫的|immune",
+    "en": "immune",
+    "answers": [
+      "immune"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "细菌",
+    "id": "split-v1:细菌|bacteria",
+    "en": "Bacteria",
+    "answers": [
+      "Bacteria"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "病毒",
+    "id": "split-v1:病毒|virus",
+    "en": "virus",
+    "answers": [
+      "virus"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "微生物",
+    "id": "split-v1:微生物|microorganism",
+    "en": "microorganism",
+    "answers": [
+      "microorganism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "病毒性的",
+    "id": "split-v1:病毒性的|viral",
+    "en": "viral",
+    "answers": [
+      "viral"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "走红的",
+    "id": "split-v1:走红的|go viral",
+    "en": "go viral",
+    "answers": [
+      "go viral"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "感染",
+    "id": "split-v1:感染|infection",
+    "en": "Infection",
+    "answers": [
+      "Infection"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "受感染的",
+    "id": "split-v1:受感染的|infected",
+    "en": "infected",
+    "answers": [
+      "infected"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "传染性的",
+    "id": "split-v1:传染性的|infectious",
+    "en": "infectious",
+    "answers": [
+      "infectious"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "流行病",
+    "id": "split-v1:流行病|epidemic",
+    "en": "Epidemic",
+    "answers": [
+      "Epidemic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "全球大流行病",
+    "id": "split-v1:全球大流行病|pandemic",
+    "en": "pandemic",
+    "answers": [
+      "pandemic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "接种疫苗（名词）",
+    "id": "split-v1:接种疫苗（名词）|vaccination",
+    "en": "Vaccination",
+    "answers": [
+      "Vaccination"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "接种疫苗（动词）",
+    "id": "split-v1:接种疫苗（动词）|vaccinate",
+    "en": "vaccinate",
+    "answers": [
+      "vaccinate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "症状",
+    "id": "split-v1:症状|symptom",
+    "en": "Symptom",
+    "answers": [
+      "Symptom"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "诊断（动词）",
+    "id": "split-v1:诊断（动词）|diagnose",
+    "en": "Diagnose",
+    "answers": [
+      "Diagnose"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "诊断（名词）",
+    "id": "split-v1:诊断（名词）|diagnosis",
+    "en": "diagnosis",
+    "answers": [
+      "diagnosis"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "治疗（名词）",
+    "id": "split-v1:治疗（名词）|treatment",
+    "en": "Treatment",
+    "answers": [
+      "Treatment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "治疗（动词）",
+    "id": "split-v1:治疗（动词）|treat",
+    "en": "treat",
+    "answers": [
+      "treat"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "疗法",
+    "id": "split-v1:疗法|therapy",
+    "en": "therapy",
+    "answers": [
+      "therapy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "预防",
+    "id": "split-v1:预防|prevention",
+    "en": "prevention",
+    "answers": [
+      "prevention"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 7
+  },
+  {
+    "zh": "乡村的 / 农村的",
+    "id": "split-v1:乡村|rural",
+    "en": "rural",
+    "answers": [
+      "rural"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "偏远农村地区",
+    "id": "split-v1:偏远农村地区|remote rural areas",
+    "en": "remote rural areas",
+    "answers": [
+      "remote rural areas"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "城市的",
+    "id": "split-v1:城市的|urban",
+    "en": "urban",
+    "answers": [
+      "urban"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "智力的",
+    "id": "split-v1:智力的|intellectual",
+    "en": "intellectual",
+    "answers": [
+      "intellectual"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 0
+  },
+  {
+    "zh": "无障碍设施与服务",
+    "id": "split-v1:无障碍设施与服务|accessible facilities and services",
+    "en": "accessible facilities and services",
+    "answers": [
+      "accessible facilities and services"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "无障碍通行",
+    "id": "split-v1:无障碍通行|barrier-free access",
+    "en": "barrier-free access",
+    "answers": [
+      "barrier-free access"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "残障人士",
+    "id": "split-v1:残障人士|disabled people",
+    "en": "disabled people",
+    "answers": [
+      "disabled people"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "缩小差距",
+    "id": "split-v1:缩小差距|narrow the gap",
+    "en": "narrow the gap / bridge the gap",
+    "answers": [
+      "narrow the gap",
+      "bridge the gap"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "人口",
+    "id": "split-v1:人口|population",
+    "en": "population",
+    "answers": [
+      "population"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "人口结构",
+    "id": "split-v1:人口结构|demographic structure",
+    "en": "demographic structure",
+    "answers": [
+      "demographic structure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 1
+  },
+  {
+    "zh": "人机协作",
+    "id": "split-v1:人机协作|human-machine collaboration",
+    "en": "human-machine collaboration",
+    "answers": [
+      "human-machine collaboration"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "合作",
+    "id": "split-v1:合作|cooperation",
+    "en": "cooperation",
+    "answers": [
+      "cooperation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "人工智能伦理",
+    "id": "split-v1:人工智能伦理|ai ethics",
+    "en": "AI ethics",
+    "answers": [
+      "AI ethics"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "伦理担忧",
+    "id": "split-v1:伦理担忧|ethical concern",
+    "en": "ethical concern",
+    "answers": [
+      "ethical concern"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 2
+  },
+  {
+    "zh": "大一",
+    "id": "split-v1:大一|freshman",
+    "en": "freshman",
+    "answers": [
+      "freshman"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "大二",
+    "id": "split-v1:大二|sophomore",
+    "en": "sophomore",
+    "answers": [
+      "sophomore"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "大三",
+    "id": "split-v1:大三|junior",
+    "en": "junior",
+    "answers": [
+      "junior"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "大四学生",
+    "id": "split-v1:大四学生|senior",
+    "en": "senior",
+    "answers": [
+      "senior"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "毕业生",
+    "id": "split-v1:毕业生|graduate",
+    "en": "graduate",
+    "answers": [
+      "graduate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "本科生",
+    "id": "split-v1:本科生|undergraduate",
+    "en": "undergraduate",
+    "answers": [
+      "undergraduate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学士学位",
+    "id": "split-v1:学士学位|bachelor (b.a.)",
+    "en": "bachelor (B.A.)",
+    "answers": [
+      "bachelor (B.A.)",
+      "bachelor",
+      "B.A.",
+      "BA"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "副学士",
+    "id": "split-v1:副学士|associate bachelor",
+    "en": "associate bachelor",
+    "answers": [
+      "associate bachelor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "文凭证书",
+    "id": "split-v1:文凭证书|diploma",
+    "en": "diploma",
+    "answers": [
+      "diploma"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "研究生",
+    "id": "split-v1:研究生|postgraduate",
+    "en": "postgraduate",
+    "answers": [
+      "postgraduate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "硕士",
+    "id": "split-v1:硕士|master",
+    "en": "master",
+    "answers": [
+      "master"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "博士",
+    "id": "split-v1:博士|doctorate",
+    "en": "doctorate / PhD",
+    "answers": [
+      "doctorate",
+      "PhD"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学院",
+    "id": "split-v1:学院|college",
+    "en": "college",
+    "answers": [
+      "college"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "大学",
+    "id": "split-v1:大学|university",
+    "en": "university",
+    "answers": [
+      "university"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "社区大学",
+    "id": "split-v1:社区大学|community college",
+    "en": "community college",
+    "answers": [
+      "community college"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学校",
+    "id": "split-v1:学校|school",
+    "en": "school",
+    "answers": [
+      "school"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "校园",
+    "id": "split-v1:校园|campus",
+    "en": "campus",
+    "answers": [
+      "campus"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "诊所",
+    "id": "split-v1:诊所|clinic",
+    "en": "clinic",
+    "answers": [
+      "clinic"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "图书馆",
+    "id": "split-v1:图书馆|library",
+    "en": "library",
+    "answers": [
+      "library"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "全体教员",
+    "id": "split-v1:全体教员|faculty",
+    "en": "faculty",
+    "answers": [
+      "faculty"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "设施设备",
+    "id": "split-v1:设施设备|facility",
+    "en": "facility",
+    "answers": [
+      "facility"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "教师",
+    "id": "split-v1:教师|teacher",
+    "en": "teacher",
+    "answers": [
+      "teacher"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "导师",
+    "id": "split-v1:导师|instructor",
+    "en": "instructor",
+    "answers": [
+      "instructor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "讲师",
+    "id": "split-v1:讲师|lecturer",
+    "en": "lecturer",
+    "answers": [
+      "lecturer"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "辅导导师",
+    "id": "split-v1:辅导导师|tutor",
+    "en": "tutor",
+    "answers": [
+      "tutor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "教授",
+    "id": "split-v1:教授|professor",
+    "en": "professor",
+    "answers": [
+      "professor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "副教授",
+    "id": "split-v1:副教授|associate professor",
+    "en": "associate professor",
+    "answers": [
+      "associate professor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "助理教授",
+    "id": "split-v1:助理教授|assistant professor",
+    "en": "assistant professor",
+    "answers": [
+      "assistant professor"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "食堂",
+    "id": "split-v1:食堂|dining hall",
+    "en": "dining hall / canteen / cafeteria",
+    "answers": [
+      "dining hall",
+      "canteen",
+      "cafeteria"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "宿舍",
+    "id": "split-v1:宿舍|dormitory (dorm)",
+    "en": "dormitory (dorm)",
+    "answers": [
+      "dormitory (dorm)",
+      "dormitory",
+      "dorm"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "食宿",
+    "id": "split-v1:食宿|accommodation",
+    "en": "accommodation",
+    "answers": [
+      "accommodation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "班级、课程",
+    "id": "split-v1:班级、课程|class",
+    "en": "class",
+    "answers": [
+      "class"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "讲座",
+    "id": "split-v1:讲座|lecture",
+    "en": "lecture",
+    "answers": [
+      "lecture"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "课程",
+    "id": "split-v1:课程|lesson",
+    "en": "lesson",
+    "answers": [
+      "lesson"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "课程体系",
+    "id": "split-v1:课程体系|curriculum",
+    "en": "curriculum",
+    "answers": [
+      "curriculum"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "教学大纲",
+    "id": "split-v1:教学大纲|syllabus",
+    "en": "syllabus",
+    "answers": [
+      "syllabus"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "课外的",
+    "id": "split-v1:课外的|extracurricular",
+    "en": "extracurricular",
+    "answers": [
+      "extracurricular"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "作业",
+    "id": "split-v1:作业|homework",
+    "en": "homework",
+    "answers": [
+      "homework"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "任务作业",
+    "id": "split-v1:任务作业|assignment",
+    "en": "assignment",
+    "answers": [
+      "assignment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "分配",
+    "id": "split-v1:分配|assign",
+    "en": "assign",
+    "answers": [
+      "assign"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "截止日期",
+    "id": "split-v1:截止日期|deadline",
+    "en": "deadline",
+    "answers": [
+      "deadline"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "讲义、手册",
+    "id": "split-v1:讲义、手册|handout",
+    "en": "handout",
+    "answers": [
+      "handout"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "证书",
+    "id": "split-v1:证书|certificate",
+    "en": "certificate",
+    "answers": [
+      "certificate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "社团",
+    "id": "split-v1:社团|club",
+    "en": "club",
+    "answers": [
+      "club"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学生会",
+    "id": "split-v1:学生会|student union",
+    "en": "student union",
+    "answers": [
+      "student union"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "实习",
+    "id": "split-v1:实习|internship",
+    "en": "internship",
+    "answers": [
+      "internship"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "实地考察",
+    "id": "split-v1:实地考察|fieldwork",
+    "en": "fieldwork",
+    "answers": [
+      "fieldwork"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "野外实习",
+    "id": "split-v1:野外实习|field trip",
+    "en": "field trip",
+    "answers": [
+      "field trip"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "求职",
+    "id": "split-v1:求职|job hunting",
+    "en": "job hunting",
+    "answers": [
+      "job hunting"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "网课",
+    "id": "split-v1:网课|online courses",
+    "en": "online courses",
+    "answers": [
+      "online courses"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "慕课",
+    "id": "split-v1:慕课|moocs",
+    "en": "MOOCs",
+    "answers": [
+      "MOOCs"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "在线教育",
+    "id": "split-v1:在线教育|online education",
+    "en": "online education",
+    "answers": [
+      "online education"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "远程学习",
+    "id": "split-v1:远程学习|distance learning",
+    "en": "distance learning / internet-based learning",
+    "answers": [
+      "distance learning",
+      "internet-based learning"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "填鸭式学习",
+    "id": "split-v1:填鸭式学习|cram",
+    "en": "cram",
+    "answers": [
+      "cram"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "补习学校",
+    "id": "split-v1:补习学校|cram school",
+    "en": "cram school",
+    "answers": [
+      "cram school"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "毕业论文",
+    "id": "split-v1:毕业论文|thesis",
+    "en": "thesis",
+    "answers": [
+      "thesis"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学术诚信",
+    "id": "split-v1:学术诚信|academic integrity",
+    "en": "academic integrity",
+    "answers": [
+      "academic integrity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "抄袭（v.）",
+    "id": "split-v1:抄袭（v.）|plagiarize",
+    "en": "plagiarize",
+    "answers": [
+      "plagiarize"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "抄袭（n.）",
+    "id": "split-v1:抄袭（n.）|plagiarism",
+    "en": "plagiarism",
+    "answers": [
+      "plagiarism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "抄袭者",
+    "id": "split-v1:抄袭者|plagiarist",
+    "en": "plagiarist",
+    "answers": [
+      "plagiarist"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "AI生成的",
+    "id": "split-v1:AI生成的|ai-generated",
+    "en": "AI-generated",
+    "answers": [
+      "AI-generated"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "奖学金",
+    "id": "split-v1:奖学金|scholarship",
+    "en": "scholarship",
+    "answers": [
+      "scholarship"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "学费",
+    "id": "split-v1:学费|tuition",
+    "en": "tuition",
+    "answers": [
+      "tuition"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "费用",
+    "id": "split-v1:费用|fee",
+    "en": "fee",
+    "answers": [
+      "fee"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "数字素养",
+    "id": "split-v1:数字素养|digital literacy",
+    "en": "digital literacy",
+    "answers": [
+      "digital literacy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 8
+  },
+  {
+    "zh": "舒适区",
+    "id": "split-v1:舒适区|comfort zone",
+    "en": "comfort zone",
+    "answers": [
+      "comfort zone"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "心理状态",
+    "id": "split-v1:心理状态|mental state",
+    "en": "mental state",
+    "answers": [
+      "mental state"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "心理健康",
+    "id": "split-v1:心理健康|mental health",
+    "en": "mental health / psychological health",
+    "answers": [
+      "mental health",
+      "psychological health"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "身心健康",
+    "id": "split-v1:身心健康|physical and mental health",
+    "en": "physical and mental health",
+    "answers": [
+      "physical and mental health"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "焦虑",
+    "id": "split-v1:焦虑|anxiety",
+    "en": "anxiety",
+    "answers": [
+      "anxiety"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "焦虑的",
+    "id": "split-v1:焦虑的|anxious",
+    "en": "anxious",
+    "answers": [
+      "anxious"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "抑郁的",
+    "id": "split-v1:抑郁的|depressed",
+    "en": "depressed",
+    "answers": [
+      "depressed"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "抑郁",
+    "id": "split-v1:抑郁|depression",
+    "en": "depression",
+    "answers": [
+      "depression"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "倦怠",
+    "id": "split-v1:倦怠|burnout",
+    "en": "burnout",
+    "answers": [
+      "burnout"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "同辈压力",
+    "id": "split-v1:同辈压力|peer pressure",
+    "en": "peer pressure",
+    "answers": [
+      "peer pressure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "自尊",
+    "id": "split-v1:自尊|self-esteem",
+    "en": "self-esteem",
+    "answers": [
+      "self-esteem"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "自信",
+    "id": "split-v1:自信|self-confidence",
+    "en": "self-confidence",
+    "answers": [
+      "self-confidence"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "自律",
+    "id": "split-v1:自律|self-discipline",
+    "en": "self-discipline",
+    "answers": [
+      "self-discipline"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "延迟满足",
+    "id": "split-v1:延迟满足|delayed gratification (satisfaction)",
+    "en": "delayed gratification (satisfaction)",
+    "answers": [
+      "delayed gratification (satisfaction)",
+      "delayed gratification",
+      "delayed satisfaction"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "即时满足",
+    "id": "split-v1:即时满足|instant gratification",
+    "en": "instant gratification",
+    "answers": [
+      "instant gratification"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "专注力",
+    "id": "split-v1:专注力|concentration",
+    "en": "concentration",
+    "answers": [
+      "concentration"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "专注于",
+    "id": "split-v1:专注于|focus on",
+    "en": "focus on / concentrate on",
+    "answers": [
+      "focus on",
+      "concentrate on"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "分心",
+    "id": "split-v1:分心|distraction",
+    "en": "distraction",
+    "answers": [
+      "distraction"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "拖延（n.）",
+    "id": "split-v1:拖延（n.）|procrastination",
+    "en": "procrastination",
+    "answers": [
+      "procrastination"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "拖延（v.）",
+    "id": "split-v1:拖延（v.）|procrastinate",
+    "en": "procrastinate",
+    "answers": [
+      "procrastinate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "心理韧性（逆商）",
+    "id": "split-v1:心理韧性（逆商）|resilience",
+    "en": "resilience",
+    "answers": [
+      "resilience"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "有韧性的",
+    "id": "split-v1:有韧性的|resilient",
+    "en": "resilient",
+    "answers": [
+      "resilient"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "适应能力",
+    "id": "split-v1:适应能力|adaptability",
+    "en": "adaptability",
+    "answers": [
+      "adaptability"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "内在动力",
+    "id": "split-v1:内在动力|intrinsic motivation",
+    "en": "intrinsic motivation",
+    "answers": [
+      "intrinsic motivation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "成就感",
+    "id": "split-v1:成就感|sense of achievement",
+    "en": "sense of achievement / fulfillment",
+    "answers": [
+      "sense of achievement",
+      "fulfillment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "挫折",
+    "id": "split-v1:挫折|setback",
+    "en": "setback",
+    "answers": [
+      "setback"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "应对机制",
+    "id": "split-v1:应对机制|coping mechanism",
+    "en": "coping mechanism",
+    "answers": [
+      "coping mechanism"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "情绪管理",
+    "id": "split-v1:情绪管理|emotional regulation",
+    "en": "emotional regulation",
+    "answers": [
+      "emotional regulation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 9
+  },
+  {
+    "zh": "社交媒体",
+    "id": "split-v1:社交媒体|social media",
+    "en": "social media",
+    "answers": [
+      "social media"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "短视频",
+    "id": "split-v1:短视频|short video",
+    "en": "short video / short-form video",
+    "answers": [
+      "short video",
+      "short-form video"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "短剧",
+    "id": "split-v1:短剧|short drama",
+    "en": "short drama",
+    "answers": [
+      "short drama"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "数字素养",
+    "id": "split-v1:数字素养|digital literacy",
+    "en": "digital literacy",
+    "answers": [
+      "digital literacy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "信息过载",
+    "id": "split-v1:信息过载|information overload",
+    "en": "information overload",
+    "answers": [
+      "information overload"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "不实信息",
+    "id": "split-v1:不实信息|misinformation",
+    "en": "misinformation",
+    "answers": [
+      "misinformation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "蓄意虚假信息",
+    "id": "split-v1:蓄意虚假信息|disinformation",
+    "en": "disinformation",
+    "answers": [
+      "disinformation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "信息茧房",
+    "id": "split-v1:信息茧房|filter bubble",
+    "en": "filter bubble",
+    "answers": [
+      "filter bubble"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "网络欺凌（动词） / 网络欺凌者",
+    "id": "split-v1:网络暴力|cyberbully",
+    "en": "cyberbully",
+    "answers": [
+      "cyberbully"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "网瘾",
+    "id": "split-v1:网瘾|internet addiction",
+    "en": "internet addiction",
+    "answers": [
+      "internet addiction"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "屏幕使用时间",
+    "id": "split-v1:屏幕使用时间|screen time",
+    "en": "screen time",
+    "answers": [
+      "screen time"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "数字鸿沟",
+    "id": "split-v1:数字鸿沟|digital divide",
+    "en": "digital divide",
+    "answers": [
+      "digital divide"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "移动支付",
+    "id": "split-v1:移动支付|mobile payment",
+    "en": "mobile payment",
+    "answers": [
+      "mobile payment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "电子支付",
+    "id": "split-v1:电子支付|electronic payment",
+    "en": "electronic payment",
+    "answers": [
+      "electronic payment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "共享单车",
+    "id": "split-v1:共享单车|shared bikes",
+    "en": "shared bikes / bike-sharing",
+    "answers": [
+      "shared bikes",
+      "bike-sharing"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "快递",
+    "id": "split-v1:快递|express delivery",
+    "en": "express delivery",
+    "answers": [
+      "express delivery"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "快递柜",
+    "id": "split-v1:快递柜|parcel locker",
+    "en": "parcel locker",
+    "answers": [
+      "parcel locker"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "外卖",
+    "id": "split-v1:外卖|food delivery",
+    "en": "food delivery / takeout food / takeaway",
+    "answers": [
+      "food delivery",
+      "takeout food",
+      "takeaway"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "点外卖",
+    "id": "split-v1:点外卖|order takeout",
+    "en": "order takeout",
+    "answers": [
+      "order takeout"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "物流",
+    "id": "split-v1:物流|logistics",
+    "en": "logistics",
+    "answers": [
+      "logistics"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "配送骑手",
+    "id": "split-v1:配送骑手|delivery rider",
+    "en": "delivery rider",
+    "answers": [
+      "delivery rider"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "即时零售",
+    "id": "split-v1:即时零售|instant retail",
+    "en": "instant retail",
+    "answers": [
+      "instant retail"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "直播带货",
+    "id": "split-v1:直播带货|livestreaming e-commerce",
+    "en": "livestreaming e-commerce",
+    "answers": [
+      "livestreaming e-commerce"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "团购",
+    "id": "split-v1:团购|group buying",
+    "en": "group buying",
+    "answers": [
+      "group buying"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "社区团购",
+    "id": "split-v1:社区团购|community group buying",
+    "en": "community group buying",
+    "answers": [
+      "community group buying"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "线上线下融合",
+    "id": "split-v1:线上线下融合|online to offline (o2o)",
+    "en": "online to offline (O2O)",
+    "answers": [
+      "online to offline (O2O)",
+      "online to offline",
+      "O2O"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 10
+  },
+  {
+    "zh": "研究对象",
+    "id": "split-v1:研究对象|subject",
+    "en": "subject",
+    "answers": [
+      "subject"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "实验",
+    "id": "split-v1:实验|experiment",
+    "en": "experiment",
+    "answers": [
+      "experiment"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "项目",
+    "id": "split-v1:项目|project",
+    "en": "project",
+    "answers": [
+      "project"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "方案",
+    "id": "split-v1:方案|program",
+    "en": "program",
+    "answers": [
+      "program"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "民意调查",
+    "id": "split-v1:民意调查|poll",
+    "en": "poll",
+    "answers": [
+      "poll"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "调查",
+    "id": "split-v1:调查|survey",
+    "en": "survey",
+    "answers": [
+      "survey"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "问卷",
+    "id": "split-v1:问卷|questionnaire",
+    "en": "questionnaire",
+    "answers": [
+      "questionnaire"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "投票",
+    "id": "split-v1:投票|vote",
+    "en": "vote",
+    "answers": [
+      "vote"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "研究",
+    "id": "split-v1:研究|study",
+    "en": "study / research",
+    "answers": [
+      "study",
+      "research"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "目的",
+    "id": "split-v1:目的|aim",
+    "en": "aim / objective / purpose",
+    "answers": [
+      "aim",
+      "objective",
+      "purpose"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "目标",
+    "id": "split-v1:目标|goal",
+    "en": "goal / target",
+    "answers": [
+      "goal",
+      "target"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "实践",
+    "id": "split-v1:实践|practice",
+    "en": "practice",
+    "answers": [
+      "practice"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "手段",
+    "id": "split-v1:手段|means",
+    "en": "means",
+    "answers": [
+      "means"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "举措 / 倡议",
+    "id": "split-v1:举措|initiative",
+    "en": "initiative",
+    "answers": [
+      "initiative"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "方法",
+    "id": "split-v1:方法|method",
+    "en": "method / way",
+    "answers": [
+      "method",
+      "way"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "结果、后果",
+    "id": "split-v1:结果、后果|consequence",
+    "en": "consequence",
+    "answers": [
+      "consequence"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "发现",
+    "id": "split-v1:发现|find (found)",
+    "en": "find (found)",
+    "answers": [
+      "find (found)",
+      "find",
+      "found"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "表明",
+    "id": "split-v1:表明|suggest",
+    "en": "suggest",
+    "answers": [
+      "suggest"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "指出",
+    "id": "split-v1:指出|indicate",
+    "en": "indicate",
+    "answers": [
+      "indicate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "证明",
+    "id": "split-v1:证明|demonstrate",
+    "en": "demonstrate",
+    "answers": [
+      "demonstrate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "说明",
+    "id": "split-v1:说明|illustrate",
+    "en": "illustrate",
+    "answers": [
+      "illustrate"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "揭示",
+    "id": "split-v1:揭示|reveal",
+    "en": "reveal",
+    "answers": [
+      "reveal"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "展示",
+    "id": "split-v1:展示|display",
+    "en": "display / show",
+    "answers": [
+      "display",
+      "show"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "结果是",
+    "id": "split-v1:结果是|turn out",
+    "en": "turn out",
+    "answers": [
+      "turn out"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "受访者（回应者）",
+    "id": "split-v1:受访者（回应者）|respondent",
+    "en": "respondent",
+    "answers": [
+      "respondent"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "参与者",
+    "id": "split-v1:参与者|participant",
+    "en": "participant",
+    "answers": [
+      "participant"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "作者",
+    "id": "split-v1:作者|author",
+    "en": "author",
+    "answers": [
+      "author"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "研究人员",
+    "id": "split-v1:研究人员|researcher",
+    "en": "researcher",
+    "answers": [
+      "researcher"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "同事",
+    "id": "split-v1:同事|colleague",
+    "en": "colleague",
+    "answers": [
+      "colleague"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "团队",
+    "id": "split-v1:团队|team",
+    "en": "team",
+    "answers": [
+      "team"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "假设",
+    "id": "split-v1:假设|hypothesis",
+    "en": "hypothesis",
+    "answers": [
+      "hypothesis"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "变量",
+    "id": "split-v1:变量|variable",
+    "en": "variable",
+    "answers": [
+      "variable"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "相关性",
+    "id": "split-v1:相关性|correlation",
+    "en": "correlation",
+    "answers": [
+      "correlation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "因果关系",
+    "id": "split-v1:因果关系|causation",
+    "en": "causation",
+    "answers": [
+      "causation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  },
+  {
+    "zh": "投稿、提交（n.）",
+    "id": "split-v1:投稿、提交（n.）|submission",
+    "en": "submission",
+    "answers": [
+      "submission"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "提交（v.）",
+    "id": "split-v1:提交（v.）|submit",
+    "en": "submit",
+    "answers": [
+      "submit"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "提案（建议信）",
+    "id": "split-v1:提案（建议信）|proposal",
+    "en": "proposal",
+    "answers": [
+      "proposal"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "申请",
+    "id": "split-v1:申请|application",
+    "en": "application",
+    "answers": [
+      "application"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "申请（v.）",
+    "id": "split-v1:申请（v.）|apply",
+    "en": "apply",
+    "answers": [
+      "apply"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "应用程序",
+    "id": "split-v1:应用程序|app",
+    "en": "app",
+    "answers": [
+      "app"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "建议",
+    "id": "split-v1:建议|recommendation",
+    "en": "recommendation",
+    "answers": [
+      "recommendation"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "通知",
+    "id": "split-v1:通知|notice",
+    "en": "notice",
+    "answers": [
+      "notice"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "公告",
+    "id": "split-v1:公告|announcement",
+    "en": "announcement",
+    "answers": [
+      "announcement"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "新闻报告",
+    "id": "split-v1:新闻报告|news report",
+    "en": "news report",
+    "answers": [
+      "news report"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "报告",
+    "id": "split-v1:报告|report",
+    "en": "report",
+    "answers": [
+      "report"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "简历",
+    "id": "split-v1:简历|resume",
+    "en": "resume / CV",
+    "answers": [
+      "resume",
+      "CV",
+      "résumé"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "简介",
+    "id": "split-v1:简介|introduction",
+    "en": "introduction",
+    "answers": [
+      "introduction"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "总结",
+    "id": "split-v1:总结|summary",
+    "en": "summary",
+    "answers": [
+      "summary"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "调查",
+    "id": "split-v1:调查|survey",
+    "en": "survey",
+    "answers": [
+      "survey"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "广告",
+    "id": "split-v1:广告|advertisement",
+    "en": "advertisement",
+    "answers": [
+      "advertisement"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "短文（议论文）",
+    "id": "split-v1:短文（议论文）|essay",
+    "en": "essay",
+    "answers": [
+      "essay"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "观点",
+    "id": "split-v1:观点|perspective",
+    "en": "perspective",
+    "answers": [
+      "perspective"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "现象",
+    "id": "split-v1:现象|phenomenon",
+    "en": "phenomenon",
+    "answers": [
+      "phenomenon"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "争议",
+    "id": "split-v1:争议|controversy",
+    "en": "controversy",
+    "answers": [
+      "controversy"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "重要性",
+    "id": "split-v1:重要性|significance",
+    "en": "significance",
+    "answers": [
+      "significance"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "必要性",
+    "id": "split-v1:必要性|necessity",
+    "en": "necessity",
+    "answers": [
+      "necessity"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "可行性",
+    "id": "split-v1:可行性|feasibility",
+    "en": "feasibility",
+    "answers": [
+      "feasibility"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "措施",
+    "id": "split-v1:措施|measure",
+    "en": "measure",
+    "answers": [
+      "measure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "解决方法",
+    "id": "split-v1:解决方法|solution",
+    "en": "solution",
+    "answers": [
+      "solution"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 12
+  },
+  {
+    "zh": "意图",
+    "id": "split-v1:意图|intention",
+    "en": "intention",
+    "answers": [
+      "intention"
+    ],
+    "tip": "intention 表示意图。",
+    "category": 11
+  },
+  {
+    "zh": "为了做……（表示目的）",
+    "id": "split-v1:为了做……（表示目的）|to do",
+    "en": "to do",
+    "answers": [
+      "to do"
+    ],
+    "tip": "不定式可用于表示目的。",
+    "category": 11
+  },
+  {
+    "zh": "措施",
+    "id": "split-v1:措施|measure",
+    "en": "measure",
+    "answers": [
+      "measure"
+    ],
+    "tip": "同一题中的英文为对应的译法或缩写。",
+    "category": 11
+  }
+]

@@ -4,7 +4,7 @@
  function normalize(s){return s.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[–—‐‑-]/g,' ').replace(/[.,!?;:()]/g,' ').replace(/\s+/g,' ').trim().replace(/^the\s+/,'');}
  function answers(w){if(w.answers)return w.answers.map(normalize);let a=w.en;let par=a.match(/\s*\(([^)]+)\)\s*$/); let base=par?a.slice(0,par.index):a; return [...new Set([base,...base.split('/'),...(par?[par[1],a]:[]),...(aliases[w.zh]||[])].map(normalize))];}
  function correct(w,s){return !!normalize(s)&&answers(w).includes(normalize(s));}
- function unique(words){return words.filter((w,i)=>words.findIndex(x=>x.zh===w.zh)===i)}
+ function unique(words){return words.filter((w,i)=>words.findIndex(x=>(x.id||x.zh)===(w.id||w.zh))===i)}
  function schedule(old,ok,now){const level=ok?Math.min((old?.level??-1)+1,intervals.length-1):0;return {level,due:now+(ok?intervals[level]:600000),seen:true};}
  const api={normalize,answers,correct,unique,schedule}; if(typeof module!=='undefined')module.exports=api;else root.WordCore=api;
 })(typeof window==='undefined'?globalThis:window);
