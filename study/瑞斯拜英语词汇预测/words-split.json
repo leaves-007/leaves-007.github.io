@@ -949,7 +949,7 @@
     "answers": [
       "frugal"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "frugal 是形容词，表示“节俭的”；名词“节俭”用 frugality。",
     "category": 3
   },
   {
@@ -959,7 +959,7 @@
     "answers": [
       "frugality"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "frugality 是名词，表示“节俭”；形容词“节俭的”用 frugal。",
     "category": 3
   },
   {
@@ -969,7 +969,7 @@
     "answers": [
       "diligent"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "diligent 是形容词，表示“勤奋的”；名词“勤奋”用 diligence。",
     "category": 3
   },
   {
@@ -979,7 +979,7 @@
     "answers": [
       "diligence"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "diligence 是名词，表示“勤奋”；形容词“勤奋的”用 diligent。",
     "category": 3
   },
   {
@@ -1535,7 +1535,7 @@
     "answers": [
       "Racial"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "racial 是形容词，表示“种族的”；名词“种族”用 race。",
     "category": 4
   },
   {
@@ -1545,7 +1545,7 @@
     "answers": [
       "race"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "race 作名词表示“种族”；形容词“种族的”用 racial。",
     "category": 4
   },
   {
@@ -2348,7 +2348,7 @@
     "answers": [
       "Health"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "health 是名词，表示“健康”；形容词“健康的”用 healthy。",
     "category": 7
   },
   {
@@ -2368,7 +2368,7 @@
     "answers": [
       "healthy"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "healthy 是形容词，表示“健康的”；名词“健康”用 health。",
     "category": 7
   },
   {
@@ -2531,7 +2531,7 @@
     "answers": [
       "Obesity"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "obesity 是名词，表示“肥胖”；形容词“肥胖的”用 obese。",
     "category": 7
   },
   {
@@ -2541,7 +2541,7 @@
     "answers": [
       "obese"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "obese 是形容词，表示“肥胖的”；名词“肥胖”用 obesity。",
     "category": 7
   },
   {
@@ -3733,7 +3733,7 @@
     "answers": [
       "anxiety"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "anxiety 是名词，表示“焦虑”；形容词“焦虑的”用 anxious。",
     "category": 9
   },
   {
@@ -3743,7 +3743,7 @@
     "answers": [
       "anxious"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "anxious 是形容词，表示“焦虑的”；名词“焦虑”用 anxiety。",
     "category": 9
   },
   {
@@ -3753,7 +3753,7 @@
     "answers": [
       "depressed"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "depressed 是形容词，表示“抑郁的”；名词“抑郁”用 depression。",
     "category": 9
   },
   {
@@ -3763,7 +3763,7 @@
     "answers": [
       "depression"
     ],
-    "tip": "同一题中的英文为对应的译法或缩写。",
+    "tip": "depression 是名词，表示“抑郁”；形容词“抑郁的”用 depressed。",
     "category": 9
   },
   {
