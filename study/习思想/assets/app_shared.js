@@ -56,6 +56,18 @@
         return createDefaultState();
       }
       const parsed = JSON.parse(raw);
+      for (const [from, to] of Object.entries(bank.aliases || {})) {
+        for (const store of [parsed, parsed.wrongbookPractice, parsed.mockExamPractice]) {
+          if (!store) continue;
+          for (const field of ["questionStates", "favorites", "wrongBook"]) {
+            const records = store[field];
+            if (records?.[from] && !records[to]) records[to] = records[from];
+          }
+          for (const session of [store.lastSession, store.pendingSession, ...Object.values(store.sessionStore || {})]) {
+            if (Array.isArray(session?.questionIds)) session.questionIds = session.questionIds.map(id => id === from ? to : id);
+          }
+        }
+      }
       return hydrateLegacySessionStore(Object.assign(createDefaultState(), parsed));
     } catch (error) {
       console.warn("Failed to load local state", error);
@@ -519,6 +531,9 @@
     ].forEach(function (item) {
       meta.appendChild(createElement("span", item.className, item.text));
     });
+    if (question.unordered && question.fillBlanks.length > 1) {
+      meta.appendChild(createElement("span", "chip", "各空顺序可互换"));
+    }
     return meta;
   }
 

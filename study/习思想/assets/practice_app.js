@@ -160,6 +160,13 @@
       });
     });
     group.appendChild(button);
+    if (!pageConfig.chapterKey) {
+      const word = shared.createElement("button", "secondary-button", "只练复习题库 · 1000 题");
+      word.addEventListener("click", function () {
+        startSession({ mode: "sequential", wordOnly: true, label: "习思想复习一、二" });
+      });
+      group.appendChild(word);
+    }
     return group;
   }
 
@@ -432,6 +439,9 @@
   }
 
   function getSessionPool(config) {
+    if (config.wordOnly) {
+      return scopedQuestions.filter(q => q.wordRef).sort((a,b) => a.wordOrder - b.wordOrder);
+    }
     if (config.mode === "chapter" && config.chapterKey) {
       return bank.questions.filter(function (question) { return question.chapterKey === config.chapterKey; });
     }

@@ -82,6 +82,13 @@
     if (inputs.length !== expectedGroups.length) {
       return { isCorrect: false };
     }
+    if (question.unordered && inputs.length > 1) {
+      const matches = (groups, remaining) => !groups.length || remaining.some((value, index) =>
+        groups[0].acceptedAnswers.map(normalizeCompact).includes(normalizeCompact(value)) &&
+        matches(groups.slice(1), remaining.filter((_, i) => i !== index))
+      );
+      if (matches(expectedGroups, inputs)) return { isCorrect: true };
+    }
     for (let i = 0; i < expectedGroups.length; i += 1) {
       const actual = normalizeCompact(inputs[i]);
       const acceptedAnswers = (expectedGroups[i].acceptedAnswers || []).map(normalizeCompact);
