@@ -161,7 +161,7 @@
     });
     group.appendChild(button);
     if (!pageConfig.chapterKey) {
-      const word = shared.createElement("button", "secondary-button", "只练复习题库 · 1000 题");
+      const word = shared.createElement("button", "secondary-button", `只练复习题库 · ${bank.wordCount || 1440} 题`);
       word.addEventListener("click", function () {
         startSession({ mode: "sequential", wordOnly: true, label: "习思想复习一、二" });
       });
