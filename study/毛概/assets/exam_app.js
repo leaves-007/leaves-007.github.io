@@ -50,6 +50,7 @@
     renderNav();
     renderActions(hasResume);
     renderStatus(hasResume);
+    window.CustomExam.mount();
   }
 
   function renderNav() {
@@ -112,12 +113,17 @@
       return false;
     }
     state = shared.loadState();
-    shared.resetMockExamPracticeState(state);
+
     const payload = shared.buildMockExamPracticeSession(state, {});
     if (!payload || !payload.ok || !payload.session) {
       window.alert((payload && payload.message) || "当前题库无法按模拟考试规则生成完整试卷。");
       return false;
     }
+    const previous = shared.getMockExamPracticeStore(state).lastSession;
+    window.CustomExam.save(previous);
+    payload.session.label = "固定模拟考试 · " + payload.session.questionIds.length + " 题";
+    window.CustomExam.save(payload.session);
+    shared.resetMockExamPracticeState(state);
     shared.setMockExamPracticePendingSession(state, payload.session);
     return true;
   }

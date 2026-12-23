@@ -278,7 +278,7 @@
       return null;
     }
     const group = buildControlGroup("模拟考试", "固定组卷：单选50 / 多选15 / 填空10 / 判断15。");
-    const hint = shared.createElement("div", "muted", "按四种题型组卷，生成后直接进入试卷。");
+    const hint = shared.createElement("div", "muted", "可自选章节、题型和比例，查看历次成绩。");
     group.appendChild(hint);
     const button = shared.createElement("button", "primary-button", "生成模拟考试");
     button.addEventListener("click", function () {
@@ -1337,6 +1337,10 @@
   }
 
   function restartCurrentSession() {
+    if (isMockExamCurrentSession() && window.CustomExam) {
+      window.CustomExam.restart(currentSession);
+      return;
+    }
     if (!currentSession) {
       return;
     }
@@ -2162,6 +2166,13 @@ function buildAnswerInputs(question, host, restoredAnswer) {
   const basePracticeRenderQuestionPanel = renderQuestionPanel;
   renderQuestionPanel = function renderQuestionPanelWithOverview() {
     basePracticeRenderQuestionPanel();
+    if (isMockExamCurrentSession() && window.CustomExam) {
+      const progress = shared.createElement("div", "paper-progress", window.CustomExam.summary(currentSession));
+      const link = shared.createElement("a", "", "考试记录");
+      link.href = "exam.html";
+      progress.appendChild(link);
+      document.getElementById("question-panel").prepend(progress);
+    }
     renderOverviewPanel();
   };
 
