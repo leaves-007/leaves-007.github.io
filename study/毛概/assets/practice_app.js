@@ -827,6 +827,10 @@
       wrapper.appendChild(
         shared.createRevealableExplanationBlock({
           explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
           toggleLabel: "查看解析",
         })
       );
@@ -1777,7 +1781,16 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     wrapper.appendChild(shared.createElement("div", `result-banner ${resultClass}`, resultText));
     wrapper.appendChild(shared.createElement("div", "answer-detail", `标准答案：${shared.describeAnswer(question)}`));
     if (question.explanation) {
-      wrapper.appendChild(shared.createElement("div", "answer-detail", `答案解析：${question.explanation}`));
+      wrapper.appendChild(
+        shared.createRevealableExplanationBlock({
+          explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
+          toggleLabel: "查看解析",
+        })
+      );
     }
     wrapper.appendChild(shared.createElement("div", "answer-detail", `最近作答时间：${shared.formatDateTime(answerState.judgedAt || answerState.lastAnsweredAt)}`));
     if (question.type !== "简答题" && state.wrongBook[question.id]) {
@@ -1899,7 +1912,16 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     wrapper.appendChild(shared.createElement("div", `result-banner ${resultClass}`, resultText));
     wrapper.appendChild(shared.createRevealableAnswerBlock("标准答案", shared.describeAnswer(question)));
     if (question.explanation) {
-      wrapper.appendChild(shared.createElement("div", "answer-detail", `答案解析：${question.explanation}`));
+      wrapper.appendChild(
+        shared.createRevealableExplanationBlock({
+          explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
+          toggleLabel: "查看解析",
+        })
+      );
     }
     wrapper.appendChild(
       shared.createElement(

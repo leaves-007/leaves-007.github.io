@@ -519,6 +519,9 @@
     ].forEach(function (item) {
       meta.appendChild(createElement("span", item.className, item.text));
     });
+    if (question.reviewStatus === "存疑") {
+      meta.appendChild(createElement("span", "chip chip-answer-doubt", "⚠ 答案存疑"));
+    }
     return meta;
   }
 
@@ -545,61 +548,13 @@
     return card;
   }
 
-  function setRevealableAnswerState(shell, toggle, revealed) {
-    shell.classList.toggle("is-revealed", revealed);
-    toggle.setAttribute("aria-pressed", revealed ? "true" : "false");
-    toggle.textContent = revealed ? "收起答案" : "点击查看";
-  }
-
   function createRevealableAnswerBlock(label, answerText) {
-    const shell = createElement("div", "answer-detail answer-reveal-shell");
-    shell.tabIndex = 0;
-
+    const shell = createElement("div", "answer-detail answer-reveal-shell is-revealed");
     const content = createElement("div", "answer-reveal-content");
     content.appendChild(createElement("span", "answer-reveal-label", `${label}：`));
     content.appendChild(createElement("span", "answer-reveal-body", answerText || "暂无"));
     shell.appendChild(content);
-
-    const toggle = createElement("button", "answer-reveal-toggle", "点击查看");
-    toggle.type = "button";
-
-    const toggleReveal = function (event) {
-      if (event) {
-        event.preventDefault();
-        event.stopPropagation();
-      }
-      setRevealableAnswerState(shell, toggle, !shell.classList.contains("is-revealed"));
-    };
-
-    toggle.addEventListener("click", toggleReveal);
-    shell.addEventListener("click", function (event) {
-      if (event.target === toggle) {
-        return;
-      }
-      if (!window.matchMedia("(hover: none), (pointer: coarse)").matches) {
-        return;
-      }
-      toggleReveal(event);
-    });
-    shell.addEventListener("keydown", function (event) {
-      if (event.key !== "Enter" && event.key !== " ") {
-        return;
-      }
-      if (!window.matchMedia("(hover: none), (pointer: coarse)").matches) {
-        return;
-      }
-      toggleReveal(event);
-    });
-
-    setRevealableAnswerState(shell, toggle, false);
-    shell.appendChild(toggle);
     return shell;
-  }
-
-  function setRevealableExplanationState(shell, toggle, revealed) {
-    shell.classList.toggle("is-revealed", revealed);
-    toggle.setAttribute("aria-pressed", revealed ? "true" : "false");
-    toggle.textContent = revealed ? "收起解析" : "查看解析";
   }
 
   function createRevealableExplanationBlock(payload) {
@@ -608,25 +563,53 @@
       return null;
     }
 
-    const shell = createElement("div", "answer-detail explanation-reveal-shell");
+    const shell = createElement("div", "answer-detail explanation-reveal-shell is-revealed");
     const title = createElement("div", "explanation-reveal-title", "答案解析");
     const sections = createElement("div", "explanation-reveal-sections");
     const explanationSection = createElement("div", "explanation-reveal-section");
     explanationSection.appendChild(createElement("div", "explanation-reveal-body", explanationText));
     sections.appendChild(explanationSection);
 
-    const toggle = createElement("button", "explanation-reveal-toggle", "查看解析");
-    toggle.type = "button";
-    toggle.addEventListener("click", function (event) {
-      event.preventDefault();
-      event.stopPropagation();
-      setRevealableExplanationState(shell, toggle, !shell.classList.contains("is-revealed"));
-    });
+    const appendLabeledSection = function (labelText, bodyText, badgeText) {
+      const section = createElement("div", "explanation-reveal-section");
+      const label = createElement("div", "explanation-reveal-label", labelText);
+      if (badgeText) {
+        label.appendChild(createElement("span", "explanation-review-badge", badgeText));
+      }
+      section.appendChild(label);
+      section.appendChild(createElement("div", "explanation-reveal-body", bodyText));
+      sections.appendChild(section);
+    };
+
+    const evidenceText = core.normalizeText(payload && payload.evidence);
+    if (evidenceText) {
+      appendLabeledSection("佐证", evidenceText);
+    }
+
+    const reviewStatus = core.normalizeText(payload && payload.reviewStatus);
+    const confidence = core.normalizeText(payload && payload.confidence);
+    if (reviewStatus || confidence) {
+      const reviewParts = [];
+      if (reviewStatus) {
+        reviewParts.push(`答案核查：${reviewStatus}`);
+      }
+      if (confidence) {
+        reviewParts.push(`置信度：${confidence}`);
+      }
+      appendLabeledSection(
+        "复核",
+        reviewParts.join(" · "),
+        reviewStatus === "存疑" ? "答案存疑，建议核对" : ""
+      );
+    }
+
+    const reviewNote = core.normalizeText(payload && payload.reviewNote);
+    if (reviewNote) {
+      appendLabeledSection("备注", reviewNote);
+    }
 
     shell.appendChild(title);
     shell.appendChild(sections);
-    shell.appendChild(toggle);
-    setRevealableExplanationState(shell, toggle, false);
     return shell;
   }
 

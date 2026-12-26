@@ -902,3 +902,100 @@
     display: flex;
   }
 }
+
+/* Keep progress readable beside long practice sets. */
+.page-shell .question-overview-shell .stats-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.page-shell .stats-grid .metric-card { padding: 12px 8px; }
+.page-shell .stats-grid .metric-label { font-size: .82rem; }
+.page-shell .stats-grid .metric-value { font-size: 1.4rem; margin-top: 4px; }
+.page-shell .overview-grid { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 6px; }
+.page-shell .overview-button { padding-inline: 2px; min-width: 0; }
+.page-shell .question-overview-panel { scrollbar-gutter: stable; }
+@media (min-width: 981px) {
+  .page-shell .question-overview-panel { max-height: min(55vh, 480px); }
+}
+
+
+/* Reviewed explanation metadata */
+.page-shell .explanation-reveal-sections {
+  gap: 12px;
+}
+
+.page-shell .explanation-reveal-section {
+  display: grid;
+  gap: 4px;
+}
+
+.page-shell .explanation-reveal-section + .explanation-reveal-section {
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+
+.page-shell .explanation-reveal-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  font-family: var(--quiz-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.page-shell .explanation-review-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 2px 8px;
+  border: 1px solid rgba(143, 59, 46, 0.24);
+  border-radius: 999px;
+  background: rgba(143, 59, 46, 0.08);
+  color: var(--bad);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.page-shell .explanation-reveal-section .explanation-reveal-body {
+  font-size: 0.94rem;
+}
+
+
+.page-shell .explanation-reveal-body {
+  opacity: 1;
+  filter: none;
+  user-select: text;
+}
+
+
+.page-shell .answer-reveal-body {
+  opacity: 1;
+  filter: none;
+  user-select: text;
+}
+
+
+.page-shell .question-meta .chip-answer-doubt {
+  border: 1px solid #8f2f27;
+  background: #8f2f27;
+  color: #fffdfa;
+  font-weight: 800;
+  box-shadow: 0 0 0 2px rgba(143, 47, 39, 0.12);
+}
+
+.page-shell .answer-doubt-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid rgba(143, 47, 39, 0.45);
+  border-left: 4px solid #8f2f27;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, rgba(143, 47, 39, 0.16), rgba(143, 47, 39, 0.06));
+  color: #74231d;
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.7;
+}

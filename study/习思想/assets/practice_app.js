@@ -824,11 +824,24 @@
     const resultClass = answerState.result === "correct" || answerState.result === "mastered" ? "result-good" : "result-bad";
     const resultText = answerState.result === "mastered" ? "已标记为掌握" : answerState.result === "correct" ? "回答正确" : "回答错误";
     wrapper.appendChild(shared.createElement("div", `result-banner ${resultClass}`, resultText));
+    if (question.reviewStatus === "存疑") {
+      wrapper.appendChild(
+        shared.createElement(
+          "div",
+          "answer-doubt-banner",
+          "⚠ 本题答案存疑，建议核对教材或原卷后再记忆"
+        )
+      );
+    }
     wrapper.appendChild(shared.createElement("div", "answer-detail", `标准答案：${shared.describeAnswer(question)}`));
     if (question.explanation) {
       wrapper.appendChild(
         shared.createRevealableExplanationBlock({
           explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
           toggleLabel: "查看解析",
         })
       );
@@ -1761,9 +1774,27 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     const resultClass = answerState.result === "correct" || answerState.result === "mastered" ? "result-good" : "result-bad";
     const resultText = answerState.result === "mastered" ? "已标记为掌握" : answerState.result === "correct" ? "回答正确" : "回答错误";
     wrapper.appendChild(shared.createElement("div", `result-banner ${resultClass}`, resultText));
+    if (question.reviewStatus === "存疑") {
+      wrapper.appendChild(
+        shared.createElement(
+          "div",
+          "answer-doubt-banner",
+          "⚠ 本题答案存疑，建议核对教材或原卷后再记忆"
+        )
+      );
+    }
     wrapper.appendChild(shared.createElement("div", "answer-detail", `标准答案：${shared.describeAnswer(question)}`));
     if (question.explanation) {
-      wrapper.appendChild(shared.createElement("div", "answer-detail", `答案解析：${question.explanation}`));
+      wrapper.appendChild(
+        shared.createRevealableExplanationBlock({
+          explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
+          toggleLabel: "查看解析",
+        })
+      );
     }
     wrapper.appendChild(shared.createElement("div", "answer-detail", `最近作答时间：${shared.formatDateTime(answerState.judgedAt || answerState.lastAnsweredAt)}`));
     if (question.type !== "简答题" && state.wrongBook[question.id]) {
@@ -1887,9 +1918,27 @@ function buildAnswerInputs(question, host, restoredAnswer) {
     const resultClass = answerState.result === "correct" || answerState.result === "mastered" ? "result-good" : "result-bad";
     const resultText = answerState.result === "mastered" ? "已标记为掌握" : answerState.result === "correct" ? "回答正确" : "回答错误";
     wrapper.appendChild(shared.createElement("div", `result-banner ${resultClass}`, resultText));
+    if (question.reviewStatus === "存疑") {
+      wrapper.appendChild(
+        shared.createElement(
+          "div",
+          "answer-doubt-banner",
+          "⚠ 本题答案存疑，建议核对教材或原卷后再记忆"
+        )
+      );
+    }
     wrapper.appendChild(shared.createRevealableAnswerBlock("标准答案", shared.describeAnswer(question)));
     if (question.explanation) {
-      wrapper.appendChild(shared.createElement("div", "answer-detail", `答案解析：${question.explanation}`));
+      wrapper.appendChild(
+        shared.createRevealableExplanationBlock({
+          explanation: question.explanation,
+          evidence: question.evidence,
+          reviewStatus: question.reviewStatus,
+          confidence: question.confidence,
+          reviewNote: question.reviewNote,
+          toggleLabel: "查看解析",
+        })
+      );
     }
     wrapper.appendChild(
       shared.createElement(
